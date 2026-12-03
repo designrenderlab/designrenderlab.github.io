@@ -6,7 +6,7 @@ publish_date: 2026-12-04
 last_checked: 2026-12-04
 category: Pricing
 tags: [virtual staging ai, virtual staging pricing, virtual staging cost per photo, real estate marketing, ai interior design]
-thumb: b2-vsai-pricing-thumb.png
+thumb: b2-vsai-pricing-thumb.jpg
 thumb_alt: "An empty apartment with an open kitchen and a wall of windows — the kind of room a stager is paid to furnish."
 thumb_caption: "An empty apartment, not a render: the room is the raw material, and the subscription is what fills it. Photo: CC0, via Openverse."
 excerpt: "The headline is $16 a month. The invoice is $192 a year, the credits expire every month, day-to-dusk is a second subscription, and the refund disappears after ten uploads. Here is the arithmetic nobody puts on the pricing page."
