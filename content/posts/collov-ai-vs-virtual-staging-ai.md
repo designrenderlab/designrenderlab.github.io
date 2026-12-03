@@ -35,7 +35,7 @@ The difference shows up one step later, when the image has to survive a client m
 
 ## Why this comparison is different
 
-Most "Collov vs Virtual Staging AI" pages are written by a company selling one of them, or by an affiliate who has never opened either. This one is written from the other side of the transaction: by someone who has installed the cabinets that these renders are supposed to represent.
+Most "Collov vs Virtual Staging AI" pages are written by a company selling one of them, or by an affiliate who has never opened either. This one is written from the other side of the transaction: by a research desk that checks each render against how the room behind it actually gets built.
 
 That changes what matters. A pretty render is not the test. The test is whether the wall stayed where it was, whether the furniture is the right size for the door swing, whether the light comes from the window that exists, and whether the client will later ask you to build something the AI invented.
 
