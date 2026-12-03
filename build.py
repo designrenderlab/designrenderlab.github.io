@@ -233,9 +233,11 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
                 first_sentence = re.split(r"(?<=[.!?])\s", plain(inner_md))[0] if inner_md else ""
                 alt_text = re.sub(r"\s+", " ", re.sub(r"[*\u2014\u2013]", " ", first_sentence))[:120].strip() or "Illustration"
                 cap_html = f"<figcaption>{caption}</figcaption>" if caption else ""
+                href = attr(fix_href(src, depth))
                 out.append(
-                    f'<figure class="article-figure"><img src="{attr(fix_href(src, depth))}" '
-                    f'alt="{attr(alt_text)}" loading="lazy">{cap_html}</figure>'
+                    f'<figure class="article-figure"><a class="figure-zoom" href="{href}" target="_blank" '
+                    f'rel="noopener" title="Open the screenshot at full size">'
+                    f'<img src="{href}" alt="{attr(alt_text)}" loading="lazy"></a>{cap_html}</figure>'
                 )
             else:
                 inner = render_md(inner_md, depth, [])

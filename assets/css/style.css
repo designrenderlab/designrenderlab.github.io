@@ -926,6 +926,15 @@ h4 {
   background: #fff;
 }
 
+.figure-zoom {
+  display: block;
+  text-decoration: none;
+}
+
+.figure-zoom:hover img {
+  border-color: var(--emerald);
+}
+
 .article-figure figcaption {
   margin-top: 10px;
   font-size: 13px;
