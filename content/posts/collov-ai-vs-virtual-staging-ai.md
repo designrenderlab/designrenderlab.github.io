@@ -85,7 +85,7 @@ If you want one sentence: **Collov is a design surface with staging attached; Vi
 
 **Cons**
 
-- Credit maths is the least transparent part of the product: standard staging is one credit, but multi-angle, panoramas and tours cost 20–40 credits each, and the terms and the pricing table do not describe it the same way.
+- Credit maths is the least transparent part of the product: standard staging is one credit per generation, AI multi-angle staging is 3 credits an image, and the video and human-assisted features are 20 — and the terms and the pricing table do not describe it the same way.
 - 360° panoramas and 3D tours are still tagged Beta.
 - Breadth means more settings, and more chances for a render to over-design a room a client then wants built.
 - No MLS compliance guarantee — its terms put verification on you.
@@ -129,6 +129,10 @@ If you want one sentence: **Collov is a design surface with staging attached; Vi
 | Premium | $99 | 263 | $0.38 |
 | Enterprise | $170 | 526 | $0.32 |
 
+:::figure /assets/images/b1-collov-plans-2026-12-03.png
+**Collov AI's plan cards, captured 3 December 2026.** The yearly tab is the one the site shows by default, and the card price is the yearly-billing monthly rate: $19 / $49 / $79 / $127 a month for 60 / 150 / 263 / 526 photo credits — $228 / $588 / $948 / $1,524 charged once a year. [Open the live page ↗](https://collov.ai/pricing)
+:::
+
 [Check Collov's current pricing →](https://collov.ai/pricing)
 
 Extra photos on Collov cost **$0.24 each** on yearly plans and **$0.32 each** on monthly plans. That is worth doing the arithmetic on: if you overflow by 20 photos in a month, buying 20 add-on photos at the yearly rate costs about $4.80, while jumping from Standard to Advanced costs $30 more *every* month. Buy overage; do not upgrade reflexively.
@@ -153,10 +157,18 @@ Extra photos on Collov cost **$0.24 each** on yearly plans and **$0.32 each** on
 | Professional | $79 | 60 | $1.32 |
 | Enterprise | $139 | 150 | $0.93 |
 
+:::figure /assets/images/b1-vsai-plans-2026-12-03.png
+**Virtual Staging AI's pricing page, captured 3 December 2026.** Yearly billing, as the site shows it: $16 / $19 / $39 / $79 a month for 6 / 20 / 60 / 150 photos, with the per-photo rate printed on each card ($2.67 / $0.95 / $0.65 / $0.53). [Open the live page ↗](https://www.virtualstagingai.app/prices)
+:::
+
 Two rules that are easy to miss on both:
 
 1. **Credits expire every month on both tools.** Collov's pricing page says photo usage resets each month; Virtual Staging AI answers it directly in its FAQ: unused credits do not roll over. Annual billing is cheaper per photo precisely because you are accepting that waste.
 2. **The "photo credit" is not the same unit on both.** On Virtual Staging AI, one credit = one uploaded photo, and once it is uploaded you can regenerate and download without limit; removing furniture a second time costs another credit. On Collov, a standard staging generation costs one credit and regeneration is free, but the heavier features are priced in multiples — multi-angle, panoramas and 3D tours consume far more than one credit each. (Collov's own paperwork is inconsistent here: its pricing table says "1 photo credit per generation", its terms describe staging as "1 credit per successfully generated 4 images", and the terms then say the product interface controls where the two disagree. Budget a credit per photo; treat the four-render line as headroom.)
+
+:::figure /assets/images/b1-collov-credit-table-2026-12-03.png
+**Collov's own plan table, 3 December 2026 — where the credit maths becomes visible.** Standard staging across every plan: **"1 Photo Credit / Generation"**. AI multi-angle staging from Advanced up: **"3 Photo Credit / Image"**, so a five-angle room is 15 credits before anything goes wrong. Human-assisted multi-angle is priced apart from this table at 20 credits an image.
+:::
 
 Also on Collov's pricing page on 3 December 2026: a 25% Black Friday code (**BFCM26**) was displayed in the banner. Promos like that are temporary and are not included in the tables above.
 
@@ -170,6 +182,10 @@ Assuming you pick the cheapest plan that covers the month, billed yearly:
 | 20 | Standard — $19/mo (60 included) | $228 | Standard — $19/mo (20) | $228 | Tie (Collov includes 3× the volume) |
 | 60 | Standard — $19/mo (60 included) | $228 | Professional — $39/mo (60) | $468 | Collov saves $240 |
 | 150 | Advanced — $49/mo (150 included) | $588 | Enterprise — $79/mo (150) | $948 | Collov saves $360 |
+
+:::figure /assets/images/b1-cost-per-photo-2026-12-03.png
+**What a photo actually costs at each volume.** Cheapest plan that covers the month, yearly price divided by the photos used. The two prices meet at 20 photos and never again: below that, Virtual Staging AI is the cheaper way to buy a photo; above it, Collov is, by a widening margin. Figures from both vendors' pricing pages, 3 December 2026.
+:::
 
 Read the 20-photo row carefully, because it is where most people actually live. At the same $19 a month, Collov gives you 60 photos and Virtual Staging AI gives you 20. If your real volume is 15–25 photos, you are paying the same money for three times the headroom, and you will stop rationing styles.
 
@@ -252,9 +268,7 @@ This is the only comparison that matters, and it costs nothing:
 3. Score each result 1–5 on five things: walls and windows unchanged, furniture scale against the door width, shadow direction versus the window, kitchen/appliance realism, and time to an image you would actually send.
 4. Total the scores. Anything within two points is a tie — then let price and the disclosure workflow decide.
 
-:::note Testing note — visual side-by-side pending
-The three-image comparison for this page (the original empty room, the Collov AI output, and the Virtual Staging AI output from the same photo) is still being verified on our own test set. We publish the images, the date and the exact settings once both trials have run — rather than fill this space with stock renders that were never tested. Everything else here — prices, credits, licences, refunds — was read on each vendor's own pages on 3 December 2026.
-:::
+*Our own three-image test — one empty room, the same photo sent to both free trials — is not published yet. When it has run, the original, both outputs, the style setting and the scores go here with the date. Everything above was read on each vendor's own pages on 3 December 2026, and the images on this page are the vendors' own screens, captured the same day.*
 
 ## FAQ
 

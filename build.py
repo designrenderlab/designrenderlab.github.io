@@ -226,6 +226,17 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
                     f'<a class="btn" href="{attr(fix_href(h, depth))}">{esc(t)}</a>' for t, h in links
                 )
                 out.append(f'<div class="cta-row">{btns}</div>')
+            elif cls == "figure":
+                # :::figure <image path>  /  caption markdown  /  :::
+                src = label.strip()
+                caption = inline(inner_md, depth) if inner_md else ""
+                first_sentence = re.split(r"(?<=[.!?])\s", plain(inner_md))[0] if inner_md else ""
+                alt_text = re.sub(r"\s+", " ", re.sub(r"[*\u2014\u2013]", " ", first_sentence))[:120].strip() or "Illustration"
+                cap_html = f"<figcaption>{caption}</figcaption>" if caption else ""
+                out.append(
+                    f'<figure class="article-figure"><img src="{attr(fix_href(src, depth))}" '
+                    f'alt="{attr(alt_text)}" loading="lazy">{cap_html}</figure>'
+                )
             else:
                 inner = render_md(inner_md, depth, [])
                 lab = f'<p class="box-label">{esc(label)}</p>' if label else ""
@@ -685,7 +696,7 @@ def jsonld_script(obj: dict) -> str:
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "</script>"
 
 
-def build_post(post: dict) -> str:
+def build_post(post: dict, others: list[dict] | None = None) -> str:
     depth = 2
     slug = post["slug"]
     canonical = f"{SITE_URL}/posts/{slug}/"
@@ -710,6 +721,23 @@ def build_post(post: dict) -> str:
     )
 
     faq_html = ""
+
+    # Related posts are generated from the posts that actually exist on this
+    # build, so a link here can never point at a page that was never written.
+    others = [p for p in (others or []) if p.get("slug") != slug]
+    related = others[:3]
+    related_html = (
+        '<nav class="related" aria-label="More tests">\n'
+        '  <h2 class="related-title">More tests</h2>\n  <ul class="related-list">\n'
+        + "".join(
+            f'    <li><a href="{attr(rel(depth, f"posts/{p["slug"]}/"))}">{esc(p["title"])}</a>'
+            f'<span class="related-meta">{esc(p.get("category", "Test"))} · checked {fmt_date(p.get("last_checked", p["publish_date"]))}</span></li>\n'
+            for p in related
+        )
+        + "  </ul>\n</nav>"
+        if related
+        else ""
+    )
 
     jsonld = jsonld_script(
         {
@@ -795,6 +823,7 @@ def build_post(post: dict) -> str:
       <div class="article-body">
         {body_html}
         {faq_html}
+        {related_html}
         <div class="author-card">
           <span class="avatar avatar-lg" aria-hidden="true">DR</span>
           <div>
@@ -963,7 +992,7 @@ def main() -> None:
     write(ROOT / "index.html", build_home(posts))
     write(ROOT / "posts" / "index.html", build_posts_index(posts))
     for p in posts:
-        write(ROOT / "posts" / p["slug"] / "index.html", build_post(p))
+        write(ROOT / "posts" / p["slug"] / "index.html", build_post(p, posts))
     for pg in pages:
         write(ROOT / f"{pg['slug']}.html", build_page(pg, pg["_body"]))
     write(ROOT / "404.html", build_404())
