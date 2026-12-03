@@ -10,7 +10,7 @@ updated: 2026-12-03
 ## The short version
 
 - We do not ask you to create an account, and there is no sign-up form.
-- The site sets **no first-party cookies** and runs **no analytics script** at the time of writing.
+- The site sets **no cookies of its own**. It uses **Google Analytics 4** to count visits, which sets its own cookies as described under [Cookies](#cookies).
 - If you email us, we receive what you send and keep it only as long as needed to answer.
 - Third parties — the host, and any advertising or affiliate service we use — may process limited technical data as described below.
 
@@ -28,11 +28,11 @@ The site is operated by the DesignRenderLab Editorial Team, contactable at [sis0
 
 ## Cookies
 
-A cookie is a small text file a site stores in your browser. This site does not set first-party cookies. Cookies can still reach your browser in the following ways:
+A cookie is a small text file a site stores in your browser. We do not set cookies for accounts, for advertising, or for tracking of our own. Cookies can still reach your browser in the following ways:
 
 - **Affiliate links.** When you click a link to a vendor's site, that vendor (or its affiliate tracking network) may set a cookie to attribute a later subscription to this site. Those cookies are set by the vendor's domain, not ours, and typically last between 30 and 90 days depending on the programme. The vendor's own privacy policy governs them.
 - **Advertising.** If advertising is enabled on this site in future — for example Google AdSense — Google and its partners may use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies is described at [Google's Advertising Policies](https://policies.google.com/technologies/ads), and you can opt out of personalised advertising at [Google Ad Settings](https://adssettings.google.com/). You can also opt out of third-party vendor cookies at [aboutads.info](https://www.aboutads.info/choices/) or [youronlinechoices.eu](https://www.youronlinechoices.eu/) in the EU.
-- **Analytics.** No analytics service is installed at the time of writing. If one is added, this page will be updated before it goes live, and the section below will name the provider and what it collects.
+- **Analytics.** This site uses **Google Analytics 4** (Google LLC) to count page views and see which articles are read. It sets first-party cookies named `_ga` and `_ga_<container-id>`, which hold a random identifier and last about two years, and records the page you requested, the site that referred you, an approximate location derived from your IP address (city level), device type, browser and basic interaction events. Reports we see are aggregated; we do not try to identify individual readers, and we do not use this data for advertising. Event-level data is kept for **two months** and user-level data for **14 months** (refreshed on each new visit), under the property settings in Google Analytics. Google's handling is described in the [Google Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites that use our services](https://policies.google.com/technologies/partner-sites). You can refuse these cookies by blocking cookies for this site in your browser, and you can install Google's [Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
 
 You can block or delete cookies in your browser settings at any time. Blocking cookies does not prevent you from reading this site; it may affect how a vendor attributes a subscription, which is between you and the vendor.
 
@@ -46,7 +46,7 @@ Some outbound links are affiliate links, disclosed on every article that contain
 
 ## Legal bases and your rights
 
-Where the GDPR or UK GDPR applies, our legal basis for processing an email you send us is our legitimate interest in answering readers and correcting published information, and, where you ask us to act on your request, the performance of that request. For any future analytics or advertising, the basis will be consent where required by law.
+Where the GDPR or UK GDPR applies, our legal basis for processing an email you send us is our legitimate interest in answering readers and correcting published information, and, where you ask us to act on your request, the performance of that request. For the analytics described above, the basis is our legitimate interest in measuring readership and improving the site, with the opt-outs described under Cookies; for any future advertising, the basis will be consent where required by law.
 
 Depending on where you live, you may have the right to:
 
