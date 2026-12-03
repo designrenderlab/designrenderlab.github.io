@@ -1,0 +1,973 @@
+#!/usr/bin/env python3
+"""
+DesignRenderLab — static site generator.
+
+    python3 build.py                                  # build with the GitHub Pages URL
+    SITE_URL=https://designrenderlab.com python3 build.py   # build for the custom domain
+
+Content lives in content/posts/*.md and content/pages/*.md. Adding a post means
+dropping one .md file in content/posts/ and running the build again: the home
+page, the archive, the article page, sitemap.xml, rss.xml and every internal
+link are regenerated from that folder.
+
+Output is plain HTML written next to this script (repo root for GitHub Pages):
+    index.html  posts/index.html  posts/<slug>/index.html
+    about.html  contact.html  affiliate-disclosure.html  privacy-policy.html
+    404.html  robots.txt  sitemap.xml  rss.xml  .nojekyll
+"""
+from __future__ import annotations
+
+import datetime as dt
+import email.utils
+import html
+import os
+import re
+import shutil
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+POSTS_DIR = ROOT / "content" / "posts"
+PAGES_DIR = ROOT / "content" / "pages"
+
+SITE_NAME = "DesignRenderLab"
+SITE_URL = os.environ.get("SITE_URL", "https://sis00337.github.io/designrenderlab").rstrip("/")
+AUTHOR = "Minsu Hwang"
+EMAIL = "sis00337@gmail.com"
+TAGLINE = "Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build."
+DEFAULT_OG = "og-default.png"
+BUILT = dt.date.today()
+
+NAV = [
+    ("index.html", "Home", "home"),
+    ("posts/index.html", "Tests", "tests"),
+    ("about.html", "About", "about"),
+    ("contact.html", "Contact", "contact"),
+]
+
+UPCOMING = [
+    ("Virtual Staging AI pricing, 2027", "What $16 to $79 actually buys, photo by photo.", "10 December"),
+    ("Collov AI review, 2027", "Where $19 a month is enough — and where it isn't.", "14 December"),
+]
+
+
+# --------------------------------------------------------------------------- #
+# helpers
+# --------------------------------------------------------------------------- #
+def esc(s: str) -> str:
+    return html.escape(s, quote=False)
+
+
+def attr(s: str) -> str:
+    return html.escape(s, quote=True)
+
+
+def slugify(s: str) -> str:
+    s = re.sub(r"[`*_]", "", s).lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s or "section"
+
+
+def fmt_date(iso: str) -> str:
+    try:
+        d = dt.date.fromisoformat(iso)
+    except ValueError:
+        return iso
+    return f"{d.day} {d.strftime('%B')} {d.year}"
+
+
+def rel(depth: int, path: str = "") -> str:
+    return "../" * depth + path
+
+
+def fix_href(href: str, depth: int) -> str:
+    if href.startswith("/") and not href.startswith("//"):
+        return rel(depth, href.lstrip("/"))
+    return href
+
+
+def plain(s: str) -> str:
+    """Markdown-ish text -> plain text (for meta descriptions, JSON-LD)."""
+    s = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", s)
+    s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s)
+    s = re.sub(r"[*`_]", "", s)
+    s = re.sub(r"\s+", " ", s)
+    return s.strip()
+
+
+def split_front_matter(text: str) -> tuple[dict, str]:
+    m = re.match(r"^---\n(.*?)\n---\n?", text, re.S)
+    meta: dict = {}
+    if not m:
+        return meta, text
+    for line in m.group(1).splitlines():
+        if not line.strip() or ":" not in line:
+            continue
+        k, v = line.split(":", 1)
+        k, v = k.strip(), v.strip()
+        if v.startswith("[") and v.endswith("]"):
+            meta[k] = [x.strip().strip('"\'') for x in v[1:-1].split(",") if x.strip()]
+        else:
+            meta[k] = v.strip('"').strip("'")
+    return meta, text[m.end():]
+
+
+# --------------------------------------------------------------------------- #
+# markdown -> html
+# --------------------------------------------------------------------------- #
+def inline(s: str, depth: int = 0) -> str:
+    tokens: list[str] = []
+
+    def stash(html_frag: str) -> str:
+        tokens.append(html_frag)
+        return f"\x00{len(tokens) - 1}\x00"
+
+    s = re.sub(r"`([^`]+)`", lambda m: stash("<code>" + esc(m.group(1)) + "</code>"), s)
+    s = re.sub(
+        r"!\[([^\]]*)\]\(([^)\s]+)\)",
+        lambda m: stash(f'<img src="{attr(fix_href(m.group(2), depth))}" alt="{attr(m.group(1))}" loading="lazy">'),
+        s,
+    )
+    s = re.sub(
+        r"\[([^\]]+)\]\(([^)\s]+)\)",
+        lambda m: stash(f'<a href="{attr(fix_href(m.group(2), depth))}">{esc(m.group(1))}</a>'),
+        s,
+    )
+    s = esc(s)
+
+    def autolink(m: re.Match) -> str:
+        url = m.group(1)
+        trail = ""
+        while url and url[-1] in ".,;:)":
+            trail = url[-1] + trail
+            url = url[:-1]
+        return stash(f'<a href="{attr(url)}" rel="noopener">{esc(url)}</a>') + trail
+
+    s = re.sub(r"(https?://[^\s<|]+)", autolink, s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", s)
+
+    guard = 0
+    while "\x00" in s and guard < 200:
+        s = re.sub(r"\x00(\d+)\x00", lambda m: tokens[int(m.group(1))], s)
+        guard += 1
+    return s
+
+
+def render_table(rows: list[str], depth: int) -> str:
+    def cells(row: str) -> list[str]:
+        return [c.strip() for c in row.strip().strip("|").split("|")]
+
+    head = cells(rows[0])
+    aligns = []
+    if len(rows) > 1 and re.match(r"^[\s|:-]+$", rows[1]):
+        for c in cells(rows[1]):
+            if c.startswith(":") and c.endswith(":"):
+                aligns.append("center")
+            elif c.endswith(":"):
+                aligns.append("right")
+            else:
+                aligns.append("left")
+        body_rows = rows[2:]
+    else:
+        body_rows = rows[1:]
+
+    def style(i: int) -> str:
+        if i < len(aligns) and aligns[i] != "left":
+            return f' style="text-align:{aligns[i]}"'
+        return ""
+
+    out = ['<div class="table-block"><div class="table-wrap"><table>', "<thead><tr>"]
+    for i, c in enumerate(head):
+        out.append(f"<th{style(i)}>{inline(c, depth)}</th>")
+    out.append("</tr></thead><tbody>")
+    for r in body_rows:
+        out.append("<tr>")
+        for i, c in enumerate(cells(r)):
+            label = re.sub(r"<[^>]+>", "", head[i]) if i < len(head) else ""
+            cls = ' class="rowhead"' if i == 0 else ""
+            out.append(f'<td{style(i)}{cls} data-label="{attr(plain(label))}">{inline(c, depth)}</td>')
+        out.append("</tr>")
+    out.append("</tbody></table></div></div>")
+    return "".join(out)
+
+
+BLOCK_START = re.compile(r"^(#{1,6}\s|\||>\s|:::|[-*]\s|\d+\.\s|---+\s*$)")
+
+
+def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
+    lines = md.split("\n")
+    out: list[str] = []
+    toc = collect_toc if collect_toc is not None else []
+    i, n = 0, len(lines)
+
+    while i < n:
+        line = lines[i]
+        s = line.strip()
+
+        if not s:
+            i += 1
+            continue
+
+        # fenced box :::answer / :::note Title / :::cta
+        if s.startswith(":::") and not s.startswith("::::"):
+            m = re.match(r":::(\w+)\s*(.*)$", s)
+            cls, label = (m.group(1), m.group(2).strip()) if m else ("note", "")
+            i += 1
+            buf = []
+            while i < n and lines[i].strip() != ":::":
+                buf.append(lines[i])
+                i += 1
+            i += 1
+            inner_md = "\n".join(buf).strip()
+            if cls == "cta":
+                links = re.findall(r"\[([^\]]+)\]\(([^)\s]+)\)", inner_md)
+                btns = "".join(
+                    f'<a class="btn" href="{attr(fix_href(h, depth))}">{esc(t)}</a>' for t, h in links
+                )
+                out.append(f'<div class="cta-row">{btns}</div>')
+            else:
+                inner = render_md(inner_md, depth, [])
+                lab = f'<p class="box-label">{esc(label)}</p>' if label else ""
+                out.append(f'<div class="box box-{cls}">{lab}{inner}</div>')
+            continue
+
+        # heading
+        m = re.match(r"^(#{1,6})\s+(.*)$", s)
+        if m:
+            level = len(m.group(1))
+            text = m.group(2)
+            hid = slugify(text)
+            base, k = hid, 2
+            while any(t[1] == hid for t in toc):
+                hid = f"{base}-{k}"
+                k += 1
+            out.append(f'<h{level} id="{hid}">{inline(text, depth)}</h{level}>')
+            if level in (2, 3):
+                toc.append((level, hid, plain(text)))
+            i += 1
+            continue
+
+        # table
+        if s.startswith("|"):
+            rows = []
+            while i < n and lines[i].strip().startswith("|"):
+                rows.append(lines[i].strip())
+                i += 1
+            out.append(render_table(rows, depth))
+            continue
+
+        # blockquote
+        if s.startswith(">"):
+            buf = []
+            while i < n and lines[i].strip().startswith(">"):
+                buf.append(lines[i].strip().lstrip(">").strip())
+                i += 1
+            out.append("<blockquote><p>" + inline(" ".join(buf), depth) + "</p></blockquote>")
+            continue
+
+        # horizontal rule
+        if re.match(r"^---+$", s):
+            out.append("<hr>")
+            i += 1
+            continue
+
+        # ordered list
+        if re.match(r"^\d+\.\s+", s):
+            items = []
+            while i < n and re.match(r"^\d+\.\s+", lines[i].strip()):
+                items.append(re.sub(r"^\d+\.\s+", "", lines[i].strip()))
+                i += 1
+            out.append("<ol>" + "".join(f"<li>{inline(x, depth)}</li>" for x in items) + "</ol>")
+            continue
+
+        # unordered list
+        if re.match(r"^[-*]\s+", s):
+            items = []
+            while i < n and re.match(r"^[-*]\s+", lines[i].strip()):
+                items.append(re.sub(r"^[-*]\s+", "", lines[i].strip()))
+                i += 1
+            out.append("<ul>" + "".join(f"<li>{inline(x, depth)}</li>" for x in items) + "</ul>")
+            continue
+
+        # paragraph
+        buf = [s]
+        i += 1
+        while i < n and lines[i].strip() and not BLOCK_START.match(lines[i].strip()):
+            buf.append(lines[i].strip())
+            i += 1
+        out.append("<p>" + inline(" ".join(buf), depth) + "</p>")
+
+    return "\n".join(out)
+
+
+def reading_time(md: str) -> int:
+    words = len(re.findall(r"[A-Za-z0-9$'’]+", plain(re.sub(r"\|", " ", md))))
+    return max(1, round(words / 230))
+
+
+def extract_faq(md: str) -> list[tuple[str, str]]:
+    m = re.search(r"^##\s+FAQ\s*$(.*?)(?=^##\s|\Z)", md, re.S | re.M)
+    if not m:
+        return []
+    body = m.group(1)
+    pairs = []
+    # questions are written as ### headings inside the :::faq block
+    for pm in re.finditer(r"^###\s+(.+?)\s*\n+(.+?)(?=\n###\s|\n:::\s*$|\Z)", body, re.S | re.M):
+        q, a = plain(pm.group(1)), plain(pm.group(2))
+        if q and a:
+            pairs.append((q, a))
+    if pairs:
+        return pairs
+    for pm in re.finditer(r"^\*\*(.+?)\*\*\s*\n\n(.+?)(?=\n\n|\Z)", body, re.S | re.M):
+        q, a = plain(pm.group(1)), plain(pm.group(2))
+        if q and a:
+            pairs.append((q, a))
+    return pairs
+
+
+# --------------------------------------------------------------------------- #
+# templates
+# --------------------------------------------------------------------------- #
+MARK_SVG = """<svg class="brand-mark" viewBox="0 0 512 512" width="30" height="30" aria-hidden="true" focusable="false">
+<rect width="512" height="512" rx="112" fill="#0F172A"/>
+<polygon points="256,96 406,182.6 256,269.2 106,182.6" fill="#34D399" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="106,182.6 256,269.2 256,419 106,332.6" fill="#10B981" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="256,269.2 406,182.6 406,332.6 256,419" fill="#047857" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+</svg>"""
+
+
+def head(
+    title: str,
+    description: str,
+    canonical: str,
+    depth: int = 0,
+    og_type: str = "website",
+    og_image: str = DEFAULT_OG,
+    jsonld: str = "",
+    extra_head: str = "",
+) -> str:
+    a = lambda p: attr(rel(depth, p))
+    image = og_image if og_image.startswith("http") else f"{SITE_URL}/assets/images/{og_image}"
+    return f"""<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{attr(description)}">
+<meta name="author" content="{attr(AUTHOR)}">
+<link rel="canonical" href="{attr(canonical)}">
+<meta property="og:type" content="{attr(og_type)}">
+<meta property="og:site_name" content="{SITE_NAME}">
+<meta property="og:title" content="{attr(title)}">
+<meta property="og:description" content="{attr(description)}">
+<meta property="og:url" content="{attr(canonical)}">
+<meta property="og:image" content="{attr(image)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{attr(title)}">
+<meta name="twitter:description" content="{attr(description)}">
+<meta name="twitter:image" content="{attr(image)}">
+<meta name="theme-color" content="#0F172A">
+<link rel="icon" href="{a('assets/images/favicon.ico')}" sizes="any">
+<link rel="icon" type="image/png" href="{a('assets/images/favicon-32x32.png')}" sizes="32x32">
+<link rel="icon" type="image/png" href="{a('assets/images/favicon-192x192.png')}" sizes="192x192">
+<link rel="apple-touch-icon" href="{a('assets/images/apple-touch-icon.png')}">
+<link rel="alternate" type="application/rss+xml" title="{SITE_NAME} — RSS" href="{a('rss.xml')}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{a('assets/css/style.css')}">
+{jsonld}
+{extra_head}"""
+
+
+def site_header(depth: int, active: str) -> str:
+    links = []
+    for href, label, key in NAV:
+        cls = ' class="is-active"' if key == active else ""
+        links.append(f'<a href="{attr(rel(depth, href))}"{cls}>{label}</a>')
+    links.append(f'<a class="nav-rss" href="{attr(rel(depth, "rss.xml"))}" aria-label="RSS feed">RSS</a>')
+    return f"""<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="{attr(rel(depth, 'index.html'))}" aria-label="{SITE_NAME} — home">
+      {MARK_SVG}
+      <span class="brand-name">DesignRender<span class="brand-accent">Lab</span></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      {''.join(links)}
+    </nav>
+  </div>
+</header>"""
+
+
+def site_footer(depth: int) -> str:
+    a = lambda p: attr(rel(depth, p))
+    return f"""<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand brand-foot" href="{a('index.html')}">{MARK_SVG}<span class="brand-name">DesignRender<span class="brand-accent">Lab</span></span></a>
+      <p>{esc(TAGLINE)}</p>
+      <p class="foot-disclosure">Some links on this site are affiliate links. If you subscribe through one, we may earn a commission at no extra cost to you. It never decides a ranking. <a href="{a('affiliate-disclosure.html')}">How this works →</a></p>
+    </div>
+    <div class="foot-col">
+      <h3>Site</h3>
+      <a href="{a('index.html')}">Home</a>
+      <a href="{a('posts/index.html')}">All tests</a>
+      <a href="{a('about.html')}">About</a>
+      <a href="{a('contact.html')}">Contact</a>
+      <a href="{a('rss.xml')}">RSS feed</a>
+    </div>
+    <div class="foot-col">
+      <h3>Legal</h3>
+      <a href="{a('affiliate-disclosure.html')}">Affiliate disclosure</a>
+      <a href="{a('privacy-policy.html')}">Privacy policy</a>
+      <a href="{a('sitemap.xml')}">Sitemap</a>
+      <a href="mailto:{EMAIL}">{EMAIL}</a>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <p>© {BUILT.year} {SITE_NAME}. Written by {esc(AUTHOR)}. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
+    <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
+  </div>
+</footer>"""
+
+
+def page_shell(title, description, canonical, body, depth=0, active="", og_type="website", og_image=DEFAULT_OG, jsonld="", body_class="", extra_head="") -> str:
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+{head(title, description, canonical, depth, og_type, og_image, jsonld, extra_head)}
+</head>
+<body class="{body_class}">
+{site_header(depth, active)}
+<main id="main">
+{body}
+</main>
+{site_footer(depth)}
+<script src="{attr(rel(depth, 'assets/js/main.js'))}" defer></script>
+</body>
+</html>
+"""
+
+
+# --------------------------------------------------------------------------- #
+# content loading
+# --------------------------------------------------------------------------- #
+def load_posts() -> list[dict]:
+    posts = []
+    for path in sorted(POSTS_DIR.glob("*.md")):
+        meta, body = split_front_matter(path.read_text(encoding="utf-8"))
+        meta["body"] = body
+        meta.setdefault("slug", path.stem)
+        meta.setdefault("category", "Comparisons")
+        meta.setdefault("tags", [])
+        meta.setdefault("last_checked", meta.get("publish_date", "2026-01-01"))
+        posts.append(meta)
+    posts.sort(key=lambda p: p.get("publish_date", ""), reverse=True)
+    return posts
+
+
+def card(post: dict, depth: int, big: bool = False) -> str:
+    thumb = post.get("thumb", "")
+    media = (
+        f'<a class="card-media" href="{attr(rel(depth, f"posts/{post["slug"]}/"))}" tabindex="-1" aria-hidden="true">'
+        f'<img src="{attr(rel(depth, "assets/images/" + thumb.replace(".png", "-800.png")))}" '
+        f'srcset="{attr(rel(depth, "assets/images/" + thumb.replace(".png", "-800.png")))} 800w, '
+        f'{attr(rel(depth, "assets/images/" + thumb))} 1200w" sizes="(max-width: 760px) 92vw, 560px" '
+        f'alt="" width="800" height="450" loading="lazy"></a>'
+        if thumb
+        else ""
+    )
+    cls = "card card-feature" if big else "card"
+    return f"""<article class="{cls}">
+  {media}
+  <div class="card-body">
+    <p class="card-kicker">{esc(post.get('category', 'Test'))} <span>·</span> {post['read']} min read</p>
+    <h3 class="card-title"><a href="{attr(rel(depth, f"posts/{post['slug']}/"))}">{esc(post['title'])}</a></h3>
+    <p class="card-desc">{esc(post.get('excerpt', post.get('meta_description', '')))}</p>
+    <p class="card-meta">Checked {fmt_date(post.get('last_checked', post['publish_date']))}</p>
+  </div>
+</article>"""
+
+
+# --------------------------------------------------------------------------- #
+# pages
+# --------------------------------------------------------------------------- #
+def build_home(posts: list[dict]) -> str:
+    lead = posts[0] if posts else None
+    rest = posts[1:]
+    depth = 0
+
+    upcoming = "".join(
+        f'<li><span class="up-title">{esc(t)}</span><span class="up-sub">{esc(s)}</span><span class="up-date">Planned {esc(d)}</span></li>'
+        for t, s, d in UPCOMING
+    )
+
+    featured = card(lead, depth, big=True) if lead else ""
+
+    if rest:
+        latest_title = "Latest tests"
+        latest_sub = ""
+        latest_inner = (
+            '<div class="grid-2">'
+            + "".join(card(p, depth) for p in rest)
+            + '<article class="card card-queue"><div class="card-body">'
+            '<p class="card-kicker">In the works</p>'
+            '<h3 class="card-title">Next on the bench</h3>'
+            f'<ul class="upcoming">{upcoming}</ul>'
+            '<p class="card-meta">Dates are the editorial plan and can move.</p>'
+            "</div></article></div>"
+        )
+    else:
+        latest_title = "Next on the bench"
+        latest_sub = (
+            '<p class="section-sub">The first comparison is live. These are the next tests being built '
+            'from the same set of vendor pages — dates are the editorial plan and can move.</p>'
+        )
+        latest_inner = (
+            '<div class="grid-2 queue-grid">'
+            + "".join(
+                f'<article class="card card-queue"><div class="card-body">'
+                f'<p class="card-kicker">Planned <span>·</span> {esc(d)}</p>'
+                f'<h3 class="card-title">{esc(t)}</h3>'
+                f'<p class="card-desc">{esc(s2)}</p></div></article>'
+                for t, s2, d in UPCOMING
+            )
+            + "</div>"
+        )
+
+    latest_section = f"""<section class="section" id="latest">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker">The bench</p>
+        <h2 class="section-title">{latest_title}</h2>
+      </div>
+      <a class="section-link" href="{attr(rel(depth, 'posts/index.html'))}">All tests →</a>
+    </div>
+    {latest_sub}
+    {latest_inner}
+  </div>
+</section>"""
+
+    body = f"""<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">Independent tests · design &amp; render tools</p>
+      <h1>We test the render the way a <em>cabinet shop</em> would.</h1>
+      <p class="hero-lede">AI staging and interior design tools all produce a pretty room. The question that decides a subscription is whether the room survives the client meeting, the listing deadline and the cabinet order. That is what we measure — with the vendor's own prices, terms and dates on the table.</p>
+      <div class="cta-row">
+        <a class="btn" href="{attr(rel(depth, 'posts/' + lead['slug'] + '/')) if lead else '#'}">Read the {('latest comparison' if lead else 'tests')} →</a>
+        <a class="btn btn-ghost" href="{attr(rel(depth, 'about.html'))}">How we test</a>
+      </div>
+      <p class="hero-meta">Prices read from vendor pages · Last check {fmt_date(lead['last_checked']) if lead else fmt_date(BUILT.isoformat())} · No paid placement</p>
+    </div>
+    <div class="hero-aside">
+      {featured}
+    </div>
+  </div>
+</section>
+
+{latest_section}
+
+<section class="section section-tint">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Method</p>
+        <h2 class="section-title">Three rules, every article</h2>
+      </div>
+    </div>
+    <div class="grid-3">
+      <div class="rule">
+        <p class="rule-num">01</p>
+        <h3>Vendor pages, dated</h3>
+        <p>Prices, credits, licences and refunds are read on the vendor's own pages, and the date is printed in the article. If something is unpublished, the article says so instead of guessing.</p>
+      </div>
+      <div class="rule">
+        <p class="rule-num">02</p>
+        <h3>Our own photographs</h3>
+        <p>Tool trials run on our own room photos — same photo, same room type, same style across tools. Where a visual test is still pending, the page says that plainly.</p>
+      </div>
+      <div class="rule">
+        <p class="rule-num">03</p>
+        <h3>Judged by the build</h3>
+        <p>Not by how the render looks in a thumbnail. Walls, door swings, cabinet dimensions, light direction — the things that decide whether a client meeting survives.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap author-band">
+    <div class="author-band-text">
+      <p class="kicker">Who writes this</p>
+      <h2 class="section-title">Six years installing the cabinets these renders promise.</h2>
+      <p>Trained in interior design at BCIT in British Columbia, then six years installing interiors and custom cabinetry — before moving into construction project controls. Every review here is written from the side of the transaction that has to build the picture.</p>
+      <a class="btn btn-ghost" href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a>
+    </div>
+    <div class="author-band-card">
+      <p class="big-quote">“Will this survive the build?”</p>
+      <p class="big-quote-src">The first question asked of every tool on this site.</p>
+    </div>
+  </div>
+</section>
+"""
+
+    jsonld = f"""{jsonld_script({
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": SITE_NAME,
+        "url": SITE_URL + "/",
+        "description": TAGLINE,
+        "publisher": {"@type": "Organization", "name": SITE_NAME, "logo": f"{SITE_URL}/assets/images/logo-header.png"},
+    })}"""
+
+    title = "DesignRenderLab — Independent tests of AI design & virtual staging tools"
+    desc = "Hands-on tests of AI interior design, render and virtual staging software for design-build pros: real prices, credit rules, licence terms and what survives a kitchen or cabinet render."
+    return page_shell(title, desc, SITE_URL + "/", body, depth, "home", jsonld=jsonld, og_image=DEFAULT_OG)
+
+
+def build_posts_index(posts: list[dict]) -> str:
+    depth = 1
+    items = "".join(
+        f"""<li class="archive-item">
+  <a class="archive-thumb" href="{attr(p['slug'] + '/')}" tabindex="-1" aria-hidden="true">{f'<img src="{attr(rel(depth, "assets/images/" + p["thumb"]))}" alt="" width="800" height="450" loading="lazy">' if p.get('thumb') else ''}</a>
+  <div class="archive-body">
+    <p class="card-kicker">{esc(p.get('category', 'Test'))} <span>·</span> {p['read']} min read</p>
+    <h2 class="archive-title"><a href="{attr(p['slug'] + '/')}">{esc(p['title'])}</a></h2>
+    <p class="card-desc">{esc(p.get('excerpt', ''))}</p>
+    <p class="card-meta">Published {fmt_date(p['publish_date'])} · Checked {fmt_date(p['last_checked'])}</p>
+  </div>
+</li>"""
+        for p in posts
+    )
+    body = f"""<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">The bench</p>
+    <h1>Every test, in one place</h1>
+    <p class="page-lede">Comparisons and reviews of the software design-build firms, stagers and kitchen dealers actually buy — with the vendor's own terms quoted and dated.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <ol class="archive-list">{items}</ol>
+  </div>
+</section>"""
+    return page_shell(
+        f"All tests — {SITE_NAME}",
+        "Every comparison and review on DesignRenderLab: AI virtual staging, interior design and rendering software for design-build professionals.",
+        f"{SITE_URL}/posts/",
+        body,
+        depth,
+        "tests",
+    )
+
+
+def jsonld_script(obj: dict) -> str:
+    import json
+
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "</script>"
+
+
+def build_post(post: dict) -> str:
+    depth = 2
+    slug = post["slug"]
+    canonical = f"{SITE_URL}/posts/{slug}/"
+    toc: list = []
+    body_html = render_md(post["body"], depth, toc)
+    rt = reading_time(post["body"])
+    faq = extract_faq(post["body"])
+    thumb = post.get("thumb", DEFAULT_OG)
+
+    # table of contents: h2 always, h3 nested under the preceding h2
+    toc_items = []
+    for level, hid, text in toc:
+        if level == 2:
+            toc_items.append([hid, text, []])
+        elif level == 3 and toc_items:
+            toc_items[-1][2].append((hid, text))
+    toc_html = "".join(
+        f'<li><a href="#{hid}">{esc(text)}</a>'
+        + (f'<ol class="toc-sub">{"".join(f"<li><a href=#{h}>{esc(t)}</a></li>" for h, t in subs)}</ol>' if subs else "")
+        + "</li>"
+        for hid, text, subs in toc_items
+    )
+
+    faq_html = ""
+
+    jsonld = jsonld_script(
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": post["title"],
+            "description": post.get("meta_description", ""),
+            "datePublished": post["publish_date"],
+            "dateModified": post.get("last_checked", post["publish_date"]),
+            "author": {"@type": "Person", "name": AUTHOR, "url": f"{SITE_URL}/about.html"},
+            "publisher": {
+                "@type": "Organization",
+                "name": SITE_NAME,
+                "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/assets/images/logo-header.png"},
+            },
+            "image": [f"{SITE_URL}/assets/images/{thumb}"],
+            "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+            "articleSection": post.get("category", ""),
+            "keywords": ", ".join(post.get("tags", [])),
+            "isAccessibleForFree": True,
+        }
+    )
+    if faq:
+        jsonld += jsonld_script(
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                    for q, a in faq
+                ],
+            }
+        )
+    jsonld += jsonld_script(
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
+                {"@type": "ListItem", "position": 2, "name": "Tests", "item": f"{SITE_URL}/posts/"},
+                {"@type": "ListItem", "position": 3, "name": post["title"]},
+            ],
+        }
+    )
+
+    body = f"""<article class="article">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{attr(rel(depth, 'index.html'))}">Home</a><span aria-hidden="true">/</span>
+      <a href="{attr(rel(depth, 'posts/index.html'))}">Tests</a><span aria-hidden="true">/</span>
+      <span class="breadcrumb-current">{esc(post.get('category', 'Comparison'))}</span>
+    </nav>
+
+    <header class="article-head">
+      <p class="kicker">{esc(post.get('category', 'Comparison'))}</p>
+      <h1 class="article-title">{esc(post['title'])}</h1>
+      <p class="article-standfirst">{esc(post.get('excerpt', ''))}</p>
+      <div class="article-meta">
+        <span class="avatar" aria-hidden="true">MH</span>
+        <span class="meta-author">By {esc(AUTHOR)}</span>
+        <span class="meta-dot" aria-hidden="true">·</span>
+        <time datetime="{post['publish_date']}">Published {fmt_date(post['publish_date'])}</time>
+        <span class="meta-dot" aria-hidden="true">·</span>
+        <span class="meta-check">Prices checked {fmt_date(post['last_checked'])}</span>
+        <span class="meta-dot" aria-hidden="true">·</span>
+        <span>{rt} min read</span>
+        <a class="disclosure-chip" href="{attr(rel(depth, 'affiliate-disclosure.html'))}">Affiliate links</a>
+      </div>
+    </header>
+
+    <figure class="article-hero">
+      <img src="{attr(rel(depth, 'assets/images/' + thumb))}" alt="{attr(post.get('thumb_alt', 'Interior render used as the illustration for this comparison'))}" width="1200" height="675" fetchpriority="high">
+      <figcaption>{esc(post.get('thumb_caption', 'Illustration: a rendered living room and kitchen of the kind these tools are asked to stage.'))}</figcaption>
+    </figure>
+
+    <div class="article-grid">
+      <aside class="article-aside">
+        <nav class="toc" aria-label="On this page">
+          <button class="toc-title" type="button" aria-expanded="false" aria-controls="toc-list">On this page</button>
+          <ol id="toc-list">{toc_html}</ol>
+        </nav>
+      </aside>
+      <div class="article-body">
+        {body_html}
+        {faq_html}
+        <div class="author-card">
+          <span class="avatar avatar-lg" aria-hidden="true">MH</span>
+          <div>
+            <p class="author-name">Written by {esc(AUTHOR)}</p>
+            <p class="author-bio">Trained in interior design at BCIT in Canada, six years installing interiors and custom cabinetry, now in construction project controls. Every tool here is judged by one question: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
+          </div>
+        </div>
+        <div class="end-cta">
+          <p class="kicker">Before you buy</p>
+          <h2>Run the one-room test first</h2>
+          <p>Pick one room, upload the same photo to both free trials, and score walls, scale, light and realism before you pay for a year. Both tools cap refunds at about ten images and seven days.</p>
+          <div class="cta-row">
+            <a class="btn" href="https://collov.ai/pricing" rel="noopener">Collov AI pricing →</a>
+            <a class="btn btn-ghost" href="https://www.virtualstagingai.app/prices" rel="noopener">Virtual Staging AI pricing →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>"""
+
+    return page_shell(
+        f"{post['title']} — {SITE_NAME}",
+        post.get("meta_description", ""),
+        canonical,
+        body,
+        depth,
+        "tests",
+        og_type="article",
+        og_image=thumb if post.get("thumb") else DEFAULT_OG,
+        jsonld=jsonld,
+        body_class="is-article",
+    )
+
+
+def build_page(meta: dict, body_md: str) -> str:
+    depth = 0
+    slug = meta.get("slug", "page")
+    toc: list = []
+    body_html = render_md(body_md, depth, toc)
+    title = meta.get("title", slug)
+    desc = meta.get("description", "")
+    updated = meta.get("updated", BUILT.isoformat())
+
+    intro = ""
+    if meta.get("lede"):
+        intro = f'<p class="page-lede">{esc(meta["lede"])}</p>'
+
+    body = f"""<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{esc(meta.get('kicker', 'DesignRenderLab'))}</p>
+    <h1>{esc(title)}</h1>
+    {intro}
+    <p class="page-updated">Last updated {fmt_date(updated)}</p>
+  </div>
+</section>
+<section class="section section-page">
+  <div class="wrap prose">
+    {body_html}
+  </div>
+</section>"""
+    active = {"about": "about", "contact": "contact"}.get(slug, "")
+    return page_shell(f"{title} — {SITE_NAME}", desc, f"{SITE_URL}/{slug}.html", body, depth, active)
+
+
+def build_404() -> str:
+    import urllib.parse
+
+    base = urllib.parse.urlparse(SITE_URL).path.rstrip("/")
+    body = f"""<section class="page-head page-404">
+  <div class="wrap">
+    <p class="kicker">404</p>
+    <h1>That page is not on the bench.</h1>
+    <p class="page-lede">The link may be old, or the test may not be published yet. Start from the full list of tests.</p>
+    <div class="cta-row">
+      <a class="btn" href="{base}/posts/index.html">All tests →</a>
+      <a class="btn btn-ghost" href="{base}/index.html">Home</a>
+    </div>
+  </div>
+</section>"""
+    return page_shell(
+        "Page not found — DesignRenderLab",
+        "That page is not on the bench.",
+        SITE_URL + "/404.html",
+        body,
+        0,
+        "",
+        extra_head=f'<base href="{attr(SITE_URL)}/">',
+    )
+
+
+# --------------------------------------------------------------------------- #
+# feeds
+# --------------------------------------------------------------------------- #
+def build_sitemap(posts: list[dict], pages: list[dict]) -> str:
+    urls = [(SITE_URL + "/", BUILT.isoformat(), "1.0", "weekly")]
+    urls.append((f"{SITE_URL}/posts/", BUILT.isoformat(), "0.8", "weekly"))
+    for p in posts:
+        urls.append((f"{SITE_URL}/posts/{p['slug']}/", p.get("last_checked", p["publish_date"]), "0.9", "monthly"))
+    for pg in pages:
+        urls.append((f"{SITE_URL}/{pg.get('slug')}.html", pg.get("updated", BUILT.isoformat()), "0.5", "yearly"))
+    items = "".join(
+        f"  <url>\n    <loc>{html.escape(loc)}</loc>\n    <lastmod>{lm}</lastmod>\n"
+        f"    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n  </url>\n"
+        for loc, lm, pr, cf in urls
+    )
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + items + "</urlset>\n")
+
+
+def build_rss(posts: list[dict]) -> str:
+    def rfc(iso: str) -> str:
+        d = dt.datetime.fromisoformat(iso + "T09:00:00+09:00")
+        return email.utils.format_datetime(d)
+
+    items = []
+    for p in posts[:20]:
+        link = f"{SITE_URL}/posts/{p['slug']}/"
+        items.append(
+            "    <item>\n"
+            f"      <title>{html.escape(p['title'])}</title>\n"
+            f"      <link>{link}</link>\n"
+            f"      <guid isPermaLink=\"true\">{link}</guid>\n"
+            f"      <pubDate>{rfc(p['publish_date'])}</pubDate>\n"
+            f"      <category>{html.escape(p.get('category', 'Test'))}</category>\n"
+            f"      <description>{html.escape(p.get('excerpt', ''))}</description>\n"
+            "    </item>\n"
+        )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        f"    <title>{SITE_NAME}</title>\n"
+        f"    <link>{SITE_URL}/</link>\n"
+        f"    <description>{html.escape(TAGLINE)}</description>\n"
+        "    <language>en</language>\n"
+        f"    <atom:link href=\"{SITE_URL}/rss.xml\" rel=\"self\" type=\"application/rss+xml\"/>\n"
+        f"    <lastBuildDate>{email.utils.format_datetime(dt.datetime.now(dt.timezone.utc))}</lastBuildDate>\n"
+        + "".join(items)
+        + "  </channel>\n</rss>\n"
+    )
+
+
+# --------------------------------------------------------------------------- #
+# build
+# --------------------------------------------------------------------------- #
+def write(path: Path, content: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(content, encoding="utf-8")
+    print(f"  wrote {path.relative_to(ROOT)}")
+
+
+def main() -> None:
+    print(f"Building {SITE_NAME} for {SITE_URL}")
+    posts = load_posts()
+    for p in posts:
+        p["read"] = reading_time(p["body"])
+
+    pages = []
+    for path in sorted(PAGES_DIR.glob("*.md")):
+        meta, body = split_front_matter(path.read_text(encoding="utf-8"))
+        meta.setdefault("slug", path.stem)
+        meta["_body"] = body
+        pages.append(meta)
+
+    write(ROOT / "index.html", build_home(posts))
+    write(ROOT / "posts" / "index.html", build_posts_index(posts))
+    for p in posts:
+        write(ROOT / "posts" / p["slug"] / "index.html", build_post(p))
+    for pg in pages:
+        write(ROOT / f"{pg['slug']}.html", build_page(pg, pg["_body"]))
+    write(ROOT / "404.html", build_404())
+
+    write(ROOT / "sitemap.xml", build_sitemap(posts, pages))
+    write(ROOT / "rss.xml", build_rss(posts))
+    write(
+        ROOT / "robots.txt",
+        "User-agent: *\nAllow: /\n\n"
+        f"Sitemap: {SITE_URL}/sitemap.xml\n",
+    )
+    write(ROOT / ".nojekyll", "")
+    print(f"Done: {len(posts)} post(s), {len(pages)} page(s).")
+
+
+if __name__ == "__main__":
+    main()
