@@ -7,6 +7,8 @@ last_checked: 2026-12-04
 category: Pricing
 tags: [virtual staging ai, virtual staging pricing, virtual staging cost per photo, real estate marketing, ai interior design]
 thumb: b2-vsai-pricing-thumb.png
+thumb_alt: "An empty apartment with an open kitchen and a wall of windows — the kind of room a stager is paid to furnish."
+thumb_caption: "An empty apartment, not a render: the room is the raw material, and the subscription is what fills it. Photo: CC0, via Openverse."
 excerpt: "The headline is $16 a month. The invoice is $192 a year, the credits expire every month, day-to-dusk is a second subscription, and the refund disappears after ten uploads. Here is the arithmetic nobody puts on the pricing page."
 ---
 
@@ -97,8 +99,10 @@ This is the part of a subscription that arrives by email rather than by banner. 
 
 The pricing page shows a "Cancel anytime" badge. The FAQ answers it precisely, and the two statements are consistent once you read both:
 
-> "Yes, you can cancel your subscription at any time. This means it will not renew at the end of your current billing cycle." — FAQ
->
+> "Yes, you can cancel your subscription at any time. This means it will not renew at the end of your current billing cycle." — FAQ, "Can I cancel my subscription at any time?"
+
+The next answer on the same page is the one that matters for a yearly buyer:
+
 > "No, when you sign up for a yearly plan, you are committing to the full year. This is also why we offer the annual plan at a discounted rate." — FAQ, "Can I cancel my account after 2 months if I sign up for the yearly plan?"
 
 So: cancel and you keep access until the year you paid for runs out. You do not get the remaining months back. The terms of service put the same thing in capitals — no refund or credit "for any unused time on your subscription".
