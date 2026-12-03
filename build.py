@@ -31,7 +31,7 @@ PAGES_DIR = ROOT / "content" / "pages"
 
 SITE_NAME = "DesignRenderLab"
 SITE_URL = os.environ.get("SITE_URL", "https://sis00337.github.io/designrenderlab").rstrip("/")
-AUTHOR = "Minsu Hwang"
+AUTHOR = "DesignRenderLab Editorial Team"
 EMAIL = "sis00337@gmail.com"
 TAGLINE = "Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build."
 DEFAULT_OG = "og-default.png"
@@ -353,6 +353,7 @@ def head(
 <title>{esc(title)}</title>
 <meta name="description" content="{attr(description)}">
 <meta name="author" content="{attr(AUTHOR)}">
+<meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
 <link rel="canonical" href="{attr(canonical)}">
 <meta property="og:type" content="{attr(og_type)}">
 <meta property="og:site_name" content="{SITE_NAME}">
@@ -431,7 +432,7 @@ def site_footer(depth: int) -> str:
     </div>
   </div>
   <div class="wrap foot-base">
-    <p>© {BUILT.year} {SITE_NAME}. Written by {esc(AUTHOR)}. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
+    <p>© {BUILT.year} {SITE_NAME}. Researched and written by the {esc(AUTHOR)}. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
     <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
   </div>
 </footer>"""
@@ -607,8 +608,8 @@ def build_home(posts: list[dict]) -> str:
   <div class="wrap author-band">
     <div class="author-band-text">
       <p class="kicker">Who writes this</p>
-      <h2 class="section-title">Six years installing the cabinets these renders promise.</h2>
-      <p>Trained in interior design at BCIT in British Columbia, then six years installing interiors and custom cabinetry — before moving into construction project controls. Every review here is written from the side of the transaction that has to build the picture.</p>
+      <h2 class="section-title">A research desk that checks the drawing against the site.</h2>
+      <p>The DesignRenderLab Editorial Team is an independent research group that sets each vendor's published prices, licence terms and claims against real drawing and interior fit-out standards — kitchens, millwork, built-ins and the small decisions between a drawing and a finished room. Every review is written from the side of the transaction that has to build the picture.</p>
       <a class="btn btn-ghost" href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a>
     </div>
     <div class="author-band-card">
@@ -709,7 +710,7 @@ def build_post(post: dict) -> str:
             "description": post.get("meta_description", ""),
             "datePublished": post["publish_date"],
             "dateModified": post.get("last_checked", post["publish_date"]),
-            "author": {"@type": "Person", "name": AUTHOR, "url": f"{SITE_URL}/about.html"},
+            "author": {"@type": "Organization", "name": AUTHOR, "url": f"{SITE_URL}/about.html"},
             "publisher": {
                 "@type": "Organization",
                 "name": SITE_NAME,
@@ -758,7 +759,7 @@ def build_post(post: dict) -> str:
       <h1 class="article-title">{esc(post['title'])}</h1>
       <p class="article-standfirst">{esc(post.get('excerpt', ''))}</p>
       <div class="article-meta">
-        <span class="avatar" aria-hidden="true">MH</span>
+        <span class="avatar" aria-hidden="true">DR</span>
         <span class="meta-author">By {esc(AUTHOR)}</span>
         <span class="meta-dot" aria-hidden="true">·</span>
         <time datetime="{post['publish_date']}">Published {fmt_date(post['publish_date'])}</time>
@@ -786,10 +787,10 @@ def build_post(post: dict) -> str:
         {body_html}
         {faq_html}
         <div class="author-card">
-          <span class="avatar avatar-lg" aria-hidden="true">MH</span>
+          <span class="avatar avatar-lg" aria-hidden="true">DR</span>
           <div>
-            <p class="author-name">Written by {esc(AUTHOR)}</p>
-            <p class="author-bio">Trained in interior design at BCIT in Canada, six years installing interiors and custom cabinetry, now in construction project controls. Every tool here is judged by one question: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
+            <p class="author-name">Written by the {esc(AUTHOR)}</p>
+            <p class="author-bio">An independent research desk that holds every tool against real drawing and interior fit-out standards, and against each vendor's own published terms and prices. Every tool here is judged by one question: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
           </div>
         </div>
         <div class="end-cta">

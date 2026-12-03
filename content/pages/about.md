@@ -12,13 +12,13 @@ Most reviews of AI design and virtual staging tools answer a different question 
 
 The question is whether the image survives contact with the build. Did the wall move? Does the sofa fit the door swing? Is that cabinet finish one you can actually order, in the door style the client picked? Will someone be asked to install a pendant light that the AI invented?
 
-Every review on this site is judged against that standard, because the person writing them spent years on the other side of it.
+Every review on this site is judged against that standard, with each claim checked against the vendor's own pages and against the drawing and fit-out standards behind the image.
 
 ## Who writes this
 
-DesignRenderLab is written by **Minsu Hwang**. He trained in interior design at the British Columbia Institute of Technology in Canada, then spent six years installing interiors and custom cabinetry across British Columbia — kitchens, millwork, built-ins, and the long list of small decisions between a drawing and a finished room. He now works in construction project controls on a large-scale project in Korea.
+DesignRenderLab is written by its **Editorial Team**, an independent research desk that compares AI design and virtual staging tools against the standards of the people who actually build the room. Each review sets the vendor's published prices, credit rules, licence terms and marketing claims against real drawing and interior fit-out practice — kitchens, millwork, built-ins, and the long list of small decisions between a drawing and a finished room.
 
-That background is the reason this site exists. There is no shortage of articles telling you which AI staging tool produces the prettiest living room. There is almost nothing written by someone who has had to explain to a client why the island in the picture does not fit in the room — or who knows that a standard base cabinet is 24" deep and 36" high with the counter on, and that no AI renderer knows your cabinet line.
+That standard is the reason this site exists. There is no shortage of articles telling you which AI staging tool produces the prettiest living room. There is almost nothing written by a desk that asks why the island in the picture does not fit in the room — or that knows a standard base cabinet is 24" deep and 36" high with the counter on, and that no AI renderer knows your cabinet line.
 
 ## How we test
 

@@ -284,7 +284,7 @@ If you are a kitchen and bath dealer, a cabinet shop, a design-build firm, or an
 
 And whichever you pick, treat the render as a sales tool and the tape measure as the source of truth. The best outcome of a virtual staging subscription is a client who signs the finish schedule; the worst is a client who asks why the island in the picture does not fit in the room.
 
-**About the author.** Minsu Hwang spent six years installing interiors and custom cabinetry in British Columbia, Canada, and now works in construction project controls. Every tool on this site is judged by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
+**About the author.** The DesignRenderLab Editorial Team is an independent research desk that checks each vendor's published prices and terms against real drawing and interior fit-out standards — kitchens, millwork and built-ins included. Every tool on this site is judged by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
 ## Sources
 
