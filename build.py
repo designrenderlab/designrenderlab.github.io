@@ -35,6 +35,7 @@ AUTHOR = "DesignRenderLab Editorial Team"
 EMAIL = "sis00337@gmail.com"
 TAGLINE = "Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build."
 DEFAULT_OG = "og-default.png"
+GA4_MEASUREMENT_ID = "G-0VMTD618ZX"
 BUILT = dt.date.today()
 
 NAV = [
@@ -354,6 +355,14 @@ def head(
 <meta name="description" content="{attr(description)}">
 <meta name="author" content="{attr(AUTHOR)}">
 <meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
+<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_MEASUREMENT_ID}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', '{GA4_MEASUREMENT_ID}');
+</script>
 <link rel="canonical" href="{attr(canonical)}">
 <meta property="og:type" content="{attr(og_type)}">
 <meta property="og:site_name" content="{SITE_NAME}">
