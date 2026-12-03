@@ -1350,6 +1350,21 @@ td a {
   margin: 1.8em 0;
 }
 
+/* Article tables fit the 720px column: let headers wrap and tighten the cells
+   instead of clipping the last column behind a horizontal scroll. */
+.article-body thead th {
+  white-space: normal;
+  padding: 10px 12px;
+}
+
+.article-body table {
+  font-size: 13.5px;
+}
+
+.article-body tbody td {
+  padding: 11px 12px;
+}
+
 .table-hint {
   display: none;
   margin: 0 0 8px;
