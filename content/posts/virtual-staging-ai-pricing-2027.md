@@ -26,7 +26,7 @@ None of that makes it a bad tool. It makes it a tool you should cost properly be
 
 :::answer
 - **Cheapest entry:** Basic — **$16/month, $192 billed yearly** for 6 photos ($2.67 each). Month-to-month it is $25.
-- **Best value for a working agent:** Standard — **$19/month, $228 a year** for 20 photos ($0.95 each). Same price as Basic's monthly rate, three times the volume.
+- **Best value for a working agent:** Standard — **$19/month, $228 a year** for 20 photos ($0.95 each). Three dollars more than Basic for more than three times the photos.
 - **Best value at real volume:** Professional — **$39/month, $468 a year** for 60 photos ($0.65 each). This is the tier most small brokerages and design-build firms end up on.
 - **The yearly price only wins if you stay 6–8 months.** Break-even is month 5.9 on Professional, 7.7 on Basic. Cancel in month three and the "50% off" has cost you money.
 - **Budget one extra subscription if you need twilight or brightening.** Day-to-dusk and enhancement are a separate Image Editing subscription, priced inside the account, not on the pricing page.
@@ -49,7 +49,7 @@ Two switches decide your bill: the monthly/yearly toggle, and the plan. The togg
 | Professional | $39/mo | $468 | 60 | $0.65 |
 | Enterprise | $79/mo | $948 | 150 | $0.53 |
 
-Paid month to month, the same four plans are $25, $35, $79 and $139 — between 56% and 86% more per month, which is what the yearly discount is actually worth.
+Paid month to month, the same four plans are $25, $35, $79 and $139 — between 56% and 103% more per month, which is what the yearly discount is actually worth.
 
 :::figure /assets/images/b2-vsai-plans-2026-12-04.png
 **Virtual Staging AI's pricing page on 4 December 2026, yearly view.** $16 / $19 / $39 / $79 a month for 6 / 20 / 60 / 150 photos; the yearly total is printed at the foot of each card ($192 / $228 / $468 / $948). Note the "Cancel anytime" badge at the top and the "up to 50% off" label on the toggle — both are answered further down this page. [Open the live page ↗](https://www.virtualstagingai.app/prices)
@@ -75,10 +75,10 @@ The per-photo figure on each card is honest arithmetic: price divided by every p
 | Professional — $39 / 60 photos | $0.65 | $1.30 | $2.60 |
 | Enterprise — $79 / 150 photos | $0.53 | $1.05 | $2.11 |
 
-Read the middle column. An agent who buys Professional because "60 photos for $39" sounds cheap, then stages 20 photos a month, is paying **$1.30 a photo — 37% more than the Standard plan they turned down**, which would have covered the same 20 photos for $0.95 each.
+Read the middle column, then run the case most agents actually live in. Someone buys Professional because "60 photos for $39" sounds cheap, then stages 20 photos a month — and is paying **$1.95 a photo, more than double the $0.95** Standard charges for exactly those 20 uploads. The extra $20 a month bought 40 photos that expired unused.
 
 :::figure /assets/images/b2-cost-per-photo-2026-12-04.png
-**Cost per uploaded photo on each plan, yearly versus monthly billing.** The gap between the two bars is the prepayment discount, and it widens with the tier: $0.58 at his Basic, $1.58 at Professional. Figures from the vendor's pricing page, 4 December 2026.
+**Cost per uploaded photo on each plan, yearly versus monthly billing.** The gap between the two bars is the prepayment discount, and it widens with the tier: $0.58 a photo at Basic, $1.58 at Professional. Figures from the vendor's pricing page, 4 December 2026.
 :::
 
 The rule that follows is unglamorous: **buy the smallest plan that covers your busiest month, not the one that covers your average.** Credits do not roll over, so every unused photo on a bigger plan is money you have already spent and cannot recover.
@@ -115,7 +115,7 @@ So: cancel and you keep access until the year you paid for runs out. You do not 
 
 > "No, unused credits do not roll over. This allows us to better forecast computing needs and ensure system stability for all users. It's also why our annual plans offer credits at a discounted rate." — FAQ
 
-Credits renew on the same day each month as your purchase date. There is no way to bank a quiet month against a busy one, and no credit pack to buy when you overflow: the FAQ's advice for a heavy month is to **upgrade for that month and downgrade afterwards**. Whether the upgrade is prorated mid-cycle is not stated anywhere on the site — ask before you rely on it.
+Credits renew on the same day each month as your purchase date. There is no way to bank a quiet month against a busy one, and no credit pack to buy when you overflow: the FAQ's advice for a heavy month is to **upgrade for that month and downgrade afterwards**. Whether the upgrade is prorated mid-cycle is not stated on the pricing page or in the FAQ — ask support before you rely on it.
 
 :::figure /assets/images/b2-vsai-faq-rollover-2026-12-04.png
 **"No, unused credits do not roll over."** The vendor is unusually candid about why: forecasting compute. The discount on annual billing is the other half of that trade.
@@ -158,9 +158,9 @@ Credits are not rooms. This is where design-build readers get caught, because a 
 | One room, four angles | 4 | $3.80 | $2.60 |
 | One room, four angles + one re-removal | 5 | $4.75 | $3.25 |
 | A three-bed house, one angle each | 6 | $5.70 | $3.90 |
-| A three-bed house, four angles each | 24 | $22.80 (exceeds 20) | $15.60 |
+| Six rooms, four angles each | 24 | Does not fit — needs Professional | $15.60 |
 
-The last row is the honest answer to "how much does virtual staging cost per listing": on a 20-photo plan, a 24-upload month does not fit, and the fix is not an overage pack — it is a Professional month.
+The last row is the honest answer to "how much does virtual staging cost per listing": a 24-upload month does not fit a 20-photo plan at any price, and the fix is not an overage pack — it is a Professional month at $39.
 
 ## Multi-angle: the one place the credit model bites
 
@@ -168,7 +168,7 @@ The pricing page sells "unlimited renders and downloads" per upload, which is ge
 
 Virtual Staging AI's API exposes a variation type called `multi-view-staging`, but it is not sold or described on the customer plan pages, and no credit rule for it is published. Functionally, a second camera angle you upload yourself is a second photo. If you want consistency across four angles, you either stage four uploads and accept four different furniture arrangements, or build a multi-view workflow on the API.
 
-Compare that with Collov AI, whose human-assisted multi-angle is priced explicitly at **20 credits per image with a three-image minimum** and three business days, and whose AI multi-angle consumes 3 credits per image. Do the arithmetic at the Standard tier and the two land in the same place:
+Compare that with Collov AI, whose human-assisted multi-angle is priced explicitly at **20 credits per image with a three-image minimum** and three business days, and whose AI multi-angle consumes 3 credits per image (Collov's plan table, checked 3 December 2026). Do the arithmetic at the Standard tier and the two land in the same place:
 
 - **Virtual Staging AI:** 4 uploads × $0.95 = **$3.80** per four-angle room, staged separately.
 - **Collov AI:** 4 images × 3 credits = 12 credits × $0.32 = **$3.80** per four-angle room, staged consistently.
@@ -214,7 +214,7 @@ Our position: we are in that programme, we disclose it at the top of the page, a
 
 ## Who should buy which plan
 
-- **A solo agent with 1–4 listings a month (4–16 uploads):** **Standard, $19/month yearly.** At $0.95 a photo it is the cheapest way to buy a small volume, and 20 photos leaves room for a second angle on the good listings. Do not buy Professional to "grow into it" — you will pay $1.30 a photo for the privilege.
+- **A solo agent with 1–4 listings a month:** **Basic at $16 while you stay at or under 6 uploads; Standard at $19 the month you go to 7.** The crossover is exact — $16 for 6 photos is cheaper than $19 for 20, but at 7 uploads Basic no longer covers the month, and the $3 step up buys 14 more photos. Do not buy Professional to "grow into it": at 20 uploads it costs $1.95 a photo.
 - **A top producer or small team at 30–60 uploads:** **Professional, $39/month.** It is the tier where the per-photo price ($0.65) finally beats the lower tiers, and it adds "success manager" if you care about support.
 - **A photography studio or brokerage at 150+ uploads:** **Enterprise, $79/month**, or slide up. At 10,000 photos the rate bottoms at $0.40; at 150 it is $0.53. If you are between, the slider prices the middle.
 - **A design-build firm or cabinet dealer:** **Standard to start, and expect to need the Image Editing subscription** for twilight exteriors. Stage finishes with the tool, but take the dimensions from the drawing — no staging render is a fabrication document, and this vendor's terms say the output should not be relied on for construction or structural decisions.
