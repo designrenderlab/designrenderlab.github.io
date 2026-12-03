@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sis00337.github.io/designrenderlab/sitemap.xml
+Sitemap: https://designrenderlab.github.io/sitemap.xml

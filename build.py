@@ -30,7 +30,7 @@ POSTS_DIR = ROOT / "content" / "posts"
 PAGES_DIR = ROOT / "content" / "pages"
 
 SITE_NAME = "DesignRenderLab"
-SITE_URL = os.environ.get("SITE_URL", "https://sis00337.github.io/designrenderlab").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://designrenderlab.github.io").rstrip("/")
 AUTHOR = "DesignRenderLab Editorial Team"
 EMAIL = "sis00337@gmail.com"
 TAGLINE = "Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build."
