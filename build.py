@@ -966,6 +966,14 @@ def main() -> None:
         f"Sitemap: {SITE_URL}/sitemap.xml\n",
     )
     write(ROOT / ".nojekyll", "")
+
+    # root copies so /favicon.ico resolves even for clients that request it directly
+    for name in ("favicon.ico", "favicon.png"):
+        src = ROOT / "assets" / "images" / name
+        if src.exists():
+            shutil.copyfile(src, ROOT / name)
+            print(f"  copied assets/images/{name} -> {name}")
+
     print(f"Done: {len(posts)} post(s), {len(pages)} page(s).")
 
 
