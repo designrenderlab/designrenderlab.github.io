@@ -785,6 +785,37 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         }
     )
 
+    # End-of-article box. Written per post in front matter (end_title / end_body /
+    # end_cta1_label + end_cta1_url / end_cta2_label + end_cta2_url), so a comparison
+    # and a single-tool review each end with advice that fits the article. The
+    # fallback is tool-neutral: it names no vendor, because a post that discusses
+    # one tool should not close by selling another.
+    end_kicker = post.get("end_kicker") or "Before you pay"
+    end_title = post.get("end_title") or "Use the free test before you buy a plan"
+    end_body = post.get("end_body") or (
+        "Every tool in this category gives you a free upload and a refund window measured "
+        "in days, not weeks. Use the free upload on a real room, compare the output to the "
+        "original wall by wall, and pay for one month before you commit to a year."
+    )
+    end_links = []
+    for n in (1, 2):
+        label = post.get(f"end_cta{n}_label")
+        url = post.get(f"end_cta{n}_url")
+        if label and url:
+            href = fix_href(url, depth) if url.startswith("/") else url
+            ext = "" if url.startswith("/") else ' rel="noopener"'
+            cls = "btn" if n == 1 else "btn btn-ghost"
+            end_links.append(f'<a class="{cls}" href="{attr(href)}"{ext}>{esc(label)}</a>')
+    end_html = (
+        '<div class="end-cta">\n'
+        f'          <p class="kicker">{esc(end_kicker)}</p>\n'
+        f'          <h2>{esc(end_title)}</h2>\n'
+        f'          <p>{esc(end_body)}</p>\n'
+    )
+    if end_links:
+        end_html += '          <div class="cta-row">\n            ' + "\n            ".join(end_links) + "\n          </div>\n"
+    end_html += "        </div>"
+
     body = f"""<article class="article">
   <div class="wrap">
     <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -833,15 +864,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
             <p class="author-bio">An independent research desk that holds every tool against real drawing and interior fit-out standards, and against each vendor's own published terms and prices. Every tool here is judged by one question: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
           </div>
         </div>
-        <div class="end-cta">
-          <p class="kicker">Before you buy</p>
-          <h2>Run the one-room test first</h2>
-          <p>Pick one room, upload the same photo to both free trials, and score walls, scale, light and realism before you pay for a year. Both tools cap refunds at about ten images and seven days.</p>
-          <div class="cta-row">
-            <a class="btn" href="https://collov.ai/pricing" rel="noopener">Collov AI pricing →</a>
-            <a class="btn btn-ghost" href="https://www.virtualstagingai.app/prices" rel="noopener">Virtual Staging AI pricing →</a>
-          </div>
-        </div>
+        {end_html}
       </div>
     </div>
   </div>
