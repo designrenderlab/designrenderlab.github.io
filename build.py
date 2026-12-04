@@ -518,11 +518,18 @@ def load_posts() -> list[dict]:
 
 def card(post: dict, depth: int, big: bool = False) -> str:
     thumb = post.get("thumb", "")
+    full = rel(depth, "assets/images/" + thumb) if thumb else ""
+    if thumb.endswith(".png"):
+        small = rel(depth, "assets/images/" + thumb.replace(".png", "-800.png"))
+        srcset = f' srcset="{attr(small)} 800w, {attr(full)} 1200w" sizes="(max-width: 760px) 92vw, 560px"'
+        src = small
+    else:
+        # JPEG thumbnails are shipped at 1200x675 only; no 800px variant to switch to.
+        srcset = ""
+        src = full
     media = (
         f'<a class="card-media" href="{attr(rel(depth, f"posts/{post["slug"]}/"))}" tabindex="-1" aria-hidden="true">'
-        f'<img src="{attr(rel(depth, "assets/images/" + thumb.replace(".png", "-800.png")))}" '
-        f'srcset="{attr(rel(depth, "assets/images/" + thumb.replace(".png", "-800.png")))} 800w, '
-        f'{attr(rel(depth, "assets/images/" + thumb))} 1200w" sizes="(max-width: 760px) 92vw, 560px" '
+        f'<img src="{attr(src)}"{srcset} '
         f'alt="" width="800" height="450" loading="lazy"></a>'
         if thumb
         else ""
