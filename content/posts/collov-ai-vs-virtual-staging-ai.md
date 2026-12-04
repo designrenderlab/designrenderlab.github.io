@@ -12,9 +12,9 @@ end_kicker: Before you buy
 end_title: Run the one-room test first
 end_body: "Pick one room, upload the same photo to both free trials, and score walls, scale, light and realism before you pay for a year. Both tools cap refunds at about ten images and seven days."
 end_cta1_label: Collov AI pricing →
-end_cta1_url: https://collov.ai/pricing
+end_cta1_url: https://collov.ai/pricing?via=min-soo
 end_cta2_label: Virtual Staging AI pricing →
-end_cta2_url: https://www.virtualstagingai.app/prices
+end_cta2_url: https://www.virtualstagingai.app/prices?via=min-soo
 ---
 
 *Prices are in USD and exclude tax; every number links back to the vendor's own page at the bottom.*
@@ -36,8 +36,8 @@ The difference shows up one step later, when the image has to survive a client m
 :::
 
 :::cta
-[Collov AI — plans and pricing →](https://collov.ai/pricing)
-[Virtual Staging AI — plans and pricing →](https://www.virtualstagingai.app/prices)
+[Collov AI — plans and pricing →](https://collov.ai/pricing?via=min-soo)
+[Virtual Staging AI — plans and pricing →](https://www.virtualstagingai.app/prices?via=min-soo)
 :::
 
 ## Why this comparison is different
@@ -137,10 +137,10 @@ If you want one sentence: **Collov is a design surface with staging attached; Vi
 | Enterprise | $170 | 526 | $0.32 |
 
 :::figure /assets/images/b1-collov-plans-2026-12-03.png
-**Collov AI's plan cards, captured 3 December 2026.** The yearly tab is the one the site shows by default, and the card price is the yearly-billing monthly rate: $19 / $49 / $79 / $127 a month for 60 / 150 / 263 / 526 photo credits — $228 / $588 / $948 / $1,524 charged once a year. [Open the live page ↗](https://collov.ai/pricing)
+**Collov AI's plan cards, captured 3 December 2026.** The yearly tab is the one the site shows by default, and the card price is the yearly-billing monthly rate: $19 / $49 / $79 / $127 a month for 60 / 150 / 263 / 526 photo credits — $228 / $588 / $948 / $1,524 charged once a year. [Open the live page ↗](https://collov.ai/pricing?via=min-soo)
 :::
 
-[Check Collov's current pricing →](https://collov.ai/pricing)
+[Check Collov's current pricing →](https://collov.ai/pricing?via=min-soo)
 
 Extra photos on Collov cost **$0.24 each** on yearly plans and **$0.32 each** on monthly plans. That is worth doing the arithmetic on: if you overflow by 20 photos in a month, buying 20 add-on photos at the yearly rate costs about $4.80, while jumping from Standard to Advanced costs $30 more *every* month. Buy overage; do not upgrade reflexively.
 
@@ -153,7 +153,7 @@ Extra photos on Collov cost **$0.24 each** on yearly plans and **$0.32 each** on
 | Professional | $39 | $468 | 60 | $0.65 |
 | Enterprise | $79 | $948 | 150 | $0.53 |
 
-[Check Virtual Staging AI's current pricing →](https://www.virtualstagingai.app/prices)
+[Check Virtual Staging AI's current pricing →](https://www.virtualstagingai.app/prices?via=min-soo)
 
 ### Virtual Staging AI — billed monthly
 
@@ -165,7 +165,7 @@ Extra photos on Collov cost **$0.24 each** on yearly plans and **$0.32 each** on
 | Enterprise | $139 | 150 | $0.93 |
 
 :::figure /assets/images/b1-vsai-plans-2026-12-03.png
-**Virtual Staging AI's pricing page, captured 3 December 2026.** Yearly billing, as the site shows it: $16 / $19 / $39 / $79 a month for 6 / 20 / 60 / 150 photos, with the per-photo rate printed on each card ($2.67 / $0.95 / $0.65 / $0.53). [Open the live page ↗](https://www.virtualstagingai.app/prices)
+**Virtual Staging AI's pricing page, captured 3 December 2026.** Yearly billing, as the site shows it: $16 / $19 / $39 / $79 a month for 6 / 20 / 60 / 150 photos, with the per-photo rate printed on each card ($2.67 / $0.95 / $0.65 / $0.53). [Open the live page ↗](https://www.virtualstagingai.app/prices?via=min-soo)
 :::
 
 Two rules that are easy to miss on both:

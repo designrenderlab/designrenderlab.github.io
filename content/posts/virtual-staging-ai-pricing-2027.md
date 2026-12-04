@@ -14,7 +14,7 @@ end_kicker: Before you subscribe
 end_title: Spend one credit before you spend $192
 end_body: "The free upload is a real test — no account, no card, three outputs — but it is watermarked and locked to a bedroom or a living room. Run it on a room you know, compare every output to the original wall by wall, then buy one month at $25 before you commit to a year at $16."
 end_cta1_label: Virtual Staging AI pricing →
-end_cta1_url: https://www.virtualstagingai.app/prices
+end_cta1_url: https://www.virtualstagingai.app/prices?via=min-soo
 end_cta2_label: Collov AI vs Virtual Staging AI →
 end_cta2_url: /posts/collov-ai-vs-virtual-staging-ai/
 ---
@@ -39,7 +39,7 @@ That list is accurate and incomplete — not through any trick, but because a su
 :::
 
 :::cta
-[Virtual Staging AI — current plans →](https://www.virtualstagingai.app/prices)
+[Virtual Staging AI — current plans →](https://www.virtualstagingai.app/prices?via=min-soo)
 [Compare it against Collov AI →](/posts/collov-ai-vs-virtual-staging-ai/)
 :::
 
@@ -57,7 +57,7 @@ Two switches decide your bill: the monthly/yearly toggle and the plan. The toggl
 Month to month, the same four are $25, $35, $79 and $139 — 56% to 103% more per month. That gap is what the yearly discount is worth.
 
 :::figure /assets/images/b2-vsai-plans-2026-12-04.png
-**The pricing page on 4 December 2026, yearly view.** $16 / $19 / $39 / $79 a month for 6 / 20 / 60 / 150 photos, with the yearly total printed at the foot of each card. The "Cancel anytime" badge and "up to 50% off" toggle are both answered below. [Open the live page ↗](https://www.virtualstagingai.app/prices)
+**The pricing page on 4 December 2026, yearly view.** $16 / $19 / $39 / $79 a month for 6 / 20 / 60 / 150 photos, with the yearly total printed at the foot of each card. The "Cancel anytime" badge and "up to 50% off" toggle are both answered below. [Open the live page ↗](https://www.virtualstagingai.app/prices?via=min-soo)
 :::
 
 Two feature differences matter later. **Image storage forever** starts at Standard, so a re-downloadable library is a reason to skip Basic. **API access** is Enterprise only: automated listing workflows start at $79, not $39.

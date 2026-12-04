@@ -86,6 +86,21 @@ def fix_href(href: str, depth: int) -> str:
     return href
 
 
+# Affiliate tracking parameters used by the programs this site belongs to
+# (Rewardful "?via=" and FirstPromoter "?fpr="). A link carrying one of them is
+# a paid endorsement: mark it sponsored so search engines and readers see it as
+# what it is, on top of the disclosure line every post carries.
+AFFILIATE_PARAMS = ("?via=", "&via=", "?fpr=", "&fpr=")
+
+
+def link_rel(href: str) -> str:
+    if any(p in href for p in AFFILIATE_PARAMS):
+        return ' rel="sponsored noopener"'
+    if href.startswith("http"):
+        return ' rel="noopener"'
+    return ""
+
+
 def plain(s: str) -> str:
     """Markdown-ish text -> plain text (for meta descriptions, JSON-LD)."""
     s = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", s)
@@ -130,7 +145,10 @@ def inline(s: str, depth: int = 0) -> str:
     )
     s = re.sub(
         r"\[([^\]]+)\]\(([^)\s]+)\)",
-        lambda m: stash(f'<a href="{attr(fix_href(m.group(2), depth))}">{esc(m.group(1))}</a>'),
+        lambda m: stash(
+            f'<a href="{attr(fix_href(m.group(2), depth))}"'
+            f'{link_rel(fix_href(m.group(2), depth))}>{esc(m.group(1))}</a>'
+        ),
         s,
     )
     s = esc(s)
@@ -141,7 +159,7 @@ def inline(s: str, depth: int = 0) -> str:
         while url and url[-1] in ".,;:)":
             trail = url[-1] + trail
             url = url[:-1]
-        return stash(f'<a href="{attr(url)}" rel="noopener">{esc(url)}</a>') + trail
+        return stash(f'<a href="{attr(url)}"{link_rel(url)}>{esc(url)}</a>') + trail
 
     s = re.sub(r"(https?://[^\s<|]+)", autolink, s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
@@ -223,7 +241,9 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
             if cls == "cta":
                 links = re.findall(r"\[([^\]]+)\]\(([^)\s]+)\)", inner_md)
                 btns = "".join(
-                    f'<a class="btn" href="{attr(fix_href(h, depth))}">{esc(t)}</a>' for t, h in links
+                    f'<a class="btn" href="{attr(fix_href(h, depth))}"'
+                    f'{link_rel(fix_href(h, depth))}>{esc(t)}</a>'
+                    for t, h in links
                 )
                 out.append(f'<div class="cta-row">{btns}</div>')
             elif cls == "figure":
@@ -803,7 +823,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         url = post.get(f"end_cta{n}_url")
         if label and url:
             href = fix_href(url, depth) if url.startswith("/") else url
-            ext = "" if url.startswith("/") else ' rel="noopener"'
+            ext = "" if url.startswith("/") else link_rel(url)
             cls = "btn" if n == 1 else "btn btn-ghost"
             end_links.append(f'<a class="{cls}" href="{attr(href)}"{ext}>{esc(label)}</a>')
     end_html = (
