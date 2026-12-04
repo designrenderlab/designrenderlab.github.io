@@ -74,6 +74,7 @@ Both tools were set to **Living room** and **Modern**, nothing else changed, and
 Four things in that table are worth more than the rest.
 
 **The free tiers do not hand you the same thing.** Virtual Staging AI's demo returned three outputs at 1,536 px, offered no way to download them, and saved nothing to the account. Collov gave four variations per generation, spent one of five free credits, and let us download a watermarked JPG — with 2K, watermark removal and the staging disclaimer behind "Upgrade".
+
 **One credit really is four images.** The pricing table says "1 photo credit per generation" while the terms say "1 credit per successfully generated 4 images". Our run settles it — the counter went 5 to 4, four variations came back — and so does Collov's pricing FAQ: *"4 renders per version"*. Budget one credit per room, not per picture.
 
 **The window is where these tools separate.** At 3× zoom, Virtual Staging AI's window bay is effectively the original photo: same mullions, blind box, reflections, sill line. Collov keeps the geometry but re-renders the outside world softer and turns the sill into a styled ledge. Only one is safe if a buyer will stand in that room and compare.
@@ -118,6 +119,7 @@ Collov began as an interior design service with human designers and grew into an
 **Collov — cons.** The credit maths stays murky above standard staging (3 credits for AI multi-angle, 20 for human-assisted), and the terms and pricing table do not describe it the same way. Panoramas and 3D tours are Beta. Its upload step assumes furniture to remove. No MLS compliance guarantee.
 
 **Virtual Staging AI — pros.** The fastest route from photo to clean listing image, few decisions, no watermark on paid plans, unlimited regenerations once a photo is uploaded. Cheapest entry point at $16. Zillow ownership, a documented v2 API, terms unusually clear on ownership.
+
 **Virtual Staging AI — cons.** Most expensive per photo at volume ($0.65 at 60 a month). No finish or millwork editing on its plan pages. Multi-angle is an API capability, not a plan feature. The free demo cannot be downloaded, so a test on the free tier ends at your screen.
 
 ## Pricing, exactly as published
