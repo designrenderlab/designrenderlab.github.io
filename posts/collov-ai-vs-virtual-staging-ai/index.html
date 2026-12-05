@@ -314,7 +314,7 @@
   function run() {
     var day = utcDay();
     count("today", day, "today." + day).then(function (v) { paint("today", v); }, function () { paint("today", null); });
-    count("total", TOTAL_KEY, "total").then(function (v) { paint("total", v); }, function () { paint("total", null); });
+    count("total", TOTAL_KEY, "today." + day).then(function (v) { paint("total", v); }, function () { paint("total", null); });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);

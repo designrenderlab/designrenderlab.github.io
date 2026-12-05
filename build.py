@@ -500,10 +500,12 @@ def counter_script() -> str:
     """Footer visitor counter, inlined so it runs on every generated page.
 
     Two keys are read from the counter service: today's date key (UTC) and the
-    running total. A session that has not been seen yet increments both; a
-    session that has already been counted only reads them, so clicking through
-    the site cannot inflate the numbers. If the service is unreachable the
-    badge keeps its em-dash placeholder instead of printing a wrong figure.
+    running total. One session-day marker in sessionStorage covers both, so a
+    browser counts once a day and only reads after that, whether the reader is
+    reloading the page, moving between pages, or coming back later the same
+    day. Both keys move together, so Total never falls behind Today. If the
+    service is unreachable the badge keeps its em-dash placeholder instead of
+    printing a wrong figure.
     """
     return f"""<script>
 /* Visitor counter — count this visit once per browser session, then read. */
@@ -559,7 +561,7 @@ def counter_script() -> str:
   function run() {{
     var day = utcDay();
     count("today", day, "today." + day).then(function (v) {{ paint("today", v); }}, function () {{ paint("today", null); }});
-    count("total", TOTAL_KEY, "total").then(function (v) {{ paint("total", v); }}, function () {{ paint("total", null); }});
+    count("total", TOTAL_KEY, "today." + day).then(function (v) {{ paint("total", v); }}, function () {{ paint("total", null); }});
   }}
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
