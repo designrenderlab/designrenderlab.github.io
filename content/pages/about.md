@@ -25,7 +25,7 @@ That standard is the reason this site exists. There is no shortage of articles t
 1. **We cite the vendor, not the brochure.** Prices, credit rules, watermark policies, licence terms and refund windows are read on the vendor's own pricing page, product page and terms of service. Every claim in a comparison carries the date it was checked and a link to the page it came from.
 2. **We say what is not published.** If a vendor does not publish its free allowance, its cookie window or its refund cap, the review says so. A gap is information; guessing is not.
 3. **We flag the vendor's own contradictions.** Vendors' pricing pages and terms of service disagree more often than you would expect. When they do, both versions are quoted.
-4. **We test with our own photos.** Tool trials are run on our own room photographs, with the same photo, the same room type and the same style across tools. Where a visual comparison has not been completed yet, the page says that plainly instead of filling the space with an illustration.
+4. **We test both tools on one photo.** A trial runs the same file through each tool, with the same room type and the same style, so what changes between the two renders is the tool and not the photograph. Where a visual comparison has not been completed yet, the page says that plainly instead of filling the space with an illustration.
 5. **We re-check.** Comparisons are revisited each quarter, and the date at the top of each article is the date of the last check, not the date it was first written.
 
 ## What we do not do

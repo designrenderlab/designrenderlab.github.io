@@ -642,8 +642,8 @@ def build_home(posts: list[dict]) -> str:
       </div>
       <div class="rule">
         <p class="rule-num">02</p>
-        <h3>Our own photographs</h3>
-        <p>Tool trials run on our own room photos — same photo, same room type, same style across tools. Where a visual test is still pending, the page says that plainly.</p>
+        <h3>One photo, both tools</h3>
+        <p>Tool trials run side by side on the same empty-room photo — one file, the same room type and the same style for each tool, so the difference is the tool and not the picture. Where a visual test is still pending, the page says that plainly.</p>
       </div>
       <div class="rule">
         <p class="rule-num">03</p>
