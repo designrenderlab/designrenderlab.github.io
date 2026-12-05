@@ -1671,22 +1671,22 @@ td a {
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #526078;
+  color: #8496ad;
 }
 
 .foot-stats .stat-value {
-  color: #94a3b8;
+  color: #cbd5e1;
   font-weight: 600;
   letter-spacing: 0.01em;
   min-width: 1ch;
 }
 
 .foot-stats .stat-value.is-live {
-  color: #e2e8f0;
+  color: #f8fafc;
 }
 
 .foot-stats .stat-sep {
-  color: #334155;
+  color: #4b5b71;
 }
 
 @media (max-width: 720px) {
