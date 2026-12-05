@@ -1,7 +1,8 @@
 ---
 title: "Virtual Staging AI Pricing in 2027: $16 to $79 a Month — and What a Photo Really Costs"
+seo_title: "Virtual Staging AI Pricing 2027: $16 to $79 a Month"
 slug: virtual-staging-ai-pricing-2027
-meta_description: "Virtual Staging AI's real 2026–27 pricing: $16–$79 a month, $0.53–$2.67 per photo, monthly vs yearly totals, credit rollover rules, the separate Image Editing subscription, refund limits, and what the free upload actually returns — tested 4 December 2026."
+meta_description: "Virtual Staging AI's 2026–27 pricing: $16–$79 a month, $0.53–$2.67 per photo, rollover rules, refund limits, and what the free upload really returns."
 publish_date: 2026-12-04
 last_checked: 2026-12-04
 category: Pricing

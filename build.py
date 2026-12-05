@@ -389,12 +389,16 @@ def head(
     og_image: str = DEFAULT_OG,
     jsonld: str = "",
     extra_head: str = "",
+    title_tag: str | None = None,
 ) -> str:
+    """title_tag, when given, is what goes inside <title> (kept at 60 characters
+    or fewer so search results keep it whole); title stays the longer headline
+    used for og:title and twitter:title."""
     a = lambda p: attr(rel(depth, p))
     image = og_image if og_image.startswith("http") else f"{SITE_URL}/assets/images/{og_image}"
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)}</title>
+<title>{esc(title_tag or title)}</title>
 <meta name="description" content="{attr(description)}">
 <meta name="author" content="{attr(AUTHOR)}">
 <meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
@@ -570,11 +574,11 @@ def counter_script() -> str:
 </script>"""
 
 
-def page_shell(title, description, canonical, body, depth=0, active="", og_type="website", og_image=DEFAULT_OG, jsonld="", body_class="", extra_head="") -> str:
+def page_shell(title, description, canonical, body, depth=0, active="", og_type="website", og_image=DEFAULT_OG, jsonld="", body_class="", extra_head="", title_tag=None) -> str:
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-{head(title, description, canonical, depth, og_type, og_image, jsonld, extra_head)}
+{head(title, description, canonical, depth, og_type, og_image, jsonld, extra_head, title_tag)}
 </head>
 <body class="{body_class}">
 {site_header(depth, active)}
@@ -606,6 +610,25 @@ def load_posts() -> list[dict]:
     return posts
 
 
+def img_alt(post: dict, limit: int = 160) -> str:
+    """A real, descriptive alt for a card thumbnail.
+
+    Search engines and screen readers both want text that says what the picture
+    shows, so the post's own thumb_alt is used where it has one, then the
+    excerpt, then the title. Text longer than the limit is cut at a sentence
+    end, or at a word boundary when the sentence is longer still.
+    """
+    alt = post.get("thumb_alt") or post.get("excerpt") or post.get("title", "")
+    alt = re.sub(r"\s+", " ", alt).strip()
+    if len(alt) > limit:
+        sentence = re.match(r".*[.!?](?=\s|$)", alt[:limit])
+        if sentence and len(sentence.group(0)) >= 60:
+            alt = sentence.group(0)
+        else:
+            alt = alt[:limit].rsplit(" ", 1)[0].rstrip(" ,.;:\u2014-")
+    return alt or f"{post.get('title', 'Design render')} \u2014 cover image"
+
+
 def card(post: dict, depth: int, big: bool = False) -> str:
     thumb = post.get("thumb", "")
     full = rel(depth, "assets/images/" + thumb) if thumb else ""
@@ -618,9 +641,9 @@ def card(post: dict, depth: int, big: bool = False) -> str:
         srcset = ""
         src = full
     media = (
-        f'<a class="card-media" href="{attr(rel(depth, f"posts/{post["slug"]}/"))}" tabindex="-1" aria-hidden="true">'
+        f'<a class="card-media" href="{attr(rel(depth, f"posts/{post["slug"]}/"))}" tabindex="-1">'
         f'<img src="{attr(src)}"{srcset} '
-        f'alt="" width="800" height="450" loading="lazy"></a>'
+        f'alt="{attr(img_alt(post))}" width="800" height="450" loading="lazy"></a>'
         if thumb
         else ""
     )
@@ -770,15 +793,25 @@ def build_home(posts: list[dict]) -> str:
     })}"""
 
     title = "DesignRenderLab — Independent tests of AI design & virtual staging tools"
-    desc = "Hands-on tests of AI interior design, render and virtual staging software for design-build pros: real prices, credit rules, licence terms and what survives a kitchen or cabinet render."
-    return page_shell(title, desc, SITE_URL + "/", body, depth, "home", jsonld=jsonld, og_image=DEFAULT_OG)
+    desc = "Independent tests of AI interior design, render and virtual staging tools: real prices, credit rules and licence terms, checked on each vendor's own pages."
+    return page_shell(
+        title,
+        desc,
+        SITE_URL + "/",
+        body,
+        depth,
+        "home",
+        jsonld=jsonld,
+        og_image=DEFAULT_OG,
+        title_tag="DesignRenderLab — AI Design & Virtual Staging Tool Tests",
+    )
 
 
 def build_posts_index(posts: list[dict]) -> str:
     depth = 1
     items = "".join(
         f"""<li class="archive-item">
-  <a class="archive-thumb" href="{attr(p['slug'] + '/')}" tabindex="-1" aria-hidden="true">{f'<img src="{attr(rel(depth, "assets/images/" + p["thumb"]))}" alt="" width="800" height="450" loading="lazy">' if p.get('thumb') else ''}</a>
+  <a class="archive-thumb" href="{attr(p['slug'] + '/')}" tabindex="-1">{f'<img src="{attr(rel(depth, "assets/images/" + p["thumb"]))}" alt="{attr(img_alt(p))}" width="800" height="450" loading="lazy">' if p.get('thumb') else ''}</a>
   <div class="archive-body">
     <p class="card-kicker">{esc(p.get('category', 'Test'))} <span>·</span> {p['read']} min read</p>
     <h2 class="archive-title"><a href="{attr(p['slug'] + '/')}">{esc(p['title'])}</a></h2>
@@ -999,6 +1032,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         og_image=thumb if post.get("thumb") else DEFAULT_OG,
         jsonld=jsonld,
         body_class="is-article",
+        title_tag=post.get("seo_title") or None,
     )
 
 
