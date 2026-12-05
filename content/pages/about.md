@@ -2,7 +2,7 @@
 title: "About DesignRenderLab"
 slug: about
 description: "Who writes DesignRenderLab, how the tests are run, and the one question every review here has to answer: will this survive the build?"
-updated: 2026-12-03
+updated: 2026-12-05
 lede: "An independent test bench for the software that interior designers, home stagers, cabinet shops and design-build firms use to show clients what a room will look like."
 ---
 
