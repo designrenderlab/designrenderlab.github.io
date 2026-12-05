@@ -303,17 +303,18 @@
     }
   }
 
-  function count(name, key) {
-    var already = seen(name);
+  function count(name, key, marker) {
+    var already = seen(marker);
     return read((already ? "/get/" : "/hit/") + NS + "/" + key).then(function (data) {
-      if (!already && data && typeof data.value === "number") mark(name);
+      if (!already && data && typeof data.value === "number") mark(marker);
       return data.value;
     });
   }
 
   function run() {
-    count("today", utcDay()).then(function (v) { paint("today", v); }, function () { paint("today", null); });
-    count("total", TOTAL_KEY).then(function (v) { paint("total", v); }, function () { paint("total", null); });
+    var day = utcDay();
+    count("today", day, "today." + day).then(function (v) { paint("today", v); }, function () { paint("today", null); });
+    count("total", TOTAL_KEY, "total").then(function (v) { paint("total", v); }, function () { paint("total", null); });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
