@@ -38,7 +38,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=2026-12-05">
 
 
 </head>
@@ -71,7 +71,7 @@
     <p class="kicker">DesignRenderLab</p>
     <h1>Privacy Policy</h1>
     
-    <p class="page-updated">Last updated 3 December 2026</p>
+    <p class="page-updated">Last updated 5 December 2026</p>
   </div>
 </section>
 <section class="section section-page">
@@ -84,6 +84,7 @@
 <h2 id="what-we-collect">What we collect</h2>
 <p><strong>Information you give us.</strong> If you send an email to the address above, we receive your email address, your name if you include it, and whatever you write. We use it to reply to you and to correct the site where relevant. We do not add you to a mailing list, and we do not sell or share your message.</p>
 <p><strong>Technical information from your visit.</strong> This site is hosted on GitHub Pages (GitHub, Inc., a Microsoft company). Like any web host, GitHub processes the request your browser makes — including your IP address, the page requested, the referring page, the browser and operating system — in order to deliver the page and to protect the service. GitHub's handling of that data is described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" rel="noopener">GitHub Privacy Statement</a>. We do not receive a visitor-level log from GitHub and cannot identify individual readers from it.</p>
+<p><strong>Visit counter.</strong> The Today and Total figures in the footer are served by a free counter service, <a href="https://abacus.jasoncameron.dev" rel="noopener">abacus.jasoncameron.dev</a>. Your browser requests two numbers from that service, which means it sees your IP address and the usual request information. The script sets no cookies: it uses your browser's session storage only to remember that this visit has already been counted, so moving between pages does not inflate the figures. We see the two aggregate numbers, never a list of individual visitors.</p>
 <p><strong>No accounts, no payments.</strong> We do not process payments on this site, and we do not collect names, postal addresses or card details.</p>
 <h2 id="cookies">Cookies</h2>
 <p>A cookie is a small text file a site stores in your browser. We do not set cookies for accounts, for advertising, or for tracking of our own. Cookies can still reach your browser in the following ways:</p>
@@ -143,8 +144,73 @@
   <div class="wrap foot-base">
     <p>© 2026 DesignRenderLab. Researched and written by the DesignRenderLab Editorial Team. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
     <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
+    <p class="foot-stats" id="visit-stats" aria-label="Page views today and in total" title="Page views, counted once per browser session. Today rolls over at 00:00 UTC.">
+      <span class="stat"><span class="stat-label">Today</span><span class="stat-value" data-stat="today">&#8212;</span></span>
+      <span class="stat-sep" aria-hidden="true">·</span>
+      <span class="stat"><span class="stat-label">Total</span><span class="stat-value" data-stat="total">&#8212;</span></span>
+    </p>
   </div>
 </footer>
 <script src="assets/js/main.js" defer></script>
+<script>
+/* Visitor counter — count this visit once per browser session, then read. */
+(function () {
+  "use strict";
+  var API = "https://abacus.jasoncameron.dev";
+  var NS = "designrenderlab";
+  var TOTAL_KEY = "total-visits";
+  var SEEN = "drl.seen.";
+
+  function utcDay() {
+    var d = new Date();
+    var p = function (n) { return n < 10 ? "0" + n : "" + n; };
+    return d.getUTCFullYear() + "-" + p(d.getUTCMonth() + 1) + "-" + p(d.getUTCDate());
+  }
+
+  function seen(key) {
+    try { return window.sessionStorage.getItem(SEEN + key) === "1"; } catch (e) { return false; }
+  }
+
+  function mark(key) {
+    try { window.sessionStorage.setItem(SEEN + key, "1"); } catch (e) {}
+  }
+
+  function read(path) {
+    return fetch(API + path, { cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" })
+      .then(function (r) {
+        if (r.status === 404) return { value: 0 };
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      });
+  }
+
+  function paint(name, value) {
+    var el = document.querySelector('[data-stat="' + name + '"]');
+    if (!el) return;
+    if (typeof value === "number" && isFinite(value) && value >= 0) {
+      el.textContent = value.toLocaleString("en-US");
+      el.classList.add("is-live");
+    } else {
+      el.textContent = "—";
+    }
+  }
+
+  function count(name, key) {
+    var already = seen(name);
+    return read((already ? "/get/" : "/hit/") + NS + "/" + key).then(function (data) {
+      if (!already && data && typeof data.value === "number") mark(name);
+      return data.value;
+    });
+  }
+
+  function run() {
+    count("today", utcDay()).then(function (v) { paint("today", v); }, function () { paint("today", null); });
+    count("total", TOTAL_KEY).then(function (v) { paint("total", v); }, function () { paint("total", null); });
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
+  else run();
+})();
+</script>
 </body>
 </html>

@@ -38,6 +38,16 @@ DEFAULT_OG = "og-default.png"
 GA4_MEASUREMENT_ID = "G-0VMTD618ZX"
 BUILT = dt.date.today()
 
+# Visitor counter. A free third-party counter service backs the Today/Total
+# numbers in the footer, because GitHub Pages cannot run a server of its own.
+# "Today" is a date key under the same namespace, so it rolls over at 00:00 UTC;
+# "Total" is one running key. A page view is counted once per browser session
+# (sessionStorage), so moving between pages shows the same numbers.
+COUNTER_API = "https://abacus.jasoncameron.dev"
+COUNTER_NAMESPACE = "designrenderlab"
+COUNTER_TOTAL_KEY = "total-visits"
+STYLE_VERSION = "2026-12-05"
+
 NAV = [
     ("index.html", "Home", "home"),
     ("posts/index.html", "Tests", "tests"),
@@ -419,7 +429,7 @@ def head(
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{a('assets/css/style.css')}">
+<link rel="stylesheet" href="{a('assets/css/style.css')}?v={STYLE_VERSION}">
 {jsonld}
 {extra_head}"""
 
@@ -477,8 +487,84 @@ def site_footer(depth: int) -> str:
   <div class="wrap foot-base">
     <p>© {BUILT.year} {SITE_NAME}. Researched and written by the {esc(AUTHOR)}. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
     <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
+    <p class="foot-stats" id="visit-stats" aria-label="Page views today and in total" title="Page views, counted once per browser session. Today rolls over at 00:00 UTC.">
+      <span class="stat"><span class="stat-label">Today</span><span class="stat-value" data-stat="today">&#8212;</span></span>
+      <span class="stat-sep" aria-hidden="true">·</span>
+      <span class="stat"><span class="stat-label">Total</span><span class="stat-value" data-stat="total">&#8212;</span></span>
+    </p>
   </div>
 </footer>"""
+
+
+def counter_script() -> str:
+    """Footer visitor counter, inlined so it runs on every generated page.
+
+    Two keys are read from the counter service: today's date key (UTC) and the
+    running total. A session that has not been seen yet increments both; a
+    session that has already been counted only reads them, so clicking through
+    the site cannot inflate the numbers. If the service is unreachable the
+    badge keeps its em-dash placeholder instead of printing a wrong figure.
+    """
+    return f"""<script>
+/* Visitor counter — count this visit once per browser session, then read. */
+(function () {{
+  "use strict";
+  var API = "{COUNTER_API}";
+  var NS = "{COUNTER_NAMESPACE}";
+  var TOTAL_KEY = "{COUNTER_TOTAL_KEY}";
+  var SEEN = "drl.seen.";
+
+  function utcDay() {{
+    var d = new Date();
+    var p = function (n) {{ return n < 10 ? "0" + n : "" + n; }};
+    return d.getUTCFullYear() + "-" + p(d.getUTCMonth() + 1) + "-" + p(d.getUTCDate());
+  }}
+
+  function seen(key) {{
+    try {{ return window.sessionStorage.getItem(SEEN + key) === "1"; }} catch (e) {{ return false; }}
+  }}
+
+  function mark(key) {{
+    try {{ window.sessionStorage.setItem(SEEN + key, "1"); }} catch (e) {{}}
+  }}
+
+  function read(path) {{
+    return fetch(API + path, {{ cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" }})
+      .then(function (r) {{
+        if (r.status === 404) return {{ value: 0 }};
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      }});
+  }}
+
+  function paint(name, value) {{
+    var el = document.querySelector('[data-stat="' + name + '"]');
+    if (!el) return;
+    if (typeof value === "number" && isFinite(value) && value >= 0) {{
+      el.textContent = value.toLocaleString("en-US");
+      el.classList.add("is-live");
+    }} else {{
+      el.textContent = "\u2014";
+    }}
+  }}
+
+  function count(name, key) {{
+    var already = seen(name);
+    return read((already ? "/get/" : "/hit/") + NS + "/" + key).then(function (data) {{
+      if (!already && data && typeof data.value === "number") mark(name);
+      return data.value;
+    }});
+  }}
+
+  function run() {{
+    count("today", utcDay()).then(function (v) {{ paint("today", v); }}, function () {{ paint("today", null); }});
+    count("total", TOTAL_KEY).then(function (v) {{ paint("total", v); }}, function () {{ paint("total", null); }});
+  }}
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
+  else run();
+}})();
+</script>"""
 
 
 def page_shell(title, description, canonical, body, depth=0, active="", og_type="website", og_image=DEFAULT_OG, jsonld="", body_class="", extra_head="") -> str:
@@ -494,6 +580,7 @@ def page_shell(title, description, canonical, body, depth=0, active="", og_type=
 </main>
 {site_footer(depth)}
 <script src="{attr(rel(depth, 'assets/js/main.js'))}" defer></script>
+{counter_script()}
 </body>
 </html>
 """

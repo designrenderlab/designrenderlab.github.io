@@ -1647,6 +1647,54 @@ td a {
   color: #475569;
 }
 
+/* ---------- visitor counter (footer) ---------- */
+.foot-base .foot-stats {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 0 auto;
+  padding: 0;
+  font-size: 11.5px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.foot-stats .stat {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.foot-stats .stat-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #526078;
+}
+
+.foot-stats .stat-value {
+  color: #94a3b8;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  min-width: 1ch;
+}
+
+.foot-stats .stat-value.is-live {
+  color: #e2e8f0;
+}
+
+.foot-stats .stat-sep {
+  color: #334155;
+}
+
+@media (max-width: 720px) {
+  .foot-base .foot-stats {
+    margin: 4px 0 0;
+  }
+}
+
 /* ---------- responsive ---------- */
 @media (max-width: 1080px) {
   .article-grid {
