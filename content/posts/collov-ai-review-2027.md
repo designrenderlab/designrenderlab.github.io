@@ -109,7 +109,7 @@ Our [Virtual Staging AI comparison](/posts/collov-ai-vs-virtual-staging-ai/) hit
 ### The furniture detector treats a built-in kitchen as furniture
 
 :::figure /assets/images/b3-collov-detect-2026-12-07.jpg
-**"Furnitures detected! Do you want to empty your room?"** — with "Remove all items" switched on by default. The highlight covers the wall cabinets, the range hood and the entire refrigerator.
+**Collov's furniture detector, on a room with no furniture in it.** The banner reads "Furnitures detected! Do you want to empty your room?", "Remove all items" is switched on by default, and the highlight covers the wall cabinets, the range hood and the entire refrigerator.
 :::
 
 The room was empty. There was no furniture in it — only the built-in kitchen. The detector outlined the cabinets, hood, range, dishwasher and refrigerator anyway, and defaulted to removing them.
