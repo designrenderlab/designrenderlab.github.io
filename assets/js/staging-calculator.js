@@ -1,0 +1,397 @@
+/* DesignRenderLab — AI virtual staging cost calculator.
+ *
+ * Vanilla JS, no dependencies. Every price and credit rule below is copied from
+ * the site's own reviews, which quote the vendors' pages on the dates given:
+ *   Collov AI            /posts/collov-ai-review-2027/            (checked 7 Dec 2026)
+ *   Virtual Staging AI   /posts/virtual-staging-ai-pricing-2027/  (checked 4 Dec 2026)
+ *   Both, head to head   /posts/collov-ai-vs-virtual-staging-ai/  (checked 4 Dec 2026)
+ * When a review is re-checked, update the numbers here in the same commit.
+ */
+(function () {
+  "use strict";
+
+  var COMPARE = { label: "Collov AI vs Virtual Staging AI, tested on one room", href: "collov-ai-vs-virtual-staging-ai/" };
+
+  var TOOLS = {
+    collov: {
+      name: "Collov AI",
+      checked: "7 December 2026",
+      review: { label: "Collov AI review 2027", href: "collov-ai-review-2027/" },
+      // price per month: yearly billing (y) and month to month (m); credits reset monthly
+      plans: [
+        { name: "Standard", y: 19, m: 27, units: 60, tier: 1 },
+        { name: "Advanced", y: 49, m: 59, units: 150, tier: 2 },
+        { name: "Premium", y: 79, m: 99, units: 263, tier: 3 },
+        { name: "Enterprise", y: 127, m: 170, units: 526, tier: 4 }
+      ],
+      // Enterprise-only "slide to add more photos" add-on, per photo
+      addon: { y: 0.24, m: 0.32 },
+      unit: "credits"
+    },
+    vsai: {
+      name: "Virtual Staging AI",
+      checked: "4 December 2026",
+      review: { label: "Virtual Staging AI pricing 2027", href: "virtual-staging-ai-pricing-2027/" },
+      plans: [
+        { name: "Basic", y: 16, m: 25, units: 6, breakeven: 7.7 },
+        { name: "Standard", y: 19, m: 35, units: 20, breakeven: 6.5 },
+        { name: "Professional", y: 39, m: 79, units: 60, breakeven: 5.9 },
+        { name: "Enterprise", y: 79, m: 139, units: 150, breakeven: 6.8 }
+      ],
+      unit: "photos"
+    }
+  };
+
+  var MULTI_ANGLE_PAGE = 3; // Collov pricing page: AI multi-angle, credits per image
+  var MULTI_ANGLE_TERMS = 20; // Collov terms: credits per image, three-image minimum
+
+  /* ---------------------------------------------------------------- helpers */
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined && text !== null) n.textContent = text;
+    return n;
+  }
+
+  function money(v) {
+    if (v >= 100 || Math.round(v) === v) {
+      return "$" + v.toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+    }
+    return "$" + v.toFixed(2);
+  }
+
+  function perPhoto(v) {
+    return "$" + v.toFixed(2);
+  }
+
+  function link(base, item) {
+    var a = el("a", null, item.label + " →");
+    a.href = base + item.href;
+    return a;
+  }
+
+  function read(form) {
+    var photos = parseInt(form.querySelector("#calc-photos-num").value, 10);
+    if (!isFinite(photos) || photos < 1) photos = 1;
+    if (photos > 2000) photos = 2000;
+    return {
+      photos: photos,
+      room: form.querySelector('input[name="room"]:checked').value,
+      feature: form.querySelector('input[name="feature"]:checked').value,
+      billing: form.querySelector('input[name="billing"]:checked').value
+    };
+  }
+
+  /* ----------------------------------------------------------- calculators */
+  function collov(input) {
+    var t = TOOLS.collov;
+    var b = input.billing === "yearly" ? "y" : "m";
+    var advanced = input.feature === "advanced";
+    var perImage = advanced ? MULTI_ANGLE_PAGE : 1;
+    var need = input.photos * perImage;
+    var minTier = advanced ? 2 : 1;
+    var plan = null;
+    for (var i = 0; i < t.plans.length; i++) {
+      if (t.plans[i].tier >= minTier && t.plans[i].units >= need) {
+        plan = t.plans[i];
+        break;
+      }
+    }
+    var top = t.plans[t.plans.length - 1];
+    var extra = 0;
+    if (!plan) {
+      plan = top;
+      extra = need - top.units;
+    }
+    var monthly = plan[b] + extra * t.addon[b];
+    var res = {
+      key: "collov",
+      tool: t,
+      ok: true,
+      plan: plan,
+      planLabel: plan.name + (extra ? " + " + extra.toLocaleString("en-US") + " add-on photos" : ""),
+      monthly: monthly,
+      yearlyTotal: b === "y" ? monthly * 12 : null,
+      perPhoto: monthly / input.photos,
+      capacity: plan.units + extra,
+      used: need,
+      unitLabel: perImage === 1 ? "credits (1 per photo)" : "credits (" + perImage + " per image)",
+      notes: [],
+      warnings: []
+    };
+
+    res.notes.push("One credit is one uploaded photo; it returns four renders, and re-running the same photo in another style is free.");
+    if (extra) {
+      res.notes.push("Above 526 credits only Enterprise can add photos: " + money(t.addon[b]) + " each " + (b === "y" ? "on yearly billing" : "month to month") + ". There is no overage pack below Enterprise.");
+    }
+    if (input.billing === "yearly") {
+      res.notes.push("Yearly billing is " + money(plan.y) + "/mo, " + money(plan.y * 12) + " a year. Month to month, the same plan is " + money(plan.m) + ".");
+    } else {
+      res.notes.push("Month to month is " + money(plan.m) + "; billed yearly the same plan is " + money(plan.y) + "/mo (" + money(plan.y * 12) + " a year).");
+    }
+
+    // where the entry plan / free trial stops
+    if (advanced) {
+      res.warnings.push("Standard ($19) cannot do this: multi-angle staging and wall, floor, ceiling, countertop or cabinet finish changes start on Advanced ($49).");
+      var termsNeed = Math.max(input.photos, 3) * MULTI_ANGLE_TERMS;
+      var termsPlan = null;
+      for (var j = 0; j < t.plans.length; j++) {
+        if (t.plans[j].tier >= 2 && t.plans[j].units >= termsNeed) { termsPlan = t.plans[j]; break; }
+      }
+      res.warnings.push(
+        "Multi-angle credits are ambiguous: the pricing page says " + MULTI_ANGLE_PAGE + " credits per image (used above), the terms say " +
+        MULTI_ANGLE_TERMS + " with a three-image minimum. At " + MULTI_ANGLE_TERMS + " credits, " + input.photos + " images need " +
+        termsNeed.toLocaleString("en-US") + " credits — " + (termsPlan ? termsPlan.name + " (" + money(termsPlan[b]) + "/mo)." : "more than Enterprise's 526, so add-on photos on top.") +
+        " Ask support which number the invoice follows. Finish changes alone are not given a separate credit price."
+      );
+    } else if (input.photos > 60) {
+      res.warnings.push("Standard's 60 credits do not cover " + input.photos + " photos, and there is no overage pack below Enterprise. For one busy month, upgrade that month and downgrade after.");
+    }
+    if (input.feature === "remove") {
+      res.warnings.push("Furniture removal is on Standard. Adding or editing furniture beyond the removal tool starts on Advanced ($49).");
+    }
+    if (input.room === "kitchen") {
+      res.warnings.push("Free trial: Kitchen and Bathroom are locked. Every paid plan includes all room types, so the first paid month is your kitchen test.");
+      res.warnings.push("The furniture detector defaults to “Remove all items” and flagged built-in cabinets, the hood and the refrigerator as furniture in our test. Switch it off before you generate.");
+    }
+    res.warnings.push("Free trial: watermark you cannot remove, four room types (Living Room, Bedroom, Dining Room, Home Office), two styles, no card needed.");
+    res.warnings.push("Credits reset every month and do not roll over. Refund: within 7 days and 10 photo generations — four renders from one upload count as four.");
+    return res;
+  }
+
+  function vsai(input) {
+    var t = TOOLS.vsai;
+    var b = input.billing === "yearly" ? "y" : "m";
+    var res = { key: "vsai", tool: t, notes: [], warnings: [] };
+
+    if (input.feature === "advanced") {
+      res.ok = false;
+      res.reason = "Not sold on its plans. Virtual Staging AI lists no wall, floor, countertop or cabinet finish editing, and multi-angle (“multi-view”) exists only as an unpriced API type. Each extra angle you upload is a separate photo with its own furniture arrangement.";
+      return res;
+    }
+
+    var plan = null;
+    for (var i = 0; i < t.plans.length; i++) {
+      if (t.plans[i].units >= input.photos) { plan = t.plans[i]; break; }
+    }
+
+    if (!plan) {
+      // Enterprise slider: only the end points are quoted in the review
+      res.ok = true;
+      res.quote = true;
+      res.plan = t.plans[t.plans.length - 1];
+      res.planLabel = "Enterprise, slider above 150 photos";
+      res.monthly = null;
+      res.notes.push("Enterprise slides from 150 to 10,000 photos a month. The review quotes only the ends: $79/mo yearly for 150 ($0.53 a photo) and $3,999/mo yearly or $4,199 monthly for 10,000 ($0.40). The price at " + input.photos + " photos is on the vendor's slider.");
+    } else {
+      res.ok = true;
+      res.plan = plan;
+      res.planLabel = plan.name;
+      res.monthly = plan[b];
+      res.yearlyTotal = b === "y" ? plan.y * 12 : null;
+      res.perPhoto = plan[b] / input.photos;
+      res.capacity = plan.units;
+      res.used = input.photos;
+      res.unitLabel = "photos (1 credit per upload)";
+      if (input.billing === "yearly") {
+        res.notes.push("Yearly billing is " + money(plan.y) + "/mo, " + money(plan.y * 12) + " paid up front. Month to month, the same plan is " + money(plan.m) + ".");
+      } else {
+        res.notes.push("Month to month is " + money(plan.m) + "; yearly the same plan is " + money(plan.y) + "/mo, and it starts paying for itself after month " + plan.breakeven + ".");
+      }
+    }
+    res.notes.push("One upload is one credit and returns several renders, but a second angle of the same room is a second upload.");
+
+    if (input.photos > 6) {
+      res.warnings.push("Basic ($16) covers only 6 photos a month. From 7 photos, Standard ($19, 20 photos) is the smallest plan that fits.");
+    }
+    if (input.billing === "yearly") {
+      res.warnings.push("A yearly plan is a 12-month commitment: “Cancel anytime” stops renewal, with no refund for unused months.");
+    }
+    if (input.feature === "remove") {
+      res.warnings.push("Furniture removal is on the paid plans, but a second removal of the same room is another upload and another credit.");
+    }
+    if (input.room === "kitchen") {
+      res.warnings.push("Free demo: only Bedroom and Living room are open; Kitchen and four other room types say “Upgrade to unlock”. Paid plans list all room types.");
+    }
+    res.warnings.push("Free demo: three watermarked outputs, below paid resolution, and no download.");
+    res.warnings.push("Day-to-dusk and enhancement are a separate Image Editing subscription whose price is not published.");
+    res.warnings.push("Credits do not roll over and there is no overage pack. Refund: within 7 days, and void once you upload 10 or more images.");
+    return res;
+  }
+
+  /* ---------------------------------------------------------------- ranking */
+  function rank(results) {
+    var fit = results.filter(function (r) { return r.ok; });
+    fit.sort(function (a, b) {
+      if (a.monthly === null && b.monthly === null) return 0;
+      if (a.monthly === null) return 1;
+      if (b.monthly === null) return -1;
+      if (a.monthly !== b.monthly) return a.monthly - b.monthly;
+      return (b.capacity || 0) - (a.capacity || 0); // same price: more headroom first
+    });
+    return fit.slice(0, 2);
+  }
+
+  function why(r, input, other) {
+    if (r.monthly === null) {
+      return "Above 150 photos its price depends on the Enterprise slider; check it against the figure here.";
+    }
+    var s = "Covers " + input.photos + " photo" + (input.photos === 1 ? "" : "s") + " a month for " + money(r.monthly) + "/mo";
+    if (other && other.monthly !== null && other.monthly !== undefined) {
+      var diff = other.monthly - r.monthly;
+      if (diff > 0) s += ", " + money(diff) + " less than " + other.tool.name;
+      else if (diff === 0) s += ", the same price as " + other.tool.name + " with more headroom (" + r.capacity + " " + r.tool.unit + ")";
+    } else if (other && other.monthly === null) {
+      s += "; " + other.tool.name + " would need its Enterprise slider";
+    }
+    s += ".";
+    if (input.feature === "advanced" && r.key === "collov") s = "The only one of the two that sells multi-angle staging and finish changes on a plan. " + s;
+    return s;
+  }
+
+  /* -------------------------------------------------------------- rendering */
+  function stat(label, value, sub) {
+    var d = el("div", "calc-stat");
+    d.appendChild(el("span", "calc-stat-label", label));
+    d.appendChild(el("span", "calc-stat-value", value));
+    if (sub) d.appendChild(el("span", "calc-stat-sub", sub));
+    return d;
+  }
+
+  function toolCard(r, base) {
+    var card = el("article", "calc-tool" + (r.ok ? "" : " is-out"));
+    var head = el("div", "calc-tool-head");
+    head.appendChild(el("h3", "calc-tool-name", r.tool.name));
+    head.appendChild(el("span", "calc-tool-plan", r.ok ? r.planLabel : "Not available"));
+    card.appendChild(head);
+
+    if (!r.ok) {
+      card.appendChild(el("p", "calc-tool-reason", r.reason));
+    } else {
+      var stats = el("div", "calc-stats");
+      if (r.monthly === null) {
+        stats.appendChild(stat("Monthly cost", "See slider", "from $79/mo yearly"));
+        stats.appendChild(stat("Per photo", "$0.40–$0.53", "150 to 10,000 photos"));
+      } else {
+        stats.appendChild(stat("Monthly cost", money(r.monthly), r.yearlyTotal ? money(r.yearlyTotal) + " billed yearly" : "billed monthly"));
+        stats.appendChild(stat("Per photo", perPhoto(r.perPhoto), "at your volume"));
+        stats.appendChild(stat("Plan used", Math.min(100, Math.round((r.used / r.capacity) * 100)) + "%", r.used.toLocaleString("en-US") + " of " + r.capacity.toLocaleString("en-US") + " " + r.unitLabel));
+      }
+      card.appendChild(stats);
+      if (r.monthly !== null && r.used / r.capacity < 0.5) {
+        card.appendChild(el("p", "calc-tool-idle", "Over half this plan goes unused at your volume, and unused " + r.tool.unit + " expire at the end of the month."));
+      }
+      var ul = el("ul", "calc-notes");
+      r.notes.forEach(function (n) { ul.appendChild(el("li", null, n)); });
+      card.appendChild(ul);
+    }
+
+    if (r.warnings.length) {
+      var w = el("div", "calc-warn");
+      w.appendChild(el("p", "calc-warn-label", "Where the free tier or entry plan stops you"));
+      var wl = el("ul");
+      r.warnings.forEach(function (n) { wl.appendChild(el("li", null, n)); });
+      w.appendChild(wl);
+      card.appendChild(w);
+    }
+
+    var foot = el("p", "calc-tool-foot");
+    foot.appendChild(el("span", null, "Prices checked " + r.tool.checked + ". "));
+    foot.appendChild(link(base, r.tool.review));
+    card.appendChild(foot);
+    return card;
+  }
+
+  function render(root, input, base) {
+    var results = [collov(input), vsai(input)];
+    var picks = rank(results);
+
+    var picksBox = root.querySelector("#calc-picks");
+    var toolsBox = root.querySelector("#calc-tools");
+    var summary = root.querySelector("#calc-summary");
+    picksBox.textContent = "";
+    toolsBox.textContent = "";
+
+    summary.textContent =
+      input.photos + " photo" + (input.photos === 1 ? "" : "s") + " a month · " +
+      (input.room === "kitchen" ? "kitchen or bathroom" : "living room or bedroom") + " · " +
+      { place: "furniture on an empty room", remove: "remove existing furniture", advanced: "multi-angle or finish changes" }[input.feature] + " · " +
+      (input.billing === "yearly" ? "yearly subscription" : "pay monthly");
+
+    picks.forEach(function (r, i) {
+      var other = results.filter(function (x) { return x !== r && x.ok; })[0];
+      var c = el("article", "calc-pick" + (i === 0 ? " is-first" : ""));
+      c.appendChild(el("p", "calc-pick-rank", i === 0 ? "#1 pick" : "#2 pick"));
+      c.appendChild(el("h3", "calc-pick-name", r.tool.name + " — " + r.planLabel));
+      c.appendChild(el("p", "calc-pick-price", r.monthly === null ? "Price on the vendor's slider" : money(r.monthly) + "/mo · " + perPhoto(r.perPhoto) + " a photo"));
+      c.appendChild(el("p", "calc-pick-why", why(r, input, other)));
+      var links = el("p", "calc-pick-links");
+      links.appendChild(link(base, r.tool.review));
+      c.appendChild(links);
+      picksBox.appendChild(c);
+    });
+
+    var out = results.filter(function (r) { return !r.ok; });
+    if (out.length) {
+      out.forEach(function (r) {
+        var c = el("article", "calc-pick is-out");
+        c.appendChild(el("p", "calc-pick-rank", "Not a fit"));
+        c.appendChild(el("h3", "calc-pick-name", r.tool.name));
+        c.appendChild(el("p", "calc-pick-why", r.reason));
+        var links = el("p", "calc-pick-links");
+        links.appendChild(link(base, r.tool.review));
+        c.appendChild(links);
+        picksBox.appendChild(c);
+      });
+    }
+
+    var cmp = el("p", "calc-compare");
+    cmp.appendChild(el("span", null, "Same room, both tools: "));
+    cmp.appendChild(link(base, COMPARE));
+    picksBox.appendChild(cmp);
+
+    results.forEach(function (r) { toolsBox.appendChild(toolCard(r, base)); });
+  }
+
+  /* ------------------------------------------------------------------ boot */
+  function boot() {
+    var root = document.getElementById("staging-calc");
+    if (!root) return;
+    var form = root.querySelector("form");
+    var range = root.querySelector("#calc-photos");
+    var num = root.querySelector("#calc-photos-num");
+    var base = root.getAttribute("data-posts") || "/posts/";
+
+    function update() {
+      render(root, read(form), base);
+    }
+
+    range.addEventListener("input", function () {
+      num.value = range.value;
+      update();
+    });
+    num.addEventListener("input", function () {
+      var v = parseInt(num.value, 10);
+      if (isFinite(v) && v >= 1) {
+        range.value = String(Math.min(v, parseInt(range.max, 10)));
+        update();
+      }
+    });
+    num.addEventListener("change", function () {
+      var v = parseInt(num.value, 10);
+      if (!isFinite(v) || v < 1) v = 1;
+      if (v > 2000) v = 2000;
+      num.value = String(v);
+      range.value = String(Math.min(v, parseInt(range.max, 10)));
+      update();
+    });
+    form.addEventListener("change", update);
+    form.addEventListener("submit", function (e) { e.preventDefault(); update(); });
+
+    root.classList.add("is-ready");
+    update();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();

@@ -46,11 +46,12 @@ BUILT = dt.date.today()
 COUNTER_API = "https://abacus.jasoncameron.dev"
 COUNTER_NAMESPACE = "designrenderlab"
 COUNTER_TOTAL_KEY = "total-visits"
-STYLE_VERSION = "2026-12-05b"
+STYLE_VERSION = "2026-12-07a"
 
 NAV = [
     ("index.html", "Home", "home"),
     ("posts/index.html", "Tests", "tests"),
+    ("tools/staging-cost-calculator/", "Cost calculator", "tools"),
     ("about.html", "About", "about"),
     ("contact.html", "Contact", "contact"),
 ]
@@ -479,6 +480,7 @@ def site_footer(depth: int) -> str:
       <h3>Site</h3>
       <a href="{a('index.html')}">Home</a>
       <a href="{a('posts/index.html')}">All tests</a>
+      <a href="{a('tools/staging-cost-calculator/')}">Staging cost calculator</a>
       <a href="{a('about.html')}">About</a>
       <a href="{a('contact.html')}">Contact</a>
       <a href="{a('rss.xml')}">RSS feed</a>
@@ -1092,6 +1094,143 @@ def build_page(meta: dict, body_md: str) -> str:
     return page_shell(f"{title} — {SITE_NAME}", desc, f"{SITE_URL}/{slug}.html", body, depth, active)
 
 
+# --------------------------------------------------------------------------- #
+# tools
+# --------------------------------------------------------------------------- #
+CALCULATOR_PATH = "tools/staging-cost-calculator"
+# The newest "checked" date among the reviews the calculator's prices come from.
+# Re-check the reviews, update assets/js/staging-calculator.js, then move this.
+CALCULATOR_CHECKED = "2026-12-07"
+
+CALCULATOR_METHOD_MD = """## How the numbers are worked out
+
+Every price and credit rule comes from our own reviews, which quote each vendor's pricing page, FAQ and terms on the date shown. Prices are in USD and exclude tax. Nothing here is an estimate of a price a vendor has not published: where a number is not public, the calculator says so instead of guessing.
+
+### Collov AI — checked 7 December 2026
+
+| Plan | Yearly billing | Month to month | Photo credits/month | Per credit (yearly) |
+|---|---|---|---|---|
+| Standard | $19/mo | $27 | 60 | $0.32 |
+| Advanced | $49/mo | $59 | 150 | $0.33 |
+| Premium | $79/mo | $99 | 263 | $0.30 |
+| Enterprise | $127/mo | $170 | 526 | $0.24 |
+
+- **One credit = one uploaded photo.** It returns four renders, and re-running the same photo in another style is free.
+- **Multi-angle and finish changes start on Advanced.** AI multi-angle is 3 credits per image on the pricing page and 20 (three-image minimum) in the terms; the calculator uses 3 and shows the 20-credit case as a warning.
+- **Extra photos above the plan** are sold only on Enterprise: $0.24 each yearly, $0.32 monthly.
+- **Free trial:** no card, watermarked, Kitchen and Bathroom locked.
+
+### Virtual Staging AI — checked 4 December 2026
+
+| Plan | Yearly billing | Month to month | Photos/month | Per photo (yearly) |
+|---|---|---|---|---|
+| Basic | $16/mo | $25 | 6 | $2.67 |
+| Standard | $19/mo | $35 | 20 | $0.95 |
+| Professional | $39/mo | $79 | 60 | $0.65 |
+| Enterprise | $79/mo | $139 | 150 | $0.53 |
+
+- **One credit = one upload**, with several renders back. A second angle of the same room is a second upload.
+- **No finish editing and no multi-angle plan feature**, so the calculator marks it "not available" for that option.
+- **Above 150 photos** Enterprise uses a slider up to 10,000 photos ($3,999/mo yearly, $0.40 a photo). Only the two ends are quoted, so prices in between are left to the vendor's page.
+- **Free demo:** watermarked, no download, Bedroom and Living room only.
+
+### What "subscription" and "credits" mean here
+
+Neither tool sells one-off credit packs: both sell monthly photo credits that reset every month and do not roll over. **Yearly subscription** is the lowest monthly rate in exchange for a twelve-month commitment; **pay monthly** is the month-to-month price, which you can stop at the end of any month. The calculator always picks the smallest plan that covers your month, because a bigger plan's unused credits expire.
+
+### Read the full tests
+
+- [Collov AI review 2027: where $19/mo is enough](/posts/collov-ai-review-2027/)
+- [Virtual Staging AI pricing 2027: what a photo really costs](/posts/virtual-staging-ai-pricing-2027/)
+- [Collov AI vs Virtual Staging AI: one room, both free plans](/posts/collov-ai-vs-virtual-staging-ai/)
+
+*Prices, plan names and credit rules change without notice. If this page and a vendor's site disagree, trust the vendor and [tell us](/contact.html).*
+"""
+
+
+def build_calculator() -> str:
+    depth = 2
+    canonical = f"{SITE_URL}/{CALCULATOR_PATH}/"
+    title = "AI virtual staging cost calculator: Collov AI vs Virtual Staging AI"
+    desc = (
+        "Enter your photos per month, room type, features and billing to see the plan, "
+        "monthly cost and per-photo price on Collov AI and Virtual Staging AI."
+    )
+    method = render_md(CALCULATOR_METHOD_MD, depth, [])
+
+    def radio(name: str, value: str, label: str, hint: str, checked: bool = False) -> str:
+        c = " checked" if checked else ""
+        return (
+            f'<label class="calc-choice"><input type="radio" name="{name}" value="{value}"{c}>'
+            f'<span class="calc-choice-text"><span class="calc-choice-label">{esc(label)}</span>'
+            f'<span class="calc-choice-hint">{esc(hint)}</span></span></label>'
+        )
+
+    body = f"""<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">Tool</p>
+    <h1>AI virtual staging cost calculator</h1>
+    <p class="page-lede">Tell it how many photos you stage a month, which rooms and what you need done. It picks the smallest plan that fits on each tool, prices it per photo, and flags where a free tier or entry plan stops you.</p>
+    <p class="page-updated">Prices checked 7 December 2026 (Collov AI) and 4 December 2026 (Virtual Staging AI), from our own reviews</p>
+  </div>
+</section>
+<section class="section section-calc">
+  <div class="wrap">
+    <div class="calc" id="staging-calc" data-posts="{attr(rel(depth, 'posts/'))}">
+      <form class="calc-form" aria-label="Your staging month" novalidate>
+        <fieldset class="calc-field">
+          <legend>Photos you stage a month</legend>
+          <div class="calc-photos">
+            <input type="range" id="calc-photos" min="1" max="300" step="1" value="20" aria-label="Photos per month (slider)">
+            <input type="number" id="calc-photos-num" min="1" max="2000" step="1" value="20" inputmode="numeric" aria-label="Photos per month">
+          </div>
+          <p class="calc-help">Count every upload: second angles and re-runs after removing furniture are separate photos. Slider up to 300; type up to 2,000.</p>
+        </fieldset>
+        <fieldset class="calc-field">
+          <legend>Room type</legend>
+          {radio("room", "living", "Living room or bedroom", "Open on both free tiers", True)}
+          {radio("room", "kitchen", "Kitchen or bathroom", "Locked on both free tiers")}
+        </fieldset>
+        <fieldset class="calc-field">
+          <legend>What you need done</legend>
+          {radio("feature", "place", "Furniture on an empty room", "Standard virtual staging", True)}
+          {radio("feature", "remove", "Remove existing furniture first", "Furnished or cluttered rooms")}
+          {radio("feature", "advanced", "Multi-angle or finish changes", "Matching angles; walls, floors, cabinets")}
+        </fieldset>
+        <fieldset class="calc-field">
+          <legend>How you prefer to pay</legend>
+          {radio("billing", "yearly", "Yearly subscription", "Lowest rate, 12-month commitment", True)}
+          {radio("billing", "monthly", "Pay monthly for credits", "Month-to-month, stop any month")}
+        </fieldset>
+      </form>
+      <div class="calc-results" aria-live="polite">
+        <p class="calc-summary" id="calc-summary">Your result appears here.</p>
+        <div class="calc-picks" id="calc-picks">
+          <noscript><p>This calculator needs JavaScript. The plan tables below hold every number it uses.</p></noscript>
+        </div>
+        <h2 class="calc-subtitle">Plan and cost on each tool</h2>
+        <div class="calc-tools" id="calc-tools"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section section-page section-calc-method">
+  <div class="wrap prose">
+    {method}
+  </div>
+</section>
+<script src="{attr(rel(depth, 'assets/js/staging-calculator.js'))}?v={STYLE_VERSION}" defer></script>"""
+    return page_shell(
+        title,
+        desc,
+        canonical,
+        body,
+        depth,
+        "tools",
+        title_tag="AI virtual staging cost calculator — DesignRenderLab",
+    )
+
+
 def build_404() -> str:
     import urllib.parse
 
@@ -1124,6 +1263,7 @@ def build_404() -> str:
 def build_sitemap(posts: list[dict], pages: list[dict]) -> str:
     urls = [(SITE_URL + "/", BUILT.isoformat(), "1.0", "weekly")]
     urls.append((f"{SITE_URL}/posts/", BUILT.isoformat(), "0.8", "weekly"))
+    urls.append((f"{SITE_URL}/{CALCULATOR_PATH}/", CALCULATOR_CHECKED, "0.8", "monthly"))
     for p in posts:
         urls.append((f"{SITE_URL}/posts/{p['slug']}/", p.get("last_checked", p["publish_date"]), "0.9", "monthly"))
     for pg in pages:
@@ -1199,6 +1339,7 @@ def main() -> None:
         write(ROOT / "posts" / p["slug"] / "index.html", build_post(p, posts))
     for pg in pages:
         write(ROOT / f"{pg['slug']}.html", build_page(pg, pg["_body"]))
+    write(ROOT / CALCULATOR_PATH / "index.html", build_calculator())
     write(ROOT / "404.html", build_404())
 
     write(ROOT / "sitemap.xml", build_sitemap(posts, pages))
