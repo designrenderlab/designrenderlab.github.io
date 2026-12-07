@@ -33,7 +33,7 @@ This page reads every price, credit rule, watermark policy and refund condition 
 :::answer
 - **Cheapest for a handful of listings:** Virtual Staging AI Basic — **$16/month billed yearly** for 6 photos, no watermark, live in about 10 seconds.
 - **Cheapest per photo once you stage more than a few rooms:** Collov AI — **$19/month billed yearly for 60 photos** ($0.32 per photo) versus **$39/month for 60 photos** on Virtual Staging AI ($0.65). That gap is the whole comparison in one line.
-- **Best for kitchen, bath and design-build work:** Collov AI. It is the only one of the two that sells wall, floor, countertop and cabinet surface changes plus material overlays — the features you need when the point of the image is a finish, not a sofa.
+- **Best for kitchen, bath and design-build work:** Collov AI. It is the only one of the two that sells wall, floor, countertop and cabinet surface changes plus material overlays — the features you need when the point of the image is a finish, not a sofa. Those controls start on Collov's $49 Advanced plan; [our Collov AI review](/posts/collov-ai-review-2027/) maps where the $19 tier stops.
 - **Best for pure listing staging and a Zillow-shaped workflow:** Virtual Staging AI. Fewer buttons, Zillow ownership, and a documented API.
 - **Neither tool is a construction document.** Collov's own terms say its output should not be relied on for construction or structural work. Read that sentence twice before you send a render to a cabinet shop.
 :::
@@ -89,7 +89,7 @@ Four things in that table are worth more than the rest.
 **Collov's upload step, 4 December 2026.** The only "furniture" it detected in an empty room was the radiator cover and sill shelf — and the default is to remove them. We switched it off before generating.
 :::
 
-One thing the test could not touch is a **kitchen or cabinet run**: both free tiers lock those room types, so the kitchen section below rests on published features, not on our own render.
+One thing the test could not touch is a **kitchen or cabinet run**: both free tiers lock those room types, so the kitchen section below rests on published features, not on our own render. [Our Collov AI review](/posts/collov-ai-review-2027/) gets closer — it sends a great room with an open kitchen through the same trial and shows what the renderer does to the cabinets, the hood and the refrigerator.
 
 ## Collov AI vs Virtual Staging AI at a glance
 

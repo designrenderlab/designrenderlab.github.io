@@ -178,7 +178,7 @@ The last row is the honest answer to "how much does virtual staging cost per lis
 
 Regenerating a living room twenty times in twenty styles costs one credit — generous. It also means the cost sits in the **upload**. A second camera angle you supply is a second photo: four angles means four different furniture arrangements.
 
-The API exposes a `multi-view-staging` type, but no credit rule for it is published and it is not sold on the plan pages. Collov AI prices the same job explicitly: human-assisted multi-angle at 20 credits per image with a three-image minimum, or AI multi-angle at 3 credits. At Standard both arrive at **$3.80** a four-angle room — 4 × $0.95 here, 12 × $0.32 there. Same money, different product: speed and independence versus furniture that matches across the set. Our [head-to-head comparison](/posts/collov-ai-vs-virtual-staging-ai/) runs both through the same room.
+The API exposes a `multi-view-staging` type, but no credit rule for it is published and it is not sold on the plan pages. Collov AI prices the same job explicitly: human-assisted multi-angle at 20 credits per image with a three-image minimum, or AI multi-angle at 3 credits. On the credits alone the same four-angle room is **$3.80** on either $19 entry plan — 4 × $0.95 here, 12 × $0.32 there — but Collov sells multi-angle from its $49 Advanced plan, so the cheaper credit is not the whole cost. Same money, different product: speed and independence versus furniture that matches across the set. Our [head-to-head comparison](/posts/collov-ai-vs-virtual-staging-ai/) runs both through the same room, and [our Collov AI review](/posts/collov-ai-review-2027/) quotes Collov's multi-angle credit rules from the pricing page and the terms, which disagree by up to six times.
 
 ## Yearly or monthly? The break-even month
 
@@ -209,7 +209,7 @@ Virtual Staging AI pays affiliates **30% of payments in the first 12 months** of
 - **Solo agent, 1–4 listings a month:** **Basic at $16 while you stay at or under 6 uploads; Standard at $19 the month you go to 7.** The crossover is exact, and $3 buys 14 more photos. Do not buy Professional to grow into it: at 20 uploads it costs $1.95 a photo.
 - **Top producer or small team, 30–60 uploads:** **Professional, $39/month** — where $0.65 finally beats the lower tiers.
 - **Studio or brokerage, 150+ uploads:** **Enterprise, $79/month**, or slide up: $0.53 at 150 photos, $0.40 at 10,000.
-- **Design-build firm or cabinet dealer:** **Standard to start, and settle the kitchen question first** — all paid plans include all room types, but the free demo does not. Expect the Image Editing subscription for twilight, and take dimensions from the drawing; the terms say the output should not be relied on for construction.
+- **Design-build firm or cabinet dealer:** **Standard to start, and settle the kitchen question first** — all paid plans include all room types, but the free demo does not; [our Collov AI review](/posts/collov-ai-review-2027/) runs a real kitchen through the same kind of trial to show what that blind spot hides. Expect the Image Editing subscription for twilight, and take dimensions from the drawing; the terms say the output should not be relied on for construction.
 - **Still deciding:** one free upload for taste, then one paid month at **$25**, then the year. The refund window is too narrow to be your safety net.
 
 ## Before you pay: a six-point check
