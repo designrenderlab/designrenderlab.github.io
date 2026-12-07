@@ -7,9 +7,9 @@ publish_date: 2026-12-04
 last_checked: 2026-12-04
 category: Pricing
 tags: [virtual staging ai, virtual staging pricing, virtual staging cost per photo, real estate marketing, ai interior design]
-thumb: b2-vsai-pricing-thumb.jpg
-thumb_alt: "An empty apartment with an open kitchen and a wall of windows — the kind of room a stager is paid to furnish."
-thumb_caption: "An empty apartment, not a render: the room is the raw material, and the subscription is what fills it. Photo: CC0, via Openverse."
+thumb: b2-vsai-before-after-thumb.jpg
+thumb_alt: "The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right, with the demo watermark."
+thumb_caption: "One upload, before and after: the empty living room we sent to Virtual Staging AI's free demo on 4 December 2026, and one of the three outputs it returned. Left: the upload. Right: output 2, watermarked as delivered."
 excerpt: "The headline is $16 a month. The invoice is $192 a year, the credits expire every month, day-to-dusk is a second subscription, and the refund vanishes after ten uploads. We also ran the free upload — three outputs, one watermark, one deleted radiator cover — and did the arithmetic."
 end_kicker: Before you subscribe
 end_title: Spend one credit before you spend $192
@@ -107,6 +107,20 @@ Four things came out of it that no pricing page states.
 :::
 
 **3. The outputs are not consistent, so each one needs checking.** In output 1 a fixed element of the building disappeared; in outputs 2 and 3 it stayed, and nothing in the interface flags the difference. On a listing that is a compliance question — the terms push accuracy back to you — and on a design-build job it is worse, because a client who sees the cover gone may assume it can be removed. Three outputs is three images to check against the original, not one.
+
+Here is that check, done item by item against the upload. Each row is a fixed part of the building, read from the screenshots above.
+
+| Fixed element (original) | Output 1 | Output 2 | Output 3 |
+|---|---|---|---|
+| Window wall and mullions | kept | kept | kept |
+| Parquet floor and pattern | kept | kept | kept |
+| Ceiling and soffit over the window | kept | kept | kept |
+| Room proportions and camera angle | kept | kept | kept |
+| Radiator covers under the window | **deleted** | kept | kept |
+| Shelf under the sill | **deleted** | kept | kept |
+| Furniture added | navy sofa, ottoman, two armchairs, TV console | navy sofa, one armchair, TV console | grey sofa, one armchair, TV console |
+
+Four of six fixed elements survived in all three outputs; the other two, the radiator covers and the shelf above them, both disappeared in the same output. That is the rate to plan for: not "the AI breaks rooms", but one image in three that would mislead a buyer if nobody compared it with the original.
 
 **4. It took about forty seconds, not the ten to fifteen advertised.** Upload and demo queueing probably explain the gap, and a paid account may be faster — worth knowing before you promise a client same-minute turnaround.
 
@@ -277,4 +291,4 @@ All checked 4 December 2026.
 
 *Prices and plan names change without notice. If you spot a difference between this page and the vendor's site, trust the vendor's site and [tell us](/contact.html) — we re-check every price article each quarter.*
 
-*Thumbnail: "Empty apartment, real estate", CC0, via Openverse — an empty room, not a render. The before/after images in the test section are screenshots of Virtual Staging AI's own free demo, run by us on 4 December 2026 with the vendor's example photo, and carry the demo's watermark.*
+*Thumbnail and the before/after images in the test section are screenshots of Virtual Staging AI's own free demo, run by us on 4 December 2026 with the vendor's example photo, and carry the demo's watermark.*
