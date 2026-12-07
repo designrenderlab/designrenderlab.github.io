@@ -167,7 +167,7 @@ Four jobs that finish on the Standard plan, priced at 60 credits:
 3. **A photographer staging a month of shoots.** Fifteen properties at four photos each is 60 credits exactly.
 4. **A designer preparing style options for one client.** One photo, four renders per style, unlimited styles: a meeting's worth of directions for one credit.
 
-**You pay per photograph you send, not per image you show.** If your month is measured in rooms rather than edits, $19 covers a lot of rooms.
+**You pay per photograph you send, not per image you show.** If your month is measured in rooms rather than edits, $19 covers a lot of rooms. To price a specific month — 1 to 2,000 photos, yearly or monthly, with Virtual Staging AI next to it — [our staging cost calculator](/tools/staging-cost-calculator/) picks the smallest plan on each tool and shows the per-photo cost.
 
 ## Where $19 stops
 

@@ -4,7 +4,7 @@ seo_title: "Virtual Staging AI Pricing 2027: $16 to $79 a Month"
 slug: virtual-staging-ai-pricing-2027
 meta_description: "Virtual Staging AI's 2026–27 pricing: $16–$79 a month, $0.53–$2.67 per photo, rollover rules, refund limits, and what the free upload really returns."
 publish_date: 2026-12-04
-last_checked: 2026-12-04
+last_checked: 2026-12-07
 category: Pricing
 tags: [virtual staging ai, virtual staging pricing, virtual staging cost per photo, real estate marketing, ai interior design]
 thumb: b2-vsai-before-after-thumb.jpg
@@ -20,7 +20,7 @@ end_cta2_label: Collov AI vs Virtual Staging AI →
 end_cta2_url: /posts/collov-ai-vs-virtual-staging-ai/
 ---
 
-*All prices in USD, excluding tax, read from Virtual Staging AI's own pages on 4 December 2026. The free upload described below was run the same day. Where a number is not on their site, this page says so.*
+*All prices in USD, excluding tax, read from Virtual Staging AI's own pages on 4 December 2026, with the Enterprise slider steps re-read on 7 December 2026. The free upload described below was run on 4 December. Where a number is not on their site, this page says so.*
 
 **Affiliate disclosure:** This page contains affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Placement is not for sale — the vendor pays the same rate whether we recommend the $16 plan or the $79 one, and this article spends most of its length on the reasons not to buy.
 
@@ -34,6 +34,7 @@ That list is accurate and incomplete — not through any trick, but because a su
 - **Cheapest entry:** Basic — **$16/month, $192 billed yearly** for 6 photos ($2.67 each). Month-to-month, $25.
 - **Best value for a working agent:** Standard — **$19/month, $228 a year** for 20 photos ($0.95 each). Three dollars more than Basic for more than three times the photos.
 - **Best value at real volume:** Professional — **$39/month, $468 a year** for 60 photos ($0.65 each).
+- **Above 150 photos the Enterprise slider is all-or-nothing:** 500 photos **$229/mo** ($249 monthly), 1,000 **$439** ($499), 2,000 **$879** ($979), yearly. A 160-photo month pays for 500.
 - **Yearly only wins if you stay 6–8 months.** Break-even is month 5.9 on Professional, 7.7 on Basic. Cancel in month three and the "50% off" has cost you money.
 - **Budget a second subscription for twilight**, and one credit per photo you send — including a second angle of a room you already staged.
 - **Test inside the first seven days and under ten uploads.** That is the whole refund window, and both halves are hard limits in the terms.
@@ -55,7 +56,7 @@ Two switches decide your bill: the monthly/yearly toggle and the plan. The toggl
 | Professional | $39/mo | $468 | 60 | $0.65 |
 | Enterprise | $79/mo | $948 | 150 | $0.53 |
 
-Month to month, the same four are $25, $35, $79 and $139 — 56% to 103% more per month. That gap is what the yearly discount is worth.
+Month to month, the same four are $25, $35, $79 and $139 — 56% to 103% more per month. That gap is what the yearly discount is worth. Above 150 photos the fifth card is a slider rather than a plan, and its steps are in the volume section below.
 
 :::figure /assets/images/b2-vsai-plans-2026-12-04.png
 **The pricing page on 4 December 2026, yearly view.** $16 / $19 / $39 / $79 a month for 6 / 20 / 60 / 150 photos, with the yearly total printed at the foot of each card. The "Cancel anytime" badge and "up to 50% off" toggle are both answered below. [Open the live page ↗](https://www.virtualstagingai.app/prices?via=min-soo)
@@ -75,6 +76,8 @@ The per-photo figure is honest arithmetic — price divided by every photo in th
 | Enterprise — $79 / 150 photos | $0.53 | $1.05 | $2.11 |
 
 Run the case most agents live in. Someone buys Professional because "60 photos for $39" sounds cheap, stages 20 a month, and pays **$1.95 a photo — double** what Standard charges for exactly those 20 uploads. The extra $20 bought 40 photos that expired.
+
+If you would rather not do that arithmetic for your own month, [our staging cost calculator](/tools/staging-cost-calculator/) takes 1 to 2,000 photos, picks the smallest plan that covers them on both tools, and shows the per-photo cost and where a tier jumps.
 
 :::figure /assets/images/b2-cost-per-photo-2026-12-04.png
 **Cost per uploaded photo, yearly versus monthly billing.** The gap is the prepayment discount, and it widens with the tier: $0.58 a photo at Basic, $1.58 at Professional.
@@ -128,7 +131,19 @@ None of this changes the plan maths. It sharpens one line of it: **you buy uploa
 
 ## The volume ceiling: 150 is not the top
 
-Enterprise is not a fixed 150 photos. Its card carries a slider labelled "Slide for more photos" that runs to **10,000 photos a month** — $3,999/month yearly, or $0.40 a photo. Three things follow: the vendor expects brokerages, studios and white-label resellers; the volume discount flattens ($0.53 at 150 photos, $0.40 at 10,000 — 25% across a 66-fold increase); and at that end monthly ($4,199) versus yearly ($3,999) is $2,400 a year. Below 150 photos, the slider is scenery.
+Enterprise is not a fixed 150 photos. Its card carries a slider labelled "Slide for more photos" that runs to **10,000 photos a month** — $3,999/month yearly, or $0.40 a photo. Below 150 photos, the slider is scenery; above it, the slider is the price list, and we read its steps on 7 December 2026:
+
+| Slider step | Yearly billing | Month to month | Per photo (yearly) |
+|---|---|---|---|
+| 150 photos | $79/mo ($948/yr) | $139 | $0.53 |
+| 500 photos | $229/mo ($2,748/yr) | $249 | $0.46 |
+| 1,000 photos | $439/mo ($5,268/yr) | $499 | $0.44 |
+| 2,000 photos | $879/mo ($10,548/yr) | $979 | $0.44 |
+| 5,000 photos | $1,999/mo ($23,988/yr) | $2,299 | $0.46 |
+| 7,500 photos | $2,999/mo ($35,988/yr) | $3,299 | $0.44 |
+| 10,000 photos | $3,999/mo ($47,988/yr) | $4,199 | $0.40 |
+
+Five things follow. **The step is all-or-nothing:** a month of 160 photos is not $79 plus ten extra at the $0.53 rate (about $84); it costs $229, because the next step on the slider is 500. At 160 photos that is **$1.43 a photo**, worse than Standard's rate at 20 — so a studio that outgrows 150 should plan its volume or split months, not edge over the line. **The yearly discount shrinks as you climb:** 76% more for the monthly option at 150 photos, but only 9% at 500, 14% at 1,000 and 11% at 2,000 — above 500 the monthly plan is a reasonable way to keep a seasonal volume flexible. **The per-photo rate is not monotonic:** $0.46 at 500, $0.44 at 1,000 and 2,000, then back to $0.46 at 5,000 — a bigger step is not automatically a better rate, so price the step above your volume, not the one that looks like a deal. **It flattens fast:** $0.44 at 2,000 against $0.40 at 10,000 is 9% across five times the volume, so there is little reason to buy capacity you do not expect to use. And **at the top end**, monthly ($4,199) versus yearly ($3,999) is $2,400 a year — at that size the commitment is the smaller risk.
 
 ## Five costs the pricing page does not show
 
@@ -222,7 +237,7 @@ Virtual Staging AI pays affiliates **30% of payments in the first 12 months** of
 
 - **Solo agent, 1–4 listings a month:** **Basic at $16 while you stay at or under 6 uploads; Standard at $19 the month you go to 7.** The crossover is exact, and $3 buys 14 more photos. Do not buy Professional to grow into it: at 20 uploads it costs $1.95 a photo.
 - **Top producer or small team, 30–60 uploads:** **Professional, $39/month** — where $0.65 finally beats the lower tiers.
-- **Studio or brokerage, 150+ uploads:** **Enterprise, $79/month**, or slide up: $0.53 at 150 photos, $0.40 at 10,000.
+- **Studio or brokerage, 150+ uploads:** **Enterprise, $79/month** for 150 photos, then the slider: **$229/month for 500, $439 for 1,000, $879 for 2,000, $3,999 for 10,000** (yearly). Size the month first — the step above your volume is a jump, not a top-up — and compare against Collov's $127 Enterprise for 526 credits, which comes back as four renders each.
 - **Design-build firm or cabinet dealer:** **Standard to start, and settle the kitchen question first** — all paid plans include all room types, but the free demo does not; [our Collov AI review](/posts/collov-ai-review-2027/) runs a real kitchen through the same kind of trial to show what that blind spot hides. Expect the Image Editing subscription for twilight, and take dimensions from the drawing; the terms say the output should not be relied on for construction.
 - **Still deciding:** one free upload for taste, then one paid month at **$25**, then the year. The refund window is too narrow to be your safety net.
 
@@ -240,7 +255,7 @@ Virtual Staging AI pays affiliates **30% of payments in the first 12 months** of
 :::faq
 ### How much does Virtual Staging AI cost per photo?
 
-$2.67 at Basic (6 photos for $16 a month), $0.95 at Standard (20 for $19), $0.65 at Professional (60 for $39), $0.53 at Enterprise (150 for $79) — yearly billing, assuming you use every photo. Use half and the real cost roughly doubles. One upload returns several renders, so cost per published image is lower, but you pay per upload.
+$2.67 at Basic (6 photos for $16 a month), $0.95 at Standard (20 for $19), $0.65 at Professional (60 for $39), $0.53 at Enterprise (150 for $79) — yearly billing, assuming you use every photo. Above 150 the Enterprise slider steps to $0.46 at 500 photos, $0.44 at 1,000 and 2,000, and $0.40 at 10,000. Use half and the real cost roughly doubles. One upload returns several renders, so cost per published image is lower, but you pay per upload.
 
 ### Do unused credits roll over?
 
@@ -275,11 +290,12 @@ Buy it if your volume is steady and known: **Standard at $19 a month** for a sol
 
 ## Sources
 
-All checked 4 December 2026.
+All checked 4 December 2026. The Enterprise slider steps (500, 1,000 and 2,000 photos) were read from the pricing page on 7 December 2026.
 
 | Claim | Source |
 |---|---|
 | Plan prices, photo allowances, per-photo rates, no watermark, "all room types and styles for standard staging", furniture removal, image storage from Standard, success manager, API access on Enterprise, Enterprise slider, monthly prices ($25 / $35 / $79 / $139) | https://www.virtualstagingai.app/prices |
+| **Enterprise slider steps, read 7 December 2026:** 500 photos $229/mo yearly ($249 monthly), 1,000 $439 ($499), 2,000 $879 ($979), 5,000 $1,999 ($2,299), 7,500 $2,999 ($3,299), 10,000 $3,999 ($4,199) | https://www.virtualstagingai.app/prices |
 | No rollover, credit = one upload, unlimited renders and downloads, no overage purchase, upgrade-then-downgrade, full-year commitment, Image Editing subscription and yearly lock, refund link | https://www.virtualstagingai.app/faq |
 | Seven-day / ten-upload refund, no refund for unused time, ownership and "any lawful purpose", no human-generated claim, revocation on third-party rights, fees exclusive of tax, Paddle as merchant of record | https://www.virtualstagingai.app/terms-of-service |
 | Refund request route | https://www.virtualstagingai.app/refunds |

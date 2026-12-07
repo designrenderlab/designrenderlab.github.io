@@ -179,7 +179,7 @@ Cheapest plan that covers the month, billed yearly:
 
 The 20-photo row is where most people live: for the same $19 a month, Collov includes 60 photos and Virtual Staging AI 20. Virtual Staging AI wins outright only at the smallest volume — $16 for six photos against $19 — and if you never need a second angle, that $36 a year is real.
 
-For the full arithmetic on the Virtual Staging side — tier break-even, the per-photo map, the second subscription hiding behind day-to-dusk — see our [Virtual Staging AI pricing guide](/posts/virtual-staging-ai-pricing-2027/).
+For the full arithmetic on the Virtual Staging side — tier break-even, the per-photo map, the second subscription hiding behind day-to-dusk — see our [Virtual Staging AI pricing guide](/posts/virtual-staging-ai-pricing-2027/). For any other volume, or both tools side by side at 1 to 2,000 photos, [the staging cost calculator](/tools/staging-cost-calculator/) picks the smallest plan that fits each one and shows what a photo really costs.
 
 ## Where the two actually differ in real work
 

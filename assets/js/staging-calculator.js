@@ -30,13 +30,19 @@
     },
     vsai: {
       name: "Virtual Staging AI",
-      checked: "4 December 2026",
+      checked: "7 December 2026",
       review: { label: "Virtual Staging AI pricing 2027", href: "virtual-staging-ai-pricing-2027/" },
+      // Enterprise is a slider from 150 to 10,000 photos a month. The steps below
+      // are the ones read off that slider on 7 December 2026: 151-500 photos is
+      // priced at the 500 step, 501-1,000 at 1,000, 1,001-2,000 at 2,000.
       plans: [
         { name: "Basic", y: 16, m: 25, units: 6, breakeven: 7.7 },
         { name: "Standard", y: 19, m: 35, units: 20, breakeven: 6.5 },
         { name: "Professional", y: 39, m: 79, units: 60, breakeven: 5.9 },
-        { name: "Enterprise", y: 79, m: 139, units: 150, breakeven: 6.8 }
+        { name: "Enterprise", label: "Enterprise (150 photos)", y: 79, m: 139, units: 150, breakeven: 6.8 },
+        { name: "Enterprise", label: "Enterprise (500 photos)", y: 229, m: 249, units: 500, breakeven: 11.0 },
+        { name: "Enterprise", label: "Enterprise (1,000 photos)", y: 439, m: 499, units: 1000, breakeven: 10.6 },
+        { name: "Enterprise", label: "Enterprise (2,000 photos)", y: 879, m: 979, units: 2000, breakeven: 10.8 }
       ],
       unit: "photos"
     }
@@ -176,23 +182,26 @@
     }
 
     if (!plan) {
-      // Enterprise slider: only the end points are quoted in the review
+      // Above 2,000 photos only the top of the Enterprise slider is quoted in the review
       res.ok = true;
       res.quote = true;
       res.plan = t.plans[t.plans.length - 1];
-      res.planLabel = "Enterprise, slider above 150 photos";
+      res.planLabel = "Enterprise, slider above 2,000 photos";
       res.monthly = null;
-      res.notes.push("Enterprise slides from 150 to 10,000 photos a month. The review quotes only the ends: $79/mo yearly for 150 ($0.53 a photo) and $3,999/mo yearly or $4,199 monthly for 10,000 ($0.40). The price at " + input.photos + " photos is on the vendor's slider.");
+      res.notes.push("Enterprise slides from 150 to 10,000 photos a month. Above 2,000 photos the price is on the vendor's slider; the top end, 10,000 photos, is $3,999/mo yearly ($0.40 a photo) or $4,199 month to month.");
     } else {
       res.ok = true;
       res.plan = plan;
-      res.planLabel = plan.name;
+      res.planLabel = plan.label || plan.name;
       res.monthly = plan[b];
       res.yearlyTotal = b === "y" ? plan.y * 12 : null;
       res.perPhoto = plan[b] / input.photos;
       res.capacity = plan.units;
       res.used = input.photos;
       res.unitLabel = "photos (1 credit per upload)";
+      if (plan.units > 150) {
+        res.notes.push("Enterprise is a slider from 150 to 10,000 photos, and the slider sets the step: any month just over the last step pays for the whole next one. The steps we read on 7 December 2026 are 500 photos at $229/mo yearly ($249 monthly), 1,000 at $439 ($499), 2,000 at $879 ($979), 5,000 at $1,999 ($2,299) and 7,500 at $2,999 ($3,299); 10,000 is $3,999/mo yearly ($4,199 monthly).");
+      }
       if (input.billing === "yearly") {
         res.notes.push("Yearly billing is " + money(plan.y) + "/mo, " + money(plan.y * 12) + " paid up front. Month to month, the same plan is " + money(plan.m) + ".");
       } else {
@@ -201,7 +210,7 @@
     }
     res.notes.push("One upload is one credit and returns several renders, but a second angle of the same room is a second upload.");
 
-    if (input.photos > 6) {
+    if (input.photos > 6 && input.photos <= 60) {
       res.warnings.push("Basic ($16) covers only 6 photos a month. From 7 photos, Standard ($19, 20 photos) is the smallest plan that fits.");
     }
     if (input.billing === "yearly") {
@@ -236,7 +245,7 @@
     if (r.monthly === null) {
       return "Above 150 photos its price depends on the Enterprise slider; check it against the figure here.";
     }
-    var s = "Covers " + input.photos + " photo" + (input.photos === 1 ? "" : "s") + " a month for " + money(r.monthly) + "/mo";
+    var s = "Covers " + input.photos.toLocaleString("en-US") + " photo" + (input.photos === 1 ? "" : "s") + " a month for " + money(r.monthly) + "/mo";
     if (other && other.monthly !== null && other.monthly !== undefined) {
       var diff = other.monthly - r.monthly;
       if (diff > 0) s += ", " + money(diff) + " less than " + other.tool.name;
@@ -313,7 +322,7 @@
     toolsBox.textContent = "";
 
     summary.textContent =
-      input.photos + " photo" + (input.photos === 1 ? "" : "s") + " a month · " +
+      input.photos.toLocaleString("en-US") + " photo" + (input.photos === 1 ? "" : "s") + " a month · " +
       (input.room === "kitchen" ? "kitchen or bathroom" : "living room or bedroom") + " · " +
       { place: "furniture on an empty room", remove: "remove existing furniture", advanced: "multi-angle or finish changes" }[input.feature] + " · " +
       (input.billing === "yearly" ? "yearly subscription" : "pay monthly");

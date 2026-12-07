@@ -46,7 +46,7 @@ BUILT = dt.date.today()
 COUNTER_API = "https://abacus.jasoncameron.dev"
 COUNTER_NAMESPACE = "designrenderlab"
 COUNTER_TOTAL_KEY = "total-visits"
-STYLE_VERSION = "2026-12-07a"
+STYLE_VERSION = "2026-12-07b"
 
 NAV = [
     ("index.html", "Home", "home"),
@@ -1120,7 +1120,7 @@ Every price and credit rule comes from our own reviews, which quote each vendor'
 - **Extra photos above the plan** are sold only on Enterprise: $0.24 each yearly, $0.32 monthly.
 - **Free trial:** no card, watermarked, Kitchen and Bathroom locked.
 
-### Virtual Staging AI — checked 4 December 2026
+### Virtual Staging AI — checked 7 December 2026
 
 | Plan | Yearly billing | Month to month | Photos/month | Per photo (yearly) |
 |---|---|---|---|---|
@@ -1128,10 +1128,13 @@ Every price and credit rule comes from our own reviews, which quote each vendor'
 | Standard | $19/mo | $35 | 20 | $0.95 |
 | Professional | $39/mo | $79 | 60 | $0.65 |
 | Enterprise | $79/mo | $139 | 150 | $0.53 |
+| Enterprise, 500 photos | $229/mo | $249 | 500 | $0.46 |
+| Enterprise, 1,000 photos | $439/mo | $499 | 1,000 | $0.44 |
+| Enterprise, 2,000 photos | $879/mo | $979 | 2,000 | $0.44 |
 
 - **One credit = one upload**, with several renders back. A second angle of the same room is a second upload.
 - **No finish editing and no multi-angle plan feature**, so the calculator marks it "not available" for that option.
-- **Above 150 photos** Enterprise uses a slider up to 10,000 photos ($3,999/mo yearly, $0.40 a photo). Only the two ends are quoted, so prices in between are left to the vendor's page.
+- **Above 150 photos** Enterprise uses a slider up to 10,000 photos. The four plan cards were first read on 4 December 2026; the slider steps were read on 7 December 2026: 500 photos at $229/mo yearly, 1,000 at $439, 2,000 at $879, and the 10,000 end at $3,999/mo yearly ($0.40 a photo) or $4,199 month to month. The slider sets a step, not a per-photo add-on, so the calculator prices 151–500 photos at the 500 step, 501–1,000 at 1,000, and 1,001–2,000 at 2,000.
 - **Free demo:** watermarked, no download, Bedroom and Living room only.
 
 ### What "subscription" and "credits" mean here
@@ -1171,7 +1174,7 @@ def build_calculator() -> str:
     <p class="kicker">Tool</p>
     <h1>AI virtual staging cost calculator</h1>
     <p class="page-lede">Tell it how many photos you stage a month, which rooms and what you need done. It picks the smallest plan that fits on each tool, prices it per photo, and flags where a free tier or entry plan stops you.</p>
-    <p class="page-updated">Prices checked 7 December 2026 (Collov AI) and 4 December 2026 (Virtual Staging AI), from our own reviews</p>
+    <p class="page-updated">Prices checked 7 December 2026 (Collov AI, and Virtual Staging AI including its Enterprise slider steps), from our own reviews</p>
   </div>
 </section>
 <section class="section section-calc">

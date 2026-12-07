@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI virtual staging cost calculator — DesignRenderLab</title>
+<meta name="description" content="Enter your photos per month, room type, features and billing to see the plan, monthly cost and per-photo price on Collov AI and Virtual Staging AI.">
+<meta name="author" content="DesignRenderLab Editorial Team">
+<meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
+<meta name="p:domain_verify" content="5b7357aaae9c0b8dcd7738cbf7aa1b7e"/>
+<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0VMTD618ZX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0VMTD618ZX');
+</script>
+<link rel="canonical" href="https://designrenderlab.github.io/tools/staging-cost-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DesignRenderLab">
+<meta property="og:title" content="AI virtual staging cost calculator: Collov AI vs Virtual Staging AI">
+<meta property="og:description" content="Enter your photos per month, room type, features and billing to see the plan, monthly cost and per-photo price on Collov AI and Virtual Staging AI.">
+<meta property="og:url" content="https://designrenderlab.github.io/tools/staging-cost-calculator/">
+<meta property="og:image" content="https://designrenderlab.github.io/assets/images/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI virtual staging cost calculator: Collov AI vs Virtual Staging AI">
+<meta name="twitter:description" content="Enter your photos per month, room type, features and billing to see the plan, monthly cost and per-photo price on Collov AI and Virtual Staging AI.">
+<meta name="twitter:image" content="https://designrenderlab.github.io/assets/images/og-default.png">
+<meta name="theme-color" content="#0F172A">
+<link rel="icon" href="../../assets/images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../../assets/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/images/favicon-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../assets/images/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="DesignRenderLab — RSS" href="../../rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-07b">
+
+
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="../../index.html" aria-label="DesignRenderLab — home">
+      <svg class="brand-mark" viewBox="0 0 512 512" width="30" height="30" aria-hidden="true" focusable="false">
+<rect width="512" height="512" rx="112" fill="#0F172A"/>
+<polygon points="256,96 406,182.6 256,269.2 106,182.6" fill="#34D399" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="106,182.6 256,269.2 256,419 106,332.6" fill="#10B981" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="256,269.2 406,182.6 406,332.6 256,419" fill="#047857" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+</svg>
+      <span class="brand-name">DesignRender<span class="brand-accent">Lab</span></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="../../index.html">Home</a><a href="../../posts/index.html">Tests</a><a href="../../tools/staging-cost-calculator/" class="is-active">Cost calculator</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a class="nav-rss" href="../../rss.xml" aria-label="RSS feed">RSS</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">Tool</p>
+    <h1>AI virtual staging cost calculator</h1>
+    <p class="page-lede">Tell it how many photos you stage a month, which rooms and what you need done. It picks the smallest plan that fits on each tool, prices it per photo, and flags where a free tier or entry plan stops you.</p>
+    <p class="page-updated">Prices checked 7 December 2026 (Collov AI, and Virtual Staging AI including its Enterprise slider steps), from our own reviews</p>
+  </div>
+</section>
+<section class="section section-calc">
+  <div class="wrap">
+    <div class="calc" id="staging-calc" data-posts="../../posts/">
+      <form class="calc-form" aria-label="Your staging month" novalidate>
+        <fieldset class="calc-field">
+          <legend>Photos you stage a month</legend>
+          <div class="calc-photos">
+            <input type="range" id="calc-photos" min="1" max="300" step="1" value="20" aria-label="Photos per month (slider)">
+            <input type="number" id="calc-photos-num" min="1" max="2000" step="1" value="20" inputmode="numeric" aria-label="Photos per month">
+          </div>
+          <p class="calc-help">Count every upload: second angles and re-runs after removing furniture are separate photos. Slider up to 300; type up to 2,000.</p>
+        </fieldset>
+        <fieldset class="calc-field">
+          <legend>Room type</legend>
+          <label class="calc-choice"><input type="radio" name="room" value="living" checked><span class="calc-choice-text"><span class="calc-choice-label">Living room or bedroom</span><span class="calc-choice-hint">Open on both free tiers</span></span></label>
+          <label class="calc-choice"><input type="radio" name="room" value="kitchen"><span class="calc-choice-text"><span class="calc-choice-label">Kitchen or bathroom</span><span class="calc-choice-hint">Locked on both free tiers</span></span></label>
+        </fieldset>
+        <fieldset class="calc-field">
+          <legend>What you need done</legend>
+          <label class="calc-choice"><input type="radio" name="feature" value="place" checked><span class="calc-choice-text"><span class="calc-choice-label">Furniture on an empty room</span><span class="calc-choice-hint">Standard virtual staging</span></span></label>
+          <label class="calc-choice"><input type="radio" name="feature" value="remove"><span class="calc-choice-text"><span class="calc-choice-label">Remove existing furniture first</span><span class="calc-choice-hint">Furnished or cluttered rooms</span></span></label>
+          <label class="calc-choice"><input type="radio" name="feature" value="advanced"><span class="calc-choice-text"><span class="calc-choice-label">Multi-angle or finish changes</span><span class="calc-choice-hint">Matching angles; walls, floors, cabinets</span></span></label>
+        </fieldset>
+        <fieldset class="calc-field">
+          <legend>How you prefer to pay</legend>
+          <label class="calc-choice"><input type="radio" name="billing" value="yearly" checked><span class="calc-choice-text"><span class="calc-choice-label">Yearly subscription</span><span class="calc-choice-hint">Lowest rate, 12-month commitment</span></span></label>
+          <label class="calc-choice"><input type="radio" name="billing" value="monthly"><span class="calc-choice-text"><span class="calc-choice-label">Pay monthly for credits</span><span class="calc-choice-hint">Month-to-month, stop any month</span></span></label>
+        </fieldset>
+      </form>
+      <div class="calc-results" aria-live="polite">
+        <p class="calc-summary" id="calc-summary">Your result appears here.</p>
+        <div class="calc-picks" id="calc-picks">
+          <noscript><p>This calculator needs JavaScript. The plan tables below hold every number it uses.</p></noscript>
+        </div>
+        <h2 class="calc-subtitle">Plan and cost on each tool</h2>
+        <div class="calc-tools" id="calc-tools"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section section-page section-calc-method">
+  <div class="wrap prose">
+    <h2 id="how-the-numbers-are-worked-out">How the numbers are worked out</h2>
+<p>Every price and credit rule comes from our own reviews, which quote each vendor's pricing page, FAQ and terms on the date shown. Prices are in USD and exclude tax. Nothing here is an estimate of a price a vendor has not published: where a number is not public, the calculator says so instead of guessing.</p>
+<h3 id="collov-ai-checked-7-december-2026">Collov AI — checked 7 December 2026</h3>
+<div class="table-block"><div class="table-wrap"><table><thead><tr><th>Plan</th><th>Yearly billing</th><th>Month to month</th><th>Photo credits/month</th><th>Per credit (yearly)</th></tr></thead><tbody><tr><td class="rowhead" data-label="Plan">Standard</td><td data-label="Yearly billing">$19/mo</td><td data-label="Month to month">$27</td><td data-label="Photo credits/month">60</td><td data-label="Per credit (yearly)">$0.32</td></tr><tr><td class="rowhead" data-label="Plan">Advanced</td><td data-label="Yearly billing">$49/mo</td><td data-label="Month to month">$59</td><td data-label="Photo credits/month">150</td><td data-label="Per credit (yearly)">$0.33</td></tr><tr><td class="rowhead" data-label="Plan">Premium</td><td data-label="Yearly billing">$79/mo</td><td data-label="Month to month">$99</td><td data-label="Photo credits/month">263</td><td data-label="Per credit (yearly)">$0.30</td></tr><tr><td class="rowhead" data-label="Plan">Enterprise</td><td data-label="Yearly billing">$127/mo</td><td data-label="Month to month">$170</td><td data-label="Photo credits/month">526</td><td data-label="Per credit (yearly)">$0.24</td></tr></tbody></table></div></div>
+<ul><li><strong>One credit = one uploaded photo.</strong> It returns four renders, and re-running the same photo in another style is free.</li><li><strong>Multi-angle and finish changes start on Advanced.</strong> AI multi-angle is 3 credits per image on the pricing page and 20 (three-image minimum) in the terms; the calculator uses 3 and shows the 20-credit case as a warning.</li><li><strong>Extra photos above the plan</strong> are sold only on Enterprise: $0.24 each yearly, $0.32 monthly.</li><li><strong>Free trial:</strong> no card, watermarked, Kitchen and Bathroom locked.</li></ul>
+<h3 id="virtual-staging-ai-checked-7-december-2026">Virtual Staging AI — checked 7 December 2026</h3>
+<div class="table-block"><div class="table-wrap"><table><thead><tr><th>Plan</th><th>Yearly billing</th><th>Month to month</th><th>Photos/month</th><th>Per photo (yearly)</th></tr></thead><tbody><tr><td class="rowhead" data-label="Plan">Basic</td><td data-label="Yearly billing">$16/mo</td><td data-label="Month to month">$25</td><td data-label="Photos/month">6</td><td data-label="Per photo (yearly)">$2.67</td></tr><tr><td class="rowhead" data-label="Plan">Standard</td><td data-label="Yearly billing">$19/mo</td><td data-label="Month to month">$35</td><td data-label="Photos/month">20</td><td data-label="Per photo (yearly)">$0.95</td></tr><tr><td class="rowhead" data-label="Plan">Professional</td><td data-label="Yearly billing">$39/mo</td><td data-label="Month to month">$79</td><td data-label="Photos/month">60</td><td data-label="Per photo (yearly)">$0.65</td></tr><tr><td class="rowhead" data-label="Plan">Enterprise</td><td data-label="Yearly billing">$79/mo</td><td data-label="Month to month">$139</td><td data-label="Photos/month">150</td><td data-label="Per photo (yearly)">$0.53</td></tr><tr><td class="rowhead" data-label="Plan">Enterprise, 500 photos</td><td data-label="Yearly billing">$229/mo</td><td data-label="Month to month">$249</td><td data-label="Photos/month">500</td><td data-label="Per photo (yearly)">$0.46</td></tr><tr><td class="rowhead" data-label="Plan">Enterprise, 1,000 photos</td><td data-label="Yearly billing">$439/mo</td><td data-label="Month to month">$499</td><td data-label="Photos/month">1,000</td><td data-label="Per photo (yearly)">$0.44</td></tr><tr><td class="rowhead" data-label="Plan">Enterprise, 2,000 photos</td><td data-label="Yearly billing">$879/mo</td><td data-label="Month to month">$979</td><td data-label="Photos/month">2,000</td><td data-label="Per photo (yearly)">$0.44</td></tr></tbody></table></div></div>
+<ul><li><strong>One credit = one upload</strong>, with several renders back. A second angle of the same room is a second upload.</li><li><strong>No finish editing and no multi-angle plan feature</strong>, so the calculator marks it "not available" for that option.</li><li><strong>Above 150 photos</strong> Enterprise uses a slider up to 10,000 photos. The four plan cards were first read on 4 December 2026; the slider steps were read on 7 December 2026: 500 photos at $229/mo yearly, 1,000 at $439, 2,000 at $879, and the 10,000 end at $3,999/mo yearly ($0.40 a photo) or $4,199 month to month. The slider sets a step, not a per-photo add-on, so the calculator prices 151–500 photos at the 500 step, 501–1,000 at 1,000, and 1,001–2,000 at 2,000.</li><li><strong>Free demo:</strong> watermarked, no download, Bedroom and Living room only.</li></ul>
+<h3 id="what-subscription-and-credits-mean-here">What "subscription" and "credits" mean here</h3>
+<p>Neither tool sells one-off credit packs: both sell monthly photo credits that reset every month and do not roll over. <strong>Yearly subscription</strong> is the lowest monthly rate in exchange for a twelve-month commitment; <strong>pay monthly</strong> is the month-to-month price, which you can stop at the end of any month. The calculator always picks the smallest plan that covers your month, because a bigger plan's unused credits expire.</p>
+<h3 id="read-the-full-tests">Read the full tests</h3>
+<ul><li><a href="../../posts/collov-ai-review-2027/">Collov AI review 2027: where $19/mo is enough</a></li><li><a href="../../posts/virtual-staging-ai-pricing-2027/">Virtual Staging AI pricing 2027: what a photo really costs</a></li><li><a href="../../posts/collov-ai-vs-virtual-staging-ai/">Collov AI vs Virtual Staging AI: one room, both free plans</a></li></ul>
+<p><em>Prices, plan names and credit rules change without notice. If this page and a vendor's site disagree, trust the vendor and <a href="../../contact.html">tell us</a>.</em></p>
+  </div>
+</section>
+<script src="../../assets/js/staging-calculator.js?v=2026-12-07b" defer></script>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand brand-foot" href="../../index.html"><svg class="brand-mark" viewBox="0 0 512 512" width="30" height="30" aria-hidden="true" focusable="false">
+<rect width="512" height="512" rx="112" fill="#0F172A"/>
+<polygon points="256,96 406,182.6 256,269.2 106,182.6" fill="#34D399" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="106,182.6 256,269.2 256,419 106,332.6" fill="#10B981" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="256,269.2 406,182.6 406,332.6 256,419" fill="#047857" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+</svg><span class="brand-name">DesignRender<span class="brand-accent">Lab</span></span></a>
+      <p>Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build.</p>
+      <p class="foot-disclosure">Some links on this site are affiliate links. If you subscribe through one, we may earn a commission at no extra cost to you. It never decides a ranking. <a href="../../affiliate-disclosure.html">How this works →</a></p>
+    </div>
+    <div class="foot-col">
+      <h3>Site</h3>
+      <a href="../../index.html">Home</a>
+      <a href="../../posts/index.html">All tests</a>
+      <a href="../../tools/staging-cost-calculator/">Staging cost calculator</a>
+      <a href="../../about.html">About</a>
+      <a href="../../contact.html">Contact</a>
+      <a href="../../rss.xml">RSS feed</a>
+    </div>
+    <div class="foot-col">
+      <h3>Legal</h3>
+      <a href="../../affiliate-disclosure.html">Affiliate disclosure</a>
+      <a href="../../privacy-policy.html">Privacy policy</a>
+      <a href="../../sitemap.xml">Sitemap</a>
+      <a href="mailto:sis00337@gmail.com">sis00337@gmail.com</a>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <p>© 2026 DesignRenderLab. Researched and written by the DesignRenderLab Editorial Team. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
+    <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
+    <p class="foot-stats" id="visit-stats" aria-label="Page views today and in total" title="Page views, counted once per browser session. Today rolls over at 00:00 UTC.">
+      <span class="stat"><span class="stat-label">Today</span><span class="stat-value" data-stat="today">&#8212;</span></span>
+      <span class="stat-sep" aria-hidden="true">·</span>
+      <span class="stat"><span class="stat-label">Total</span><span class="stat-value" data-stat="total">&#8212;</span></span>
+    </p>
+  </div>
+</footer>
+<script src="../../assets/js/main.js" defer></script>
+<script>
+/* Visitor counter — count this visit once per browser session, then read. */
+(function () {
+  "use strict";
+  var API = "https://abacus.jasoncameron.dev";
+  var NS = "designrenderlab";
+  var TOTAL_KEY = "total-visits";
+  var SEEN = "drl.seen.";
+
+  function utcDay() {
+    var d = new Date();
+    var p = function (n) { return n < 10 ? "0" + n : "" + n; };
+    return d.getUTCFullYear() + "-" + p(d.getUTCMonth() + 1) + "-" + p(d.getUTCDate());
+  }
+
+  function seen(key) {
+    try { return window.sessionStorage.getItem(SEEN + key) === "1"; } catch (e) { return false; }
+  }
+
+  function mark(key) {
+    try { window.sessionStorage.setItem(SEEN + key, "1"); } catch (e) {}
+  }
+
+  function read(path) {
+    return fetch(API + path, { cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" })
+      .then(function (r) {
+        if (r.status === 404) return { value: 0 };
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      });
+  }
+
+  function paint(name, value) {
+    var el = document.querySelector('[data-stat="' + name + '"]');
+    if (!el) return;
+    if (typeof value === "number" && isFinite(value) && value >= 0) {
+      el.textContent = value.toLocaleString("en-US");
+      el.classList.add("is-live");
+    } else {
+      el.textContent = "—";
+    }
+  }
+
+  function count(name, key, marker) {
+    var already = seen(marker);
+    return read((already ? "/get/" : "/hit/") + NS + "/" + key).then(function (data) {
+      if (!already && data && typeof data.value === "number") mark(marker);
+      return data.value;
+    });
+  }
+
+  function run() {
+    var day = utcDay();
+    count("today", day, "today." + day).then(function (v) { paint("today", v); }, function () { paint("today", null); });
+    count("total", TOTAL_KEY, "today." + day).then(function (v) { paint("total", v); }, function () { paint("total", null); });
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
+  else run();
+})();
+</script>
+</body>
+</html>
