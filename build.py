@@ -55,9 +55,12 @@ NAV = [
     ("contact.html", "Contact", "contact"),
 ]
 
+# "Next on the bench" — the two posts after the latest one, in publication order.
+# Hand-written: whenever a post ships, move these two forward (the routine in
+# scheduled-actions/✍️-designrenderlab-주-3회-글-작성·배포/action.md says so).
 UPCOMING = [
-    ("Virtual Staging AI pricing, 2027", "What $16 to $79 actually buys, photo by photo.", "10 December"),
-    ("Collov AI review, 2027", "Where $19 a month is enough — and where it isn't.", "14 December"),
+    ("Best AI virtual staging software for stagers, 2027", "Six tools on one listing — and what each one's defaults delete.", "9 December"),
+    ("Coohom vs Foyr Neo, 2027", "What a five-person design-build firm should actually buy.", "11 December"),
 ]
 
 
@@ -610,6 +613,29 @@ def load_posts() -> list[dict]:
     return posts
 
 
+def check_upcoming(posts: list[dict]) -> None:
+    """Warn when the hand-written "Next on the bench" plan has gone stale.
+
+    The card is editorial, so its two entries are typed in by hand, but the
+    build is the only moment that plan meets the published posts. A card that
+    still advertises an article already on the site — or a date already gone —
+    is a false claim on the home page, so it is reported here instead of
+    waiting for someone to notice.
+    """
+    today = dt.date.today()
+    published = [f"{p.get('title', '')} {p.get('slug', '')}".lower() for p in posts]
+    for title, _sub, label in UPCOMING:
+        try:
+            planned = dt.datetime.strptime(f"{label} {today.year}", "%d %B %Y").date()
+        except ValueError:
+            planned = None
+        if planned and planned < today:
+            print(f"  ! bench: '{title}' was planned {label}, which has passed — move the bench forward.")
+        words = [w for w in re.findall(r"[a-z0-9]+", title.lower()) if len(w) >= 4 and w != "2027"]
+        if words and any(all(w in t for w in words) for t in published):
+            print(f"  ! bench: '{title}' looks already published — replace it with the next planned post.")
+
+
 def img_alt(post: dict, limit: int = 160) -> str:
     """A real, descriptive alt for a card thumbnail.
 
@@ -1158,6 +1184,7 @@ def main() -> None:
     posts = load_posts()
     for p in posts:
         p["read"] = reading_time(p["body"])
+    check_upcoming(posts)
 
     pages = []
     for path in sorted(PAGES_DIR.glob("*.md")):
