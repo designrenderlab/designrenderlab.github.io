@@ -2059,3 +2059,379 @@ td a {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- staging cost calculator ---------- */
+.section-calc {
+  padding: 48px 0 24px;
+}
+
+.calc {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.calc-form {
+  position: sticky;
+  top: 96px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--wash);
+  box-shadow: var(--shadow-sm);
+}
+
+.calc-field {
+  margin: 0 0 22px;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.calc-field:last-child {
+  margin-bottom: 0;
+}
+
+.calc-field legend {
+  margin: 0 0 10px;
+  padding: 0;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.calc-photos {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.calc-photos input[type="range"] {
+  flex: 1 1 auto;
+  min-width: 0;
+  accent-color: var(--emerald);
+}
+
+.calc-photos input[type="number"] {
+  flex: 0 0 88px;
+  width: 88px;
+  padding: 8px 10px;
+  font: 600 16px/1.2 var(--sans);
+  color: var(--ink);
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: var(--paper);
+}
+
+.calc-help {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.calc-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.calc-choice:hover {
+  border-color: #a7e8cf;
+}
+
+.calc-choice:has(input:checked) {
+  border-color: var(--emerald);
+  background: var(--emerald-soft);
+}
+
+.calc-choice input {
+  flex: 0 0 auto;
+  margin: 5px 0 0;
+  accent-color: var(--emerald);
+}
+
+.calc-choice-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.calc-choice-label {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.calc-choice-hint {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.calc-results {
+  min-width: 0;
+}
+
+.calc-summary {
+  margin: 0 0 16px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.calc-picks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.calc-pick {
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+}
+
+.calc-pick.is-first {
+  border-color: #a7e8cf;
+  border-left: 4px solid var(--emerald);
+  background: var(--wash);
+}
+
+.calc-pick.is-out {
+  background: var(--wash-2);
+  box-shadow: none;
+}
+
+.calc-pick-rank {
+  margin: 0 0 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--emerald-dark);
+}
+
+.calc-pick.is-out .calc-pick-rank {
+  color: var(--terra);
+}
+
+.calc-pick-name {
+  font-size: 21px;
+  line-height: 1.2;
+  margin: 0 0 6px;
+}
+
+.calc-pick-price {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.calc-pick-why,
+.calc-pick-links {
+  margin: 0 0 8px;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.calc-pick-links {
+  margin: 0;
+  font-weight: 600;
+}
+
+.calc-compare {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 14.5px;
+}
+
+.calc-subtitle {
+  margin: 40px 0 16px;
+  font-size: clamp(22px, 2.4vw, 28px);
+}
+
+.calc-tools {
+  display: grid;
+  gap: 18px;
+}
+
+.calc-tool {
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  min-width: 0;
+}
+
+.calc-tool.is-out {
+  background: var(--wash-2);
+}
+
+.calc-tool-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 14px;
+  margin-bottom: 14px;
+}
+
+.calc-tool-name {
+  font-size: 22px;
+}
+
+.calc-tool-plan {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--emerald-dark);
+  background: var(--emerald-soft);
+  border-radius: 999px;
+  padding: 3px 11px;
+}
+
+.calc-tool.is-out .calc-tool-plan {
+  color: var(--terra);
+  background: var(--terra-soft);
+}
+
+.calc-tool-reason,
+.calc-tool-idle {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.calc-tool-idle {
+  font-size: 14px;
+  color: var(--terra);
+}
+
+.calc-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.calc-stat {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--wash);
+  min-width: 0;
+}
+
+.calc-stat-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.calc-stat-value {
+  font-family: var(--serif);
+  font-size: 26px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.calc-stat-sub {
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.calc-notes,
+.calc-warn ul {
+  margin: 0 0 14px;
+  padding-left: 20px;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.calc-notes li,
+.calc-warn li {
+  margin: 0 0 6px;
+}
+
+.calc-warn {
+  padding: 14px 16px 4px;
+  border: 1px solid #f1dccd;
+  border-left: 4px solid var(--terra);
+  border-radius: 12px;
+  background: var(--terra-soft);
+  margin-bottom: 14px;
+}
+
+.calc-warn ul {
+  color: #6b3d26;
+}
+
+.calc-warn-label {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--terra);
+}
+
+.calc-tool-foot {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.calc-tool-foot a {
+  font-weight: 600;
+}
+
+.section-calc-method {
+  padding-top: 32px;
+}
+
+@media (max-width: 960px) {
+  .calc {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .calc-form {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  .calc-form,
+  .calc-pick,
+  .calc-tool {
+    padding: 18px 16px;
+  }
+
+  .calc-picks,
+  .calc-stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .calc-stats {
+    gap: 8px;
+  }
+}
