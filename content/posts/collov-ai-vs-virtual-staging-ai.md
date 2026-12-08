@@ -263,7 +263,7 @@ If you are a kitchen and bath dealer, a cabinet shop, a design-build firm, or an
 
 Whichever you pick, treat the render as a sales tool and the tape measure as the source of truth. The best outcome is a client who signs the finish schedule; the worst is a client who asks why the island does not fit in the room.
 
-**About the author.** The DesignRenderLab Editorial Team is an independent research desk that checks each vendor's published prices and terms against real drawing and interior fit-out standards. [About DesignRenderLab →](/about.html)
+**About the author.** Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews, and checks each vendor's published prices and terms against real drawing and interior fit-out standards. [About DesignRenderLab →](/about.html)
 
 ## Sources
 

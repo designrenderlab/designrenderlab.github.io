@@ -286,7 +286,7 @@ The awkwardness is in the commitment: a year that cannot be unwound at month thr
 
 Buy it if your volume is steady and known: **Standard at $19 a month** for a solo agent, **Professional at $39** for a small team, yearly only after three months of usage prove the number. If your volume is seasonal, monthly at $25–$139 costs more per month and far less per mistake. And treat the render as a sales tool — the image wins the listing appointment; the tape measure decides whether the island fits.
 
-**About the author.** The DesignRenderLab Editorial Team is an independent research desk that checks each vendor's published prices and terms against real drawing and interior fit-out standards — kitchens, millwork and built-ins included. Every tool on this site is judged by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
+**About the author.** Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He checks each vendor's published prices and terms against real drawing and interior fit-out standards — kitchens, millwork and built-ins included — and judges every tool here by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
 ## Sources
 
