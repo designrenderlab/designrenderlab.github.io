@@ -213,7 +213,7 @@ Only after a paid month. The discounts are real — Collov's yearly is 30% off S
 
 The best staging subscription for a working stager is still **Collov AI at $19**: an upload buys four renders and free style re-runs, and a wrong guess costs a week, not a year. Its limits show before you pay — kitchen and bathroom locked in the trial, multi-angle at $49, a window that becomes a street.
 
-**REimagineHome** is the one to test second, and for some listings the one to buy. Five free designs with no account answered the only question that matters — does this tool leave the room alone? — in fifteen minutes, and on our photo the answer was yes. Where a listing turns on a view, a fireplace or a finish, $36 for 200 designs is the better second subscription.
+**REimagineHome** is the one to test second, and for some listings the one to buy. Five free designs with no account answered the only question that matters — does this tool leave the room alone? — in ten minutes, and the answer was yes. Where a listing turns on a view, a fireplace or a finish, $36 for 200 designs is the better second subscription.
 
 **Virtual Staging AI** is the volume buy: dearer per photo at the bottom, cheaper at the top. Budget $16 for the first test; on 9 December there was no free one. **HomeDesignsAI** has the widest toolkit and the least clear staging answer — get it in writing. **Interior AI** is a redesign product with a staging mode attached; **Apply Design** is right when the answer is no subscription.
 
