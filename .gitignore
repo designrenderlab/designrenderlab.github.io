@@ -1,2 +1,6 @@
 __pycache__/
 .DS_Store
+
+# Pinterest pin images — working files, posted to Pinterest, not part of the site build.
+# Keep them on disk (and in the workspace) but out of the repository.
+pins/
