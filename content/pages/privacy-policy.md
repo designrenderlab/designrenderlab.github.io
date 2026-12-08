@@ -16,7 +16,7 @@ updated: 2026-12-05
 
 ## Who is responsible
 
-The site is operated by the DesignRenderLab Editorial Team, contactable at [sis00337@gmail.com](mailto:sis00337@gmail.com). That address is the contact point for any privacy request.
+The site is operated by Mike Hwang, contactable at [sis00337@gmail.com](mailto:sis00337@gmail.com). That address is the contact point for any privacy request.
 
 ## What we collect
 
