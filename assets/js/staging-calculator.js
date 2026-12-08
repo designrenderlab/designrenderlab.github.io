@@ -262,7 +262,12 @@
     if (other && other.monthly !== null && other.monthly !== undefined) {
       var diff = other.monthly - r.monthly;
       if (diff > 0) s += ", " + money(diff) + " less than " + other.tool.name;
-      else if (diff === 0) s += ", the same price as " + other.tool.name + " with more headroom (" + r.capacity + " " + r.tool.unit + ")";
+      else if (diff === 0) {
+        // Same price: say which way the allowance differs instead of claiming headroom both ways
+        s += ", the same price as " + other.tool.name;
+        if (r.capacity > other.capacity) s += " with more headroom (" + r.capacity + " " + r.tool.unit + ")";
+        else if (r.capacity < other.capacity) s += " for fewer " + r.tool.unit + " (" + r.capacity + " " + r.tool.unit + ")";
+      }
     } else if (other && other.monthly === null) {
       s += "; " + other.tool.name + " would need its Enterprise slider";
     }

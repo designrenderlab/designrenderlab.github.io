@@ -48,7 +48,7 @@ BUILT = dt.date.today()
 COUNTER_API = "https://abacus.jasoncameron.dev"
 COUNTER_NAMESPACE = "designrenderlab"
 COUNTER_TOTAL_KEY = "total-visits"
-STYLE_VERSION = "2026-12-08a"
+STYLE_VERSION = "2026-12-08b"
 
 NAV = [
     ("index.html", "Home", "home"),
