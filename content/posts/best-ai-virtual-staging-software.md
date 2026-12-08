@@ -97,7 +97,7 @@ The input was a 1,023 × 681 JPEG of a vacant living room — orange wall, pictu
 - **Output:** 1,537 × 1,023 PNG — 1.5× our input — tiled watermark, "Generated using REimagineHome.ai" mark.
 - **Time:** 40–60 seconds a design.
 - **Kept:** orange wall, window frame and hallway view, brick fireplace, fairy lights.
-- **Changed:** the paint can went, furniture arrived, and on a plain prompt it re-cut the room rather than nudging it.
+- **Changed:** the paint can went, furniture arrived, and on a plain prompt it re-cut the room.
 
 :::figure /assets/images/b4-reimagine-upgrade-2026-12-09.jpg
 **"Remove watermark" on a free design, 9 December.** Pro $36 for 200 designs, Advanced $59 for 400, Agency $119 for 900. Small print: "Free downloads include the ReimagineHome watermark."
@@ -139,7 +139,7 @@ The free tier is the most usable of the six, and it changed: on 9 December the "
 
 It is a conversation, not a slider: reference images, edits that build on the last one, and a **Design reasoning** panel that lists what it decided — on our plain prompt, "Preserving the warm walls and existing window" and "Keeping the brick fireplace and hearth clear". It did.
 
-Where it loses to Collov: one credit buys one design, not four, and free files are watermarked and need an account before download. The pricing page still advertises "$14–$99/mo" while its cards read $19–$119, and quotes Pro at $0.19 a credit where the in-app screen says $0.18.
+Where it loses to Collov: one credit buys one design, not four, and free files are watermarked and need an account before download. Refunds: 7 days, under 10 credits, subscription cancelled. The pricing page still advertises "$14–$99/mo" while its cards read $19–$119, and quotes Pro at $0.19 a credit where the in-app screen says $0.18.
 
 **For a stager:** the right first free test for any listing with a window, a firebox or a finish that must not be invented — and the better subscription when the room has to look like itself. Pro at $36 is the first tier worth sending; $1.08 a listing at six photos.
 
@@ -171,7 +171,7 @@ Every tool decides something before you do. Three we could verify:
 | **Virtual Staging AI** | Furniture removal included on every tier | On 4 Dec, one of three renders deleted two radiator covers; the other two kept them |
 | **REimagineHome** | Nothing removed; it waits for a prompt, framed on the original photo | Kept the hallway window, firebox and lights; dropped the paint can |
 
-In the three we could not run, look for the same setting — HomeDesignsAI's Virtual Staging/Declutter/Material Swap split, Interior AI's staging mode, Apply Design's item removal. None verified without paying.
+In the three we could not run, look for the same setting — HomeDesignsAI's staging/declutter split, Interior AI's staging mode, Apply Design's item removal. None verified without paying.
 
 **Geometry is the hard part, and only one of the two renders treated it as fixed.** Collov held the walls and floor and re-drew what was outside the glass; REimagineHome held the glass.
 
@@ -187,7 +187,7 @@ So put the render and the original side by side at 100% and count: cabinet doors
 | **Design-build or cabinet shop selling finishes** | HomeDesignsAI Pro, **$29/mo** | Video, 3D plans, material swaps, a budget estimator — confirm the staging tier |
 | **A quiet month or one luxury listing** | Apply Design coins | $42–$63 a listing, no subscription, human revision |
 
-A **collaborative** budget (client presentations, a room that must look like itself) belongs with REimagineHome; a **production** one (100 photos out the door) with Collov or Virtual Staging AI.
+A **collaborative** budget (client presentations, a room that must look like itself) belongs with REimagineHome; a **production** one with Collov or Virtual Staging AI.
 
 ## FAQ
 
@@ -198,7 +198,7 @@ Collov AI Standard at $19: 60 uploads is ten listings at six photos, each photo 
 
 ### Does any of these have a real no-account free trial?
 
-Two did on 9 December. Collov gives five watermarked photos, four rooms, two styles. REimagineHome gives five designs on the paid engine with no sign-in or card, but the file is watermarked and needs an account before download. Virtual Staging AI had no upload, HomeDesignsAI locked the render, Interior AI has no free plan, Apply Design sells coins.
+Two did on 9 December: Collov's five watermarked photos, four rooms, two styles, and REimagineHome's five designs on the paid engine with no sign-in or card — though its file is watermarked and needs an account before download. Virtual Staging AI had none, HomeDesignsAI locked the render, Interior AI has no free plan, Apply Design sells coins.
 
 ### Can I use the images on an MLS listing?
 
@@ -227,7 +227,7 @@ All checked 9 December 2026.
 |---|---|
 | Virtual Staging AI: plan prices, unlimited renders, furniture removal on every tier; no guest upload on 9 Dec | virtualstagingai.app/prices · /app · our test |
 | Collov AI: $19–$127 a month, 60–526 credits, multi-angle 3 vs 20 credits, 4 renders per upload, 5 trial photos, 7-day refund | collov.ai/pricing · /terms · /refund |
-| REimagineHome: $19–$119 for 30–900 credits, 1 credit a design, Essential without high resolution, five free designs without an account, title says $14–$99, Pro $0.19 vs $0.18 in-app | reimaginehome.ai/pricing · our test |
+| REimagineHome: $19–$119 for 30–900 credits, 1 credit a design, Essential without high resolution, five free designs without an account, 7-day/10-credit refund, title says $14–$99, Pro $0.19 vs $0.18 in-app | reimaginehome.ai/pricing · /refund-policy · our test |
 | HomeDesignsAI: $22–$37 monthly, $9–$14 yearly, ₩25,900–₩34,900 localised, cards vs FAQ on staging | homedesigns.ai · our test |
 | Interior AI: $49/$99/$199 monthly, staging on Premium, no free plan, no refunds | interiorai.com |
 | Apply Design: coins $10/$8/$7, 1.5 coins per one-click 2D image, 1 coin DIY | applydesign.io/pricing |
