@@ -39,7 +39,7 @@
 <link rel="alternate" type="application/rss+xml" title="DesignRenderLab — RSS" href="../../rss.xml">
 <link rel="preload" href="../../assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-08c">
+<link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-08d">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Collov AI review 2027: where $19/mo is enough (and where it isn't)","description":"Collov AI's $19 plan: 60 photo credits, no watermark, every room type. We ran a real kitchen through the trial on 7 Dec 2026 and priced where it stops.","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@type":"Person","name":"Mike Hwang","url":"https://designrenderlab.github.io/about.html"},"publisher":{"@type":"Organization","name":"DesignRenderLab","logo":{"@type":"ImageObject","url":"https://designrenderlab.github.io/assets/images/logo-header.png"}},"image":["https://designrenderlab.github.io/assets/images/b3-collov-thumb.jpg"],"mainEntityOfPage":{"@type":"WebPage","@id":"https://designrenderlab.github.io/posts/collov-ai-review-2027/"},"articleSection":"Reviews","keywords":"collov ai review, collov ai pricing, virtual staging, ai interior design, design build","isAccessibleForFree":true}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the $19 plan enough for a full-time agent?","acceptedAnswer":{"@type":"Answer","text":"For staging, usually yes: 60 uploads is roughly ten listings at six photos, and a photo re-runs in unlimited styles for free. It stops at twilight and environmental edits, material and cabinet-finish changes, and multi-angle sets — all Advanced, at $49."}},{"@type":"Question","name":"How many images do I get for one credit?","acceptedAnswer":{"@type":"Answer","text":"Four renders per generation, and one generation per uploaded photo. Re-running the same photo in another style is free — Collov says so in its pricing FAQ, and after a second generation from the same upload our counter did not move. Unused credits do not roll over."}},{"@type":"Question","name":"Does the free trial need a card, and what does it hide?","acceptedAnswer":{"@type":"Answer","text":"No card and no account. It hides more than the pricing page implies: four room types open (no kitchen, no bathroom), two styles, a non-removable watermark, one resolution setting and the disclaimer overlay."}},{"@type":"Question","name":"Are the images commercially usable?","acceptedAnswer":{"@type":"Answer","text":"Yes, with conditions; the commercial photo licence is included from the $19 plan. You must not present the output as a real photograph without disclosure. The terms explicitly exclude reliance on it for construction or structural decisions."}},{"@type":"Question","name":"Can I get a refund if the renders get the room wrong?","acceptedAnswer":{"@type":"Answer","text":"Not on those grounds. A first purchase is refundable only inside seven days and ten photo generations, and the policy lists \"claims that AI-generated outputs are not identical to reference images\" as non-refundable. Test inside the first week, on your own room."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://designrenderlab.github.io/"},{"@type":"ListItem","position":2,"name":"Tests","item":"https://designrenderlab.github.io/posts/"},{"@type":"ListItem","position":3,"name":"Collov AI review 2027: where $19/mo is enough (and where it isn't)"}]}</script>
 <meta property="article:published_time" content="2026-12-07">
 <meta property="article:modified_time" content="2026-12-07">
@@ -268,74 +268,9 @@
   <div class="wrap foot-base">
     <p>© 2026 DesignRenderLab. Researched and written by Mike Hwang. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
     <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
-    <p class="foot-stats" id="visit-stats" aria-label="Page views today and in total" title="Page views, counted once per browser session. Today rolls over at 00:00 UTC.">
-      <span class="stat"><span class="stat-label">Today</span><span class="stat-value" data-stat="today">&#8212;</span></span>
-      <span class="stat-sep" aria-hidden="true">·</span>
-      <span class="stat"><span class="stat-label">Total</span><span class="stat-value" data-stat="total">&#8212;</span></span>
-    </p>
   </div>
 </footer>
-<script src="../../assets/js/main.js?v=2026-12-08c" defer></script>
-<script>
-/* Visitor counter — count this visit once per browser session, then read. */
-(function () {
-  "use strict";
-  var API = "https://abacus.jasoncameron.dev";
-  var NS = "designrenderlab";
-  var TOTAL_KEY = "total-visits";
-  var SEEN = "drl.seen.";
+<script src="../../assets/js/main.js?v=2026-12-08d" defer></script>
 
-  function utcDay() {
-    var d = new Date();
-    var p = function (n) { return n < 10 ? "0" + n : "" + n; };
-    return d.getUTCFullYear() + "-" + p(d.getUTCMonth() + 1) + "-" + p(d.getUTCDate());
-  }
-
-  function seen(key) {
-    try { return window.sessionStorage.getItem(SEEN + key) === "1"; } catch (e) { return false; }
-  }
-
-  function mark(key) {
-    try { window.sessionStorage.setItem(SEEN + key, "1"); } catch (e) {}
-  }
-
-  function read(path) {
-    return fetch(API + path, { cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" })
-      .then(function (r) {
-        if (r.status === 404) return { value: 0 };
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
-      });
-  }
-
-  function paint(name, value) {
-    var el = document.querySelector('[data-stat="' + name + '"]');
-    if (!el) return;
-    if (typeof value === "number" && isFinite(value) && value >= 0) {
-      el.textContent = value.toLocaleString("en-US");
-      el.classList.add("is-live");
-    } else {
-      el.textContent = "—";
-    }
-  }
-
-  function count(name, key, marker) {
-    var already = seen(marker);
-    return read((already ? "/get/" : "/hit/") + NS + "/" + key).then(function (data) {
-      if (!already && data && typeof data.value === "number") mark(marker);
-      return data.value;
-    });
-  }
-
-  function run() {
-    var day = utcDay();
-    count("today", day, "today." + day).then(function (v) { paint("today", v); }, function () { paint("today", null); });
-    count("total", TOTAL_KEY, "today." + day).then(function (v) { paint("total", v); }, function () { paint("total", null); });
-  }
-
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
-  else run();
-})();
-</script>
 </body>
 </html>

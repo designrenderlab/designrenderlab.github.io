@@ -48,7 +48,11 @@ BUILT = dt.date.today()
 COUNTER_API = "https://abacus.jasoncameron.dev"
 COUNTER_NAMESPACE = "designrenderlab"
 COUNTER_TOTAL_KEY = "total-visits"
-STYLE_VERSION = "2026-12-08c"
+# Off since 8 Dec 2026: small public numbers read as "nobody comes here", and the
+# counter called a third-party server on every page. GA4 already has the visits.
+# Set True to bring the footer badge and its script back.
+SHOW_VISIT_COUNTER = False
+STYLE_VERSION = "2026-12-08d"
 
 NAV = [
     ("index.html", "Home", "home"),
@@ -563,6 +567,14 @@ def site_header(depth: int, active: str) -> str:
 </header>"""
 
 
+VISIT_STATS_HTML = """
+    <p class="foot-stats" id="visit-stats" aria-label="Page views today and in total" title="Page views, counted once per browser session. Today rolls over at 00:00 UTC.">
+      <span class="stat"><span class="stat-label">Today</span><span class="stat-value" data-stat="today">&#8212;</span></span>
+      <span class="stat-sep" aria-hidden="true">·</span>
+      <span class="stat"><span class="stat-label">Total</span><span class="stat-value" data-stat="total">&#8212;</span></span>
+    </p>"""
+
+
 def site_footer(depth: int) -> str:
     a = lambda p: attr(rel(depth, p))
     return f"""<footer class="site-foot">
@@ -591,12 +603,7 @@ def site_footer(depth: int) -> str:
   </div>
   <div class="wrap foot-base">
     <p>© {BUILT.year} {SITE_NAME}. Researched and written by {esc(AUTHOR)}. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
-    <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
-    <p class="foot-stats" id="visit-stats" aria-label="Page views today and in total" title="Page views, counted once per browser session. Today rolls over at 00:00 UTC.">
-      <span class="stat"><span class="stat-label">Today</span><span class="stat-value" data-stat="today">&#8212;</span></span>
-      <span class="stat-sep" aria-hidden="true">·</span>
-      <span class="stat"><span class="stat-label">Total</span><span class="stat-value" data-stat="total">&#8212;</span></span>
-    </p>
+    <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>{VISIT_STATS_HTML if SHOW_VISIT_COUNTER else ""}
   </div>
 </footer>"""
 
@@ -688,7 +695,7 @@ def page_shell(title, description, canonical, body, depth=0, active="", og_type=
 </main>
 {site_footer(depth)}
 <script src="{attr(rel(depth, 'assets/js/main.js'))}?v={STYLE_VERSION}" defer></script>
-{counter_script()}
+{counter_script() if SHOW_VISIT_COUNTER else ""}
 </body>
 </html>
 """
@@ -1328,6 +1335,7 @@ def build_calculator() -> str:
       </form>
       <div class="calc-results" aria-live="polite">
         <p class="calc-summary" id="calc-summary">Your result appears here.</p>
+        <p class="calc-share"><button type="button" class="btn btn-ghost calc-share-btn" id="calc-share" hidden>Copy link to this result</button> <span class="calc-share-status" id="calc-share-status" role="status" aria-live="polite"></span></p>
         <div class="calc-picks" id="calc-picks">
           <noscript><p>This calculator needs JavaScript. The plan tables below hold every number it uses.</p></noscript>
         </div>
@@ -1385,21 +1393,40 @@ def build_404() -> str:
 # --------------------------------------------------------------------------- #
 # feeds
 # --------------------------------------------------------------------------- #
+def post_images(post: dict) -> list[str]:
+    """Absolute URLs of a post's own images, cover first, for the image sitemap:
+    the thumbnail plus every :::figure and ![](...) image under assets/images."""
+    names: list[str] = []
+    if post.get("thumb"):
+        names.append(post["thumb"])
+    for m in re.finditer(r"^:::figure\s+(\S+)|!\[[^\]]*\]\((\S+?)\)", post["body"], re.M):
+        name = image_name(m.group(1) or m.group(2))
+        if name and name not in names:
+            names.append(name)
+    return [f"{SITE_URL}/assets/images/{n}" for n in names]
+
+
 def build_sitemap(posts: list[dict], pages: list[dict]) -> str:
-    urls = [(SITE_URL + "/", BUILT.isoformat(), "1.0", "weekly")]
-    urls.append((f"{SITE_URL}/posts/", BUILT.isoformat(), "0.8", "weekly"))
-    urls.append((f"{SITE_URL}/{CALCULATOR_PATH}/", CALCULATOR_CHECKED, "0.8", "monthly"))
+    # (loc, lastmod, priority, changefreq, [image URLs])
+    urls = [(SITE_URL + "/", BUILT.isoformat(), "1.0", "weekly", [])]
+    urls.append((f"{SITE_URL}/posts/", BUILT.isoformat(), "0.8", "weekly", []))
+    urls.append((f"{SITE_URL}/{CALCULATOR_PATH}/", CALCULATOR_CHECKED, "0.8", "monthly",
+                 [f"{SITE_URL}/assets/images/{CALCULATOR_OG}"]))
     for p in posts:
-        urls.append((f"{SITE_URL}/posts/{p['slug']}/", p.get("last_checked", p["publish_date"]), "0.9", "monthly"))
+        urls.append((f"{SITE_URL}/posts/{p['slug']}/", p.get("last_checked", p["publish_date"]), "0.9", "monthly",
+                     post_images(p)))
     for pg in pages:
-        urls.append((f"{SITE_URL}/{pg.get('slug')}.html", pg.get("updated", BUILT.isoformat()), "0.5", "yearly"))
+        urls.append((f"{SITE_URL}/{pg.get('slug')}.html", pg.get("updated", BUILT.isoformat()), "0.5", "yearly", []))
     items = "".join(
         f"  <url>\n    <loc>{html.escape(loc)}</loc>\n    <lastmod>{lm}</lastmod>\n"
-        f"    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n  </url>\n"
-        for loc, lm, pr, cf in urls
+        f"    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>\n"
+        + "".join(f"    <image:image><image:loc>{html.escape(i)}</image:loc></image:image>\n" for i in imgs)
+        + "  </url>\n"
+        for loc, lm, pr, cf, imgs in urls
     )
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
-            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + items + "</urlset>\n")
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + items + "</urlset>\n")
 
 
 def build_rss(posts: list[dict]) -> str:
@@ -1410,6 +1437,17 @@ def build_rss(posts: list[dict]) -> str:
     items = []
     for p in posts[:20]:
         link = f"{SITE_URL}/posts/{p['slug']}/"
+        # Cover image: media:content for feed readers (Feedly, Inoreader) and an
+        # <img> at the top of the description for readers that only show HTML.
+        media = desc_img = ""
+        if p.get("thumb"):
+            img = f"{SITE_URL}/assets/images/{p['thumb']}"
+            size = image_size(p["thumb"])
+            wh = f' width="{size[0]}" height="{size[1]}"' if size else ""
+            mime = "image/png" if p["thumb"].endswith(".png") else "image/jpeg"
+            media = f'      <media:content url="{html.escape(img)}" medium="image" type="{mime}"{wh}/>\n'
+            desc_img = f'<p><img src="{html.escape(img)}" alt="{html.escape(img_alt(p))}"{wh}></p>'
+        desc = desc_img + f"<p>{html.escape(p.get('excerpt', ''))}</p>" if desc_img else p.get("excerpt", "")
         items.append(
             "    <item>\n"
             f"      <title>{html.escape(p['title'])}</title>\n"
@@ -1417,12 +1455,13 @@ def build_rss(posts: list[dict]) -> str:
             f"      <guid isPermaLink=\"true\">{link}</guid>\n"
             f"      <pubDate>{rfc(p['publish_date'])}</pubDate>\n"
             f"      <category>{html.escape(p.get('category', 'Test'))}</category>\n"
-            f"      <description>{html.escape(p.get('excerpt', ''))}</description>\n"
-            "    </item>\n"
+            f"      <description>{html.escape(desc)}</description>\n"
+            + media
+            + "    </item>\n"
         )
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">\n'
         "  <channel>\n"
         f"    <title>{SITE_NAME}</title>\n"
         f"    <link>{SITE_URL}/</link>\n"

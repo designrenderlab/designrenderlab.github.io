@@ -2,7 +2,7 @@
 title: "Privacy Policy"
 slug: privacy-policy
 description: "What DesignRenderLab collects, what it does not, and how cookies, advertising and affiliate links affect visitors."
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 **Effective date: 3 December 2026.** This policy describes how DesignRenderLab ("we", "us") handles information when you visit this website. It is written to be read, not to be skimmed past.
@@ -23,8 +23,6 @@ The site is operated by Mike Hwang, contactable at [sis00337@gmail.com](mailto:s
 **Information you give us.** If you send an email to the address above, we receive your email address, your name if you include it, and whatever you write. We use it to reply to you and to correct the site where relevant. We do not add you to a mailing list, and we do not sell or share your message.
 
 **Technical information from your visit.** This site is hosted on GitHub Pages (GitHub, Inc., a Microsoft company). Like any web host, GitHub processes the request your browser makes — including your IP address, the page requested, the referring page, the browser and operating system — in order to deliver the page and to protect the service. GitHub's handling of that data is described in the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement). We do not receive a visitor-level log from GitHub and cannot identify individual readers from it.
-
-**Visit counter.** The Today and Total figures in the footer are served by a free counter service, [abacus.jasoncameron.dev](https://abacus.jasoncameron.dev). Your browser requests two numbers from that service, which means it sees your IP address and the usual request information. The script sets no cookies: it uses your browser's session storage only to remember that this visit has already been counted, so moving between pages does not inflate the figures. We see the two aggregate numbers, never a list of individual visitors.
 
 **No accounts, no payments.** We do not process payments on this site, and we do not collect names, postal addresses or card details.
 
