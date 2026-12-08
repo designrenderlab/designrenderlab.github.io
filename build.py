@@ -23,6 +23,7 @@ import html
 import os
 import re
 import shutil
+import struct
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -35,6 +36,7 @@ AUTHOR = "DesignRenderLab Editorial Team"
 EMAIL = "sis00337@gmail.com"
 TAGLINE = "Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build."
 DEFAULT_OG = "og-default.png"
+CALCULATOR_OG = "calc-staging-cost-og.jpg"
 GA4_MEASUREMENT_ID = "G-0VMTD618ZX"
 BUILT = dt.date.today()
 
@@ -46,7 +48,7 @@ BUILT = dt.date.today()
 COUNTER_API = "https://abacus.jasoncameron.dev"
 COUNTER_NAMESPACE = "designrenderlab"
 COUNTER_TOTAL_KEY = "total-visits"
-STYLE_VERSION = "2026-12-07b"
+STYLE_VERSION = "2026-12-08a"
 
 NAV = [
     ("index.html", "Home", "home"),
@@ -115,6 +117,97 @@ def link_rel(href: str) -> str:
     return ""
 
 
+# --------------------------------------------------------------------------- #
+# images: real width/height on every <img>, WebP first where a .webp exists
+# --------------------------------------------------------------------------- #
+IMAGES_DIR = ROOT / "assets" / "images"
+LAZY = ' loading="lazy" decoding="async"'
+HERO_ATTRS = ' fetchpriority="high"'
+_SIZE_CACHE: dict[str, tuple[int, int] | None] = {}
+
+
+def image_size(name: str) -> tuple[int, int] | None:
+    """(width, height) of a PNG or JPEG in assets/images, read from the file
+    header so the build needs no imaging library. None when unreadable."""
+    if name in _SIZE_CACHE:
+        return _SIZE_CACHE[name]
+    size = None
+    try:
+        data = (IMAGES_DIR / name).read_bytes()
+    except OSError:
+        data = b""
+    if data[:8] == b"\x89PNG\r\n\x1a\n" and len(data) >= 24:
+        size = struct.unpack(">II", data[16:24])
+    elif data[:2] == b"\xff\xd8":
+        i = 2
+        while i + 9 < len(data):
+            if data[i] != 0xFF:
+                i += 1
+                continue
+            marker = data[i + 1]
+            if marker in (0xD8, 0x01, 0xFF) or 0xD0 <= marker <= 0xD7:
+                i += 2 if marker != 0xFF else 1
+                continue
+            seg = struct.unpack(">H", data[i + 2:i + 4])[0]
+            if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+                h, w = struct.unpack(">HH", data[i + 5:i + 9])
+                size = (w, h)
+                break
+            i += 2 + seg
+    _SIZE_CACHE[name] = size
+    return size
+
+
+def image_name(href: str) -> str:
+    """'../../assets/images/x.jpg' -> 'x.jpg'; '' for anything else."""
+    if "assets/images/" not in href:
+        return ""
+    return href.split("assets/images/", 1)[1].split("?", 1)[0].split("#", 1)[0]
+
+
+def webp_href(href: str, suffix: str = "") -> str:
+    """Href of the WebP twin (assets/images/<stem><suffix>.webp) if it exists, else ''.
+    scripts/make_webp.py writes the twins; JPEG/PNG stay as the fallback."""
+    name = image_name(href)
+    if not name or name.endswith(".webp"):
+        return ""
+    stem = name.rsplit(".", 1)[0]
+    webp = f"{stem}{suffix}.webp"
+    if not (IMAGES_DIR / webp).exists():
+        return ""
+    return href[: href.rindex(name)] + webp
+
+
+def picture(href: str, alt: str, extra: str = "") -> str:
+    """<img> with its real width/height, wrapped in <picture> with a WebP
+    <source> when one exists. extra is raw attributes, e.g. ' loading="lazy"'."""
+    size = image_size(image_name(href))
+    dims = f' width="{size[0]}" height="{size[1]}"' if size else ""
+    img = f'<img src="{attr(href)}" alt="{attr(alt)}"{dims}{extra}>'
+    webp = webp_href(href)
+    if not webp:
+        return img
+    return f'<picture><source type="image/webp" srcset="{attr(webp)}">{img}</picture>'
+
+
+def thumb_picture(depth: int, thumb: str, alt: str, extra: str) -> str:
+    """Card / archive thumbnail at 800x450 display size. Serves the 800px WebP
+    (and the 1200px one for wide or dense screens) when they exist."""
+    full = rel(depth, "assets/images/" + thumb)
+    if thumb.endswith(".png"):
+        small = rel(depth, "assets/images/" + thumb.replace(".png", "-800.png"))
+        img = (f'<img src="{attr(small)}" srcset="{attr(small)} 800w, {attr(full)} 1200w" '
+               f'sizes="(max-width: 760px) 92vw, 560px" alt="{attr(alt)}" width="800" height="450"{extra}>')
+    else:
+        img = f'<img src="{attr(full)}" alt="{attr(alt)}" width="800" height="450"{extra}>'
+    w800, w1200 = webp_href(full, "-800"), webp_href(full)
+    if not w1200:
+        return img
+    srcset = f"{attr(w800)} 800w, {attr(w1200)} 1200w" if w800 else attr(w1200)
+    return (f'<picture><source type="image/webp" srcset="{srcset}" sizes="(max-width: 760px) 92vw, 560px">'
+            f"{img}</picture>")
+
+
 def plain(s: str) -> str:
     """Markdown-ish text -> plain text (for meta descriptions, JSON-LD)."""
     s = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", s)
@@ -154,7 +247,7 @@ def inline(s: str, depth: int = 0) -> str:
     s = re.sub(r"`([^`]+)`", lambda m: stash("<code>" + esc(m.group(1)) + "</code>"), s)
     s = re.sub(
         r"!\[([^\]]*)\]\(([^)\s]+)\)",
-        lambda m: stash(f'<img src="{attr(fix_href(m.group(2), depth))}" alt="{attr(m.group(1))}" loading="lazy">'),
+        lambda m: stash(picture(fix_href(m.group(2), depth), m.group(1), LAZY)),
         s,
     )
     s = re.sub(
@@ -267,11 +360,13 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
                 first_sentence = re.split(r"(?<=[.!?])\s", plain(inner_md))[0] if inner_md else ""
                 alt_text = re.sub(r"\s+", " ", re.sub(r"[*\u2014\u2013]", " ", first_sentence))[:120].strip() or "Illustration"
                 cap_html = f"<figcaption>{caption}</figcaption>" if caption else ""
-                href = attr(fix_href(src, depth))
+                raw_href = fix_href(src, depth)
+                href = attr(raw_href)
+                img_html = picture(raw_href, alt_text, LAZY)
                 out.append(
                     f'<figure class="article-figure"><a class="figure-zoom" href="{href}" target="_blank" '
                     f'rel="noopener" title="Open the screenshot at full size">'
-                    f'<img src="{href}" alt="{attr(alt_text)}" loading="lazy"></a>{cap_html}</figure>'
+                    f'{img_html}</a>{cap_html}</figure>'
                 )
             else:
                 inner = render_md(inner_md, depth, [])
@@ -659,19 +754,9 @@ def img_alt(post: dict, limit: int = 160) -> str:
 
 def card(post: dict, depth: int, big: bool = False) -> str:
     thumb = post.get("thumb", "")
-    full = rel(depth, "assets/images/" + thumb) if thumb else ""
-    if thumb.endswith(".png"):
-        small = rel(depth, "assets/images/" + thumb.replace(".png", "-800.png"))
-        srcset = f' srcset="{attr(small)} 800w, {attr(full)} 1200w" sizes="(max-width: 760px) 92vw, 560px"'
-        src = small
-    else:
-        # JPEG thumbnails are shipped at 1200x675 only; no 800px variant to switch to.
-        srcset = ""
-        src = full
     media = (
         f'<a class="card-media" href="{attr(rel(depth, f"posts/{post["slug"]}/"))}" tabindex="-1">'
-        f'<img src="{attr(src)}"{srcset} '
-        f'alt="{attr(img_alt(post))}" width="800" height="450" loading="lazy"></a>'
+        f'{thumb_picture(depth, thumb, img_alt(post), LAZY)}</a>'
         if thumb
         else ""
     )
@@ -839,7 +924,7 @@ def build_posts_index(posts: list[dict]) -> str:
     depth = 1
     items = "".join(
         f"""<li class="archive-item">
-  <a class="archive-thumb" href="{attr(p['slug'] + '/')}" tabindex="-1">{f'<img src="{attr(rel(depth, "assets/images/" + p["thumb"]))}" alt="{attr(img_alt(p))}" width="800" height="450" loading="lazy">' if p.get('thumb') else ''}</a>
+  <a class="archive-thumb" href="{attr(p['slug'] + '/')}" tabindex="-1">{thumb_picture(depth, p["thumb"], img_alt(p), LAZY) if p.get('thumb') else ''}</a>
   <div class="archive-body">
     <p class="card-kicker">{esc(p.get('category', 'Test'))} <span>·</span> {p['read']} min read</p>
     <h2 class="archive-title"><a href="{attr(p['slug'] + '/')}">{esc(p['title'])}</a></h2>
@@ -1021,7 +1106,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
     </header>
 
     <figure class="article-hero">
-      <img src="{attr(rel(depth, 'assets/images/' + thumb))}" alt="{attr(post.get('thumb_alt', 'Interior render used as the illustration for this comparison'))}" width="1200" height="675" fetchpriority="high">
+      {picture(rel(depth, 'assets/images/' + thumb), post.get('thumb_alt', 'Interior render used as the illustration for this comparison'), HERO_ATTRS)}
       <figcaption>{esc(post.get('thumb_caption', 'Illustration: a rendered living room and kitchen of the kind these tools are asked to stage.'))}</figcaption>
     </figure>
 
@@ -1160,6 +1245,33 @@ def build_calculator() -> str:
         "monthly cost and per-photo price on Collov AI and Virtual Staging AI."
     )
     method = render_md(CALCULATOR_METHOD_MD, depth, [])
+    jsonld = jsonld_script(
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "AI virtual staging cost calculator",
+            "url": canonical,
+            "description": desc,
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Any (runs in the browser)",
+            "browserRequirements": "Requires JavaScript",
+            "isAccessibleForFree": True,
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+            "image": f"{SITE_URL}/assets/images/{CALCULATOR_OG}",
+            "author": {"@type": "Organization", "name": AUTHOR, "url": SITE_URL + "/about.html"},
+            "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL + "/"},
+            "dateModified": CALCULATOR_CHECKED,
+        }
+    ) + jsonld_script(
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
+                {"@type": "ListItem", "position": 2, "name": "AI virtual staging cost calculator"},
+            ],
+        }
+    )
 
     def radio(name: str, value: str, label: str, hint: str, checked: bool = False) -> str:
         c = " checked" if checked else ""
@@ -1179,7 +1291,7 @@ def build_calculator() -> str:
 </section>
 <section class="section section-calc">
   <div class="wrap">
-    <div class="calc" id="staging-calc" data-posts="{attr(rel(depth, 'posts/'))}">
+    <div class="calc" id="staging-calc" data-posts="{attr(rel(depth, 'posts/'))}" data-disclosure="{attr(rel(depth, 'affiliate-disclosure.html'))}">
       <form class="calc-form" aria-label="Your staging month" novalidate>
         <fieldset class="calc-field">
           <legend>Photos you stage a month</legend>
@@ -1230,6 +1342,8 @@ def build_calculator() -> str:
         body,
         depth,
         "tools",
+        og_image=CALCULATOR_OG,
+        jsonld=jsonld,
         title_tag="AI virtual staging cost calculator — DesignRenderLab",
     )
 
