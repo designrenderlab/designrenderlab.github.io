@@ -101,6 +101,48 @@
     };
   }
 
+  /* ------------------------------------------------- shareable result URL */
+  // ?photos=40&room=kitchen&feature=remove&billing=monthly reproduces a result.
+  var CHOICES = ["room", "feature", "billing"];
+
+  function applyQuery(form, range, num) {
+    var q;
+    try { q = new URLSearchParams(window.location.search); } catch (e) { return; }
+    var p = parseInt(q.get("photos"), 10);
+    if (isFinite(p) && p >= 1) {
+      p = Math.min(p, 2000);
+      num.value = String(p);
+      range.value = String(Math.min(p, parseInt(range.max, 10)));
+    }
+    CHOICES.forEach(function (name) {
+      var v = q.get(name);
+      if (!v) return;
+      var opt = form.querySelector('input[name="' + name + '"][value="' + v.replace(/[^a-z]/g, "") + '"]');
+      if (opt) opt.checked = true;
+    });
+  }
+
+  function shareUrl(input) {
+    var q = "?photos=" + input.photos + "&room=" + input.room + "&feature=" + input.feature + "&billing=" + input.billing;
+    return window.location.origin + window.location.pathname + q;
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (resolve, reject) {
+      var t = document.createElement("textarea");
+      t.value = text;
+      t.setAttribute("readonly", "");
+      t.style.position = "fixed";
+      t.style.opacity = "0";
+      document.body.appendChild(t);
+      t.select();
+      try { document.execCommand("copy") ? resolve() : reject(new Error("copy failed")); }
+      catch (e) { reject(e); }
+      document.body.removeChild(t);
+    });
+  }
+
   /* ----------------------------------------------------------- calculators */
   function collov(input) {
     var t = TOOLS.collov;
@@ -401,8 +443,32 @@
     var num = root.querySelector("#calc-photos-num");
     var base = root.getAttribute("data-posts") || "/posts/";
 
+    applyQuery(form, range, num);
+
+    var touched = false;
     function update() {
-      render(root, read(form), base);
+      var input = read(form);
+      render(root, input, base);
+      // Keep the address bar in step once the visitor changes something (or
+      // arrived with a shared link), so copying the URL also shares the result.
+      if ((touched || window.location.search) && window.history && history.replaceState) {
+        try { history.replaceState(null, "", shareUrl(input)); } catch (e) {}
+      }
+    }
+
+    var shareBtn = root.querySelector("#calc-share");
+    var shareStatus = root.querySelector("#calc-share-status");
+    if (shareBtn) {
+      shareBtn.hidden = false;
+      shareBtn.addEventListener("click", function () {
+        var url = shareUrl(read(form));
+        copyText(url).then(function () {
+          if (shareStatus) shareStatus.textContent = "Link copied. Anyone who opens it sees this result.";
+        }, function () {
+          if (shareStatus) shareStatus.textContent = url;
+        });
+        if (typeof window.gtag === "function") window.gtag("event", "calculator_share", { photos: read(form).photos });
+      });
     }
 
     range.addEventListener("input", function () {
@@ -424,7 +490,8 @@
       range.value = String(Math.min(v, parseInt(range.max, 10)));
       update();
     });
-    form.addEventListener("change", update);
+    form.addEventListener("change", function () { touched = true; update(); });
+    form.addEventListener("input", function () { touched = true; }, true);
     form.addEventListener("submit", function (e) { e.preventDefault(); update(); });
 
     root.classList.add("is-ready");

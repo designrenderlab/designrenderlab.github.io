@@ -39,7 +39,7 @@
 <link rel="alternate" type="application/rss+xml" title="DesignRenderLab — RSS" href="../../rss.xml">
 <link rel="preload" href="../../assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-08c">
+<link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-08d">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Virtual Staging AI Pricing in 2027: $16 to $79 a Month — and What a Photo Really Costs","description":"Virtual Staging AI 2026–27 pricing: $16–$79 a month on the plan cards and $0.40–$0.53 a photo up the Enterprise slider, rollover, refund limits, free demo.","datePublished":"2026-12-04","dateModified":"2026-12-07","author":{"@type":"Person","name":"Mike Hwang","url":"https://designrenderlab.github.io/about.html"},"publisher":{"@type":"Organization","name":"DesignRenderLab","logo":{"@type":"ImageObject","url":"https://designrenderlab.github.io/assets/images/logo-header.png"}},"image":["https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg"],"mainEntityOfPage":{"@type":"WebPage","@id":"https://designrenderlab.github.io/posts/virtual-staging-ai-pricing-2027/"},"articleSection":"Pricing","keywords":"virtual staging ai, virtual staging pricing, virtual staging cost per photo, real estate marketing, ai interior design","isAccessibleForFree":true}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does Virtual Staging AI cost per photo?","acceptedAnswer":{"@type":"Answer","text":"$2.67 at Basic (6 photos for $16 a month), $0.95 at Standard (20 for $19), $0.65 at Professional (60 for $39), $0.53 at Enterprise (150 for $79) — yearly billing, assuming you use every photo. Above 150 the Enterprise slider steps to $0.46 at 500 photos, $0.44 at 1,000 and 2,000, and $0.40 at 10,000. Use half and the real cost roughly doubles. One upload returns several renders, so cost per published image is lower, but you pay per upload."}},{"@type":"Question","name":"Do unused credits roll over?","acceptedAnswer":{"@type":"Answer","text":"No — \"unused credits do not roll over\", and the annual discount is the compensation. Credits renew on the same day each month as your purchase date, and there is no overage pack; for a heavy month, upgrade that month and downgrade afterwards."}},{"@type":"Question","name":"Is day-to-dusk included in the plan?","acceptedAnswer":{"@type":"Answer","text":"Not in a staging plan. Enhancement and day-to-dusk belong to a separate Image Editing subscription, included only as a free trial. Its price is not public, and adding it on a yearly staging plan locks it for the year."}},{"@type":"Question","name":"Can I cancel a yearly plan and get money back?","acceptedAnswer":{"@type":"Answer","text":"You can cancel so it will not renew, but a yearly plan is a twelve-month commitment: access runs to the end of the paid year with no refund for unused months. The only refund is section 8.2 — seven calendar days from the start, void once you have uploaded ten or more images."}},{"@type":"Question","name":"Can I see what the tool does before paying?","acceptedAnswer":{"@type":"Answer","text":"Yes, and we ran it. The free upload needs no account and no card, returns three outputs from one photo, and is watermarked and below the paid plans' resolution. It offers only Bedroom and Living room, so kitchen work cannot be judged without paying or asking support for a sample."}},{"@type":"Question","name":"Do I own the images and can I use them commercially?","acceptedAnswer":{"@type":"Answer","text":"Yes. You own the output and may use it \"for any lawful purpose\", provided you do not present it as human-generated and do not train models on it. Keep the original and label the render as virtually staged."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://designrenderlab.github.io/"},{"@type":"ListItem","position":2,"name":"Tests","item":"https://designrenderlab.github.io/posts/"},{"@type":"ListItem","position":3,"name":"Virtual Staging AI Pricing in 2027: $16 to $79 a Month — and What a Photo Really Costs"}]}</script>
 <meta property="article:published_time" content="2026-12-04">
 <meta property="article:modified_time" content="2026-12-07">
@@ -270,74 +270,9 @@
   <div class="wrap foot-base">
     <p>© 2026 DesignRenderLab. Researched and written by Mike Hwang. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
     <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
-    <p class="foot-stats" id="visit-stats" aria-label="Page views today and in total" title="Page views, counted once per browser session. Today rolls over at 00:00 UTC.">
-      <span class="stat"><span class="stat-label">Today</span><span class="stat-value" data-stat="today">&#8212;</span></span>
-      <span class="stat-sep" aria-hidden="true">·</span>
-      <span class="stat"><span class="stat-label">Total</span><span class="stat-value" data-stat="total">&#8212;</span></span>
-    </p>
   </div>
 </footer>
-<script src="../../assets/js/main.js?v=2026-12-08c" defer></script>
-<script>
-/* Visitor counter — count this visit once per browser session, then read. */
-(function () {
-  "use strict";
-  var API = "https://abacus.jasoncameron.dev";
-  var NS = "designrenderlab";
-  var TOTAL_KEY = "total-visits";
-  var SEEN = "drl.seen.";
+<script src="../../assets/js/main.js?v=2026-12-08d" defer></script>
 
-  function utcDay() {
-    var d = new Date();
-    var p = function (n) { return n < 10 ? "0" + n : "" + n; };
-    return d.getUTCFullYear() + "-" + p(d.getUTCMonth() + 1) + "-" + p(d.getUTCDate());
-  }
-
-  function seen(key) {
-    try { return window.sessionStorage.getItem(SEEN + key) === "1"; } catch (e) { return false; }
-  }
-
-  function mark(key) {
-    try { window.sessionStorage.setItem(SEEN + key, "1"); } catch (e) {}
-  }
-
-  function read(path) {
-    return fetch(API + path, { cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" })
-      .then(function (r) {
-        if (r.status === 404) return { value: 0 };
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
-      });
-  }
-
-  function paint(name, value) {
-    var el = document.querySelector('[data-stat="' + name + '"]');
-    if (!el) return;
-    if (typeof value === "number" && isFinite(value) && value >= 0) {
-      el.textContent = value.toLocaleString("en-US");
-      el.classList.add("is-live");
-    } else {
-      el.textContent = "—";
-    }
-  }
-
-  function count(name, key, marker) {
-    var already = seen(marker);
-    return read((already ? "/get/" : "/hit/") + NS + "/" + key).then(function (data) {
-      if (!already && data && typeof data.value === "number") mark(marker);
-      return data.value;
-    });
-  }
-
-  function run() {
-    var day = utcDay();
-    count("today", day, "today." + day).then(function (v) { paint("today", v); }, function () { paint("today", null); });
-    count("total", TOTAL_KEY, "today." + day).then(function (v) { paint("total", v); }, function () { paint("total", null); });
-  }
-
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
-  else run();
-})();
-</script>
 </body>
 </html>

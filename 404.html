@@ -39,7 +39,7 @@
 <link rel="alternate" type="application/rss+xml" title="DesignRenderLab — RSS" href="rss.xml">
 <link rel="preload" href="assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=2026-12-08c">
+<link rel="stylesheet" href="assets/css/style.css?v=2026-12-08d">
 
 <base href="https://designrenderlab.github.io/">
 </head>
@@ -111,74 +111,9 @@
   <div class="wrap foot-base">
     <p>© 2026 DesignRenderLab. Researched and written by Mike Hwang. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
     <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
-    <p class="foot-stats" id="visit-stats" aria-label="Page views today and in total" title="Page views, counted once per browser session. Today rolls over at 00:00 UTC.">
-      <span class="stat"><span class="stat-label">Today</span><span class="stat-value" data-stat="today">&#8212;</span></span>
-      <span class="stat-sep" aria-hidden="true">·</span>
-      <span class="stat"><span class="stat-label">Total</span><span class="stat-value" data-stat="total">&#8212;</span></span>
-    </p>
   </div>
 </footer>
-<script src="assets/js/main.js?v=2026-12-08c" defer></script>
-<script>
-/* Visitor counter — count this visit once per browser session, then read. */
-(function () {
-  "use strict";
-  var API = "https://abacus.jasoncameron.dev";
-  var NS = "designrenderlab";
-  var TOTAL_KEY = "total-visits";
-  var SEEN = "drl.seen.";
+<script src="assets/js/main.js?v=2026-12-08d" defer></script>
 
-  function utcDay() {
-    var d = new Date();
-    var p = function (n) { return n < 10 ? "0" + n : "" + n; };
-    return d.getUTCFullYear() + "-" + p(d.getUTCMonth() + 1) + "-" + p(d.getUTCDate());
-  }
-
-  function seen(key) {
-    try { return window.sessionStorage.getItem(SEEN + key) === "1"; } catch (e) { return false; }
-  }
-
-  function mark(key) {
-    try { window.sessionStorage.setItem(SEEN + key, "1"); } catch (e) {}
-  }
-
-  function read(path) {
-    return fetch(API + path, { cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" })
-      .then(function (r) {
-        if (r.status === 404) return { value: 0 };
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
-      });
-  }
-
-  function paint(name, value) {
-    var el = document.querySelector('[data-stat="' + name + '"]');
-    if (!el) return;
-    if (typeof value === "number" && isFinite(value) && value >= 0) {
-      el.textContent = value.toLocaleString("en-US");
-      el.classList.add("is-live");
-    } else {
-      el.textContent = "—";
-    }
-  }
-
-  function count(name, key, marker) {
-    var already = seen(marker);
-    return read((already ? "/get/" : "/hit/") + NS + "/" + key).then(function (data) {
-      if (!already && data && typeof data.value === "number") mark(marker);
-      return data.value;
-    });
-  }
-
-  function run() {
-    var day = utcDay();
-    count("today", day, "today." + day).then(function (v) { paint("today", v); }, function () { paint("today", null); });
-    count("total", TOTAL_KEY, "today." + day).then(function (v) { paint("total", v); }, function () { paint("total", null); });
-  }
-
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
-  else run();
-})();
-</script>
 </body>
 </html>

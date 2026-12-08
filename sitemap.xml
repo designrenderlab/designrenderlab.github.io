@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://designrenderlab.github.io/</loc>
     <lastmod>2026-12-08</lastmod>
@@ -17,24 +17,54 @@
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/calc-staging-cost-og.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://designrenderlab.github.io/posts/collov-ai-review-2027/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b3-collov-thumb.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b3-collov-pricing-2026-12-07.png</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b3-collov-download-2026-12-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b3-collov-room-types-2026-12-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b3-collov-detect-2026-12-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b3-collov-fixed-elements-2026-12-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b3-collov-fridge-dispenser-2026-12-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b3-collov-kitchen-erased-2026-12-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b3-collov-before-after-2026-12-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b3-collov-faq-refund-2026-12-07.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://designrenderlab.github.io/posts/virtual-staging-ai-pricing-2027/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-vsai-plans-2026-12-04.png</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-cost-per-photo-2026-12-04.png</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-vsai-before-after-2026-12-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-vsai-three-outputs-2026-12-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-vsai-demo-2026-12-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-vsai-faq-yearly-2026-12-04.png</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-vsai-faq-rollover-2026-12-04.png</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-vsai-terms-2026-12-04.png</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-breakeven-2026-12-04.png</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b2-vsai-affiliate-2026-12-04.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://designrenderlab.github.io/posts/collov-ai-vs-virtual-staging-ai/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b1-collov-vs-vsai-thumb.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b1-test-source-2026-12-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b1-same-room-comparison-2026-12-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b1-fixed-elements-2026-12-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b1-collov-upload-detect-2026-12-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b1-collov-plans-2026-12-03.png</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b1-vsai-plans-2026-12-03.png</image:loc></image:image>
+    <image:image><image:loc>https://designrenderlab.github.io/assets/images/b1-cost-per-photo-2026-12-03.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://designrenderlab.github.io/about.html</loc>
@@ -56,7 +86,7 @@
   </url>
   <url>
     <loc>https://designrenderlab.github.io/privacy-policy.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
