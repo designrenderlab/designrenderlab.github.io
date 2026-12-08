@@ -17,6 +17,8 @@
       name: "Collov AI",
       checked: "7 December 2026",
       review: { label: "Collov AI review 2027", href: "collov-ai-review-2027/" },
+      // Affiliate link (same one the reviews use); see the affiliate disclosure page
+      visit: "https://collov.ai/pricing?via=min-soo",
       // price per month: yearly billing (y) and month to month (m); credits reset monthly
       plans: [
         { name: "Standard", y: 19, m: 27, units: 60, tier: 1 },
@@ -32,6 +34,8 @@
       name: "Virtual Staging AI",
       checked: "7 December 2026",
       review: { label: "Virtual Staging AI pricing 2027", href: "virtual-staging-ai-pricing-2027/" },
+      // Affiliate link (same one the reviews use); see the affiliate disclosure page
+      visit: "https://www.virtualstagingai.app/prices?via=min-soo",
       // Enterprise is a slider from 150 to 10,000 photos a month. The steps below
       // are the ones read off that slider on 7 December 2026: 151-500 photos is
       // priced at the 500 step, 501-1,000 at 1,000, 1,001-2,000 at 2,000.
@@ -73,6 +77,15 @@
   function link(base, item) {
     var a = el("a", null, item.label + " →");
     a.href = base + item.href;
+    return a;
+  }
+
+  // Outbound button to the vendor's pricing page. Affiliate: rel="sponsored".
+  function visitButton(tool, first) {
+    var a = el("a", "btn calc-visit" + (first ? "" : " btn-ghost"), "See " + tool.name + " plans \u2197");
+    a.href = tool.visit;
+    a.target = "_blank";
+    a.rel = "sponsored noopener";
     return a;
   }
 
@@ -337,6 +350,9 @@
       var links = el("p", "calc-pick-links");
       links.appendChild(link(base, r.tool.review));
       c.appendChild(links);
+      var cta = el("p", "calc-pick-cta");
+      cta.appendChild(visitButton(r.tool, i === 0));
+      c.appendChild(cta);
       picksBox.appendChild(c);
     });
 
@@ -352,6 +368,15 @@
         c.appendChild(links);
         picksBox.appendChild(c);
       });
+    }
+
+    if (picks.length) {
+      var disc = el("p", "calc-disclosure");
+      disc.appendChild(document.createTextNode("Plan buttons are affiliate links: we may earn a commission at no extra cost to you, and it never changes the ranking. "));
+      var d = el("a", null, "How we earn");
+      d.href = root.getAttribute("data-disclosure") || "/affiliate-disclosure.html";
+      disc.appendChild(d);
+      picksBox.appendChild(disc);
     }
 
     var cmp = el("p", "calc-compare");

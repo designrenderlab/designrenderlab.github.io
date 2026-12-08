@@ -86,7 +86,10 @@ Terracotta callout for caveats and pending tests.
 
 5. FAQ: put it under `## FAQ` as `### Question` headings followed by the answer paragraph.
    The build turns them into FAQPage structured data.
-6. Run `python3 build.py`, open `index.html`, then commit and push.
+6. If you added images, run `python3 scripts/make_webp.py` (needs `pip install Pillow`) to write
+   their WebP twins. The build serves the WebP first and keeps the JPEG/PNG as the fallback,
+   and reads every image's width and height from the file itself.
+7. Run `python3 build.py`, open `index.html`, then commit and push.
 
 Reading time, the "checked" date, social cards and JSON-LD are generated from the front
 matter — there is nothing to update by hand.

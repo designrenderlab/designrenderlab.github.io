@@ -2254,6 +2254,29 @@ td a {
   font-weight: 600;
 }
 
+.calc-pick-cta {
+  margin: 14px 0 0;
+}
+
+.calc-pick .calc-visit {
+  padding: 10px 18px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.calc-pick .calc-visit:not(.btn-ghost),
+.calc-pick .calc-visit:not(.btn-ghost):hover {
+  color: #fff;
+}
+
+.calc-disclosure {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted, #64748b);
+}
+
 .calc-compare {
   grid-column: 1 / -1;
   margin: 0;
