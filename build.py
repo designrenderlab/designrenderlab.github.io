@@ -48,7 +48,7 @@ BUILT = dt.date.today()
 COUNTER_API = "https://abacus.jasoncameron.dev"
 COUNTER_NAMESPACE = "designrenderlab"
 COUNTER_TOTAL_KEY = "total-visits"
-STYLE_VERSION = "2026-12-08b"
+STYLE_VERSION = "2026-12-08c"
 
 NAV = [
     ("index.html", "Home", "home"),
@@ -500,6 +500,7 @@ def head(
 <title>{esc(title_tag or title)}</title>
 <meta name="description" content="{attr(description)}">
 <meta name="author" content="{attr(AUTHOR)}">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
 <meta name="p:domain_verify" content="5b7357aaae9c0b8dcd7738cbf7aa1b7e"/>
 <!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab -->
@@ -513,6 +514,7 @@ def head(
 <link rel="canonical" href="{attr(canonical)}">
 <meta property="og:type" content="{attr(og_type)}">
 <meta property="og:site_name" content="{SITE_NAME}">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="{attr(title)}">
 <meta property="og:description" content="{attr(description)}">
 <meta property="og:url" content="{attr(canonical)}">
@@ -529,9 +531,8 @@ def head(
 <link rel="icon" type="image/png" href="{a('assets/images/favicon-192x192.png')}" sizes="192x192">
 <link rel="apple-touch-icon" href="{a('assets/images/apple-touch-icon.png')}">
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME} — RSS" href="{a('rss.xml')}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="{a('assets/fonts/fraunces-normal-latin.woff2')}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{a('assets/fonts/inter-normal-latin.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{a('assets/css/style.css')}?v={STYLE_VERSION}">
 {jsonld}
 {extra_head}"""
@@ -686,7 +687,7 @@ def page_shell(title, description, canonical, body, depth=0, active="", og_type=
 {body}
 </main>
 {site_footer(depth)}
-<script src="{attr(rel(depth, 'assets/js/main.js'))}" defer></script>
+<script src="{attr(rel(depth, 'assets/js/main.js'))}?v={STYLE_VERSION}" defer></script>
 {counter_script()}
 </body>
 </html>
@@ -916,6 +917,8 @@ def build_home(posts: list[dict]) -> str:
         "home",
         jsonld=jsonld,
         og_image=DEFAULT_OG,
+        # The hero headline has an italic <em>: preload that face too, or it swaps in late and shifts the page.
+        extra_head=f'<link rel="preload" href="{attr(rel(depth, "assets/fonts/fraunces-italic-latin.woff2"))}" as="font" type="font/woff2" crossorigin>',
         title_tag="DesignRenderLab — AI Design & Virtual Staging Tool Tests",
     )
 
@@ -1145,6 +1148,11 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         og_image=thumb if post.get("thumb") else DEFAULT_OG,
         jsonld=jsonld,
         body_class="is-article",
+        extra_head=(
+            f'<meta property="article:published_time" content="{attr(post["publish_date"])}">\n'
+            f'<meta property="article:modified_time" content="{attr(post.get("last_checked", post["publish_date"]))}">\n'
+            f'<meta property="article:author" content="{attr(SITE_URL + "/about.html")}">'
+        ),
         title_tag=post.get("seo_title") or None,
     )
 

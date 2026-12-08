@@ -85,4 +85,43 @@
     );
     setActive();
   });
+
+  /* Affiliate click event for GA4: which tool, and where on the page the link sat.
+     Listens on the document so links the calculator adds later are counted too.
+     In GA4: Reports > Engagement > Events > affiliate_click; register "tool" and
+     "placement" as custom dimensions to break the count down by them. */
+  var TOOLS = { "collov.ai": "Collov AI", "virtualstagingai.app": "Virtual Staging AI" };
+
+  function toolName(host) {
+    host = host.replace(/^www\./, "");
+    return TOOLS[host] || host;
+  }
+
+  function placement(a) {
+    if (a.closest(".calc")) return "calculator";
+    if (a.closest(".end-cta")) return "end_cta";
+    if (a.closest(".cta-row")) return "cta_button";
+    if (a.closest("table")) return "table";
+    if (a.closest("figure")) return "figure";
+    if (a.closest(".box")) return "box";
+    return "text";
+  }
+
+  function trackAffiliate(e) {
+    if (e.type === "auxclick" && e.button !== 1) return;
+    var a = e.target.closest && e.target.closest('a[rel~="sponsored"]');
+    if (!a || typeof window.gtag !== "function") return;
+    var url;
+    try { url = new URL(a.href); } catch (err) { return; }
+    window.gtag("event", "affiliate_click", {
+      tool: toolName(url.hostname),
+      placement: placement(a),
+      link_url: url.origin + url.pathname,
+      link_text: (a.textContent || "").trim().slice(0, 100),
+      transport_type: "beacon"
+    });
+  }
+
+  document.addEventListener("click", trackAffiliate);
+  document.addEventListener("auxclick", trackAffiliate);
 })();
