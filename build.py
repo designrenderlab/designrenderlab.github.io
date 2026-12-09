@@ -52,7 +52,26 @@ COUNTER_TOTAL_KEY = "total-visits"
 # counter called a third-party server on every page. GA4 already has the visits.
 # Set True to bring the footer badge and its script back.
 SHOW_VISIT_COUNTER = False
-STYLE_VERSION = "2026-12-08d"
+STYLE_VERSION = "2026-12-10a"
+# Content-Security-Policy. GitHub Pages cannot set response headers, so it is sent
+# as a <meta http-equiv> tag in every page's <head> instead.
+CSP = "; ".join([
+    "default-src 'self'",
+    "script-src 'self' https://www.googletagmanager.com",
+    "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com",
+    "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com",
+    "style-src 'self'",
+    "font-src 'self'",
+    "object-src 'none'",
+    "base-uri 'self'",
+    "form-action 'self'",
+    "upgrade-insecure-requests",
+])
+# Old post URLs (old slug -> new slug). Each old folder gets a small redirect page.
+REDIRECTS = {
+    "collov-ai-review-2027": "collov-ai-review",
+    "virtual-staging-ai-pricing-2027": "virtual-staging-ai-pricing",
+}
 
 NAV = [
     ("index.html", "Home", "home"),
@@ -503,6 +522,8 @@ def head(
     image = og_image if og_image.startswith("http") else f"{SITE_URL}/assets/images/{og_image}"
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{attr(CSP)}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{esc(title_tag or title)}</title>
 <meta name="description" content="{attr(description)}">
 <meta name="author" content="{attr(AUTHOR)}">
@@ -510,14 +531,12 @@ def head(
 <meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
 <meta name="p:domain_verify" content="5b7357aaae9c0b8dcd7738cbf7aa1b7e"/>
 <meta name="impact-site-verification" value="f18ef4c2-d4f5-4e35-937b-a5ab59919817">
-<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab -->
+<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab.
+     consent.js loads first (not deferred): it sets the Consent Mode defaults and
+     runs the GA4 config. It is a file, not an inline script, because the CSP
+     allows no inline scripts. -->
+<script src="{a('assets/js/consent.js')}?v={STYLE_VERSION}" data-ga="{GA4_MEASUREMENT_ID}"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA4_MEASUREMENT_ID}"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){{dataLayer.push(arguments);}}
-  gtag('js', new Date());
-  gtag('config', '{GA4_MEASUREMENT_ID}');
-</script>
 <link rel="canonical" href="{attr(canonical)}">
 <meta property="og:type" content="{attr(og_type)}">
 <meta property="og:site_name" content="{SITE_NAME}">
@@ -600,6 +619,7 @@ def site_footer(depth: int) -> str:
       <h3>Legal</h3>
       <a href="{a('affiliate-disclosure.html')}">Affiliate disclosure</a>
       <a href="{a('privacy-policy.html')}">Privacy policy</a>
+      <button type="button" class="foot-link-btn" data-consent-open>Cookie settings</button>
       <a href="{a('sitemap.xml')}">Sitemap</a>
       <a href="mailto:{EMAIL}">{EMAIL}</a>
     </div>
@@ -766,7 +786,7 @@ def img_alt(post: dict, limit: int = 160) -> str:
 def card(post: dict, depth: int, big: bool = False) -> str:
     thumb = post.get("thumb", "")
     media = (
-        f'<a class="card-media" href="{attr(rel(depth, f"posts/{post["slug"]}/"))}" tabindex="-1">'
+        f'<a class="card-media" href="{attr(rel(depth, "posts/" + post["slug"] + "/"))}" tabindex="-1">'
         f'{thumb_picture(depth, thumb, img_alt(post), LAZY)}</a>'
         if thumb
         else ""
@@ -1009,7 +1029,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         '<nav class="related" aria-label="More tests">\n'
         '  <h2 class="related-title">More tests</h2>\n  <ul class="related-list">\n'
         + "".join(
-            f'    <li><a href="{attr(rel(depth, f"posts/{p["slug"]}/"))}">{esc(p["title"])}</a>'
+            f'    <li><a href="{attr(rel(depth, "posts/" + p["slug"] + "/"))}">{esc(p["title"])}</a>'
             f'<span class="related-meta">{esc(p.get("category", "Test"))} · checked {fmt_date(p.get("last_checked", p["publish_date"]))}</span></li>\n'
             for p in related
         )
@@ -1486,6 +1506,26 @@ def write(path: Path, content: str) -> None:
     print(f"  wrote {path.relative_to(ROOT)}")
 
 
+def build_redirect(new_slug: str) -> str:
+    """A minimal page that sends an old post URL on to its new one."""
+    target = attr(f"{SITE_URL}/posts/{new_slug}/")
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved — {SITE_NAME}</title>
+<meta name="description" content="This page has moved to {target}">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{target}">
+<meta http-equiv="refresh" content="0; url={target}">
+</head>
+<body>
+<p>This page has moved to <a href="{target}">{target}</a>.</p>
+</body>
+</html>
+"""
+
+
 def main() -> None:
     print(f"Building {SITE_NAME} for {SITE_URL}")
     posts = load_posts()
@@ -1508,6 +1548,8 @@ def main() -> None:
         write(ROOT / f"{pg['slug']}.html", build_page(pg, pg["_body"]))
     write(ROOT / CALCULATOR_PATH / "index.html", build_calculator())
     write(ROOT / "404.html", build_404())
+    for old, new in REDIRECTS.items():
+        write(ROOT / "posts" / old / "index.html", build_redirect(new))
 
     write(ROOT / "sitemap.xml", build_sitemap(posts, pages))
     write(ROOT / "rss.xml", build_rss(posts))

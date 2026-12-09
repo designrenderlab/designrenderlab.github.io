@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; https://www.googletagmanager.com; connect-src &#x27;self&#x27; https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src &#x27;self&#x27; data: https://*.google-analytics.com https://*.googletagmanager.com; style-src &#x27;self&#x27;; font-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>About DesignRenderLab — DesignRenderLab</title>
 <meta name="description" content="Who writes DesignRenderLab, how the tests are run, and the one question every review here has to answer: will this survive the build?">
 <meta name="author" content="Mike Hwang">
@@ -10,14 +12,12 @@
 <meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
 <meta name="p:domain_verify" content="5b7357aaae9c0b8dcd7738cbf7aa1b7e"/>
 <meta name="impact-site-verification" value="f18ef4c2-d4f5-4e35-937b-a5ab59919817">
-<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab -->
+<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab.
+     consent.js loads first (not deferred): it sets the Consent Mode defaults and
+     runs the GA4 config. It is a file, not an inline script, because the CSP
+     allows no inline scripts. -->
+<script src="assets/js/consent.js?v=2026-12-10a" data-ga="G-0VMTD618ZX"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0VMTD618ZX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-0VMTD618ZX');
-</script>
 <link rel="canonical" href="https://designrenderlab.github.io/about.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DesignRenderLab">
@@ -40,7 +40,7 @@
 <link rel="alternate" type="application/rss+xml" title="DesignRenderLab — RSS" href="rss.xml">
 <link rel="preload" href="assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=2026-12-08d">
+<link rel="stylesheet" href="assets/css/style.css?v=2026-12-10a">
 
 
 </head>
@@ -122,6 +122,7 @@
       <h3>Legal</h3>
       <a href="affiliate-disclosure.html">Affiliate disclosure</a>
       <a href="privacy-policy.html">Privacy policy</a>
+      <button type="button" class="foot-link-btn" data-consent-open>Cookie settings</button>
       <a href="sitemap.xml">Sitemap</a>
       <a href="mailto:sis00337@gmail.com">sis00337@gmail.com</a>
     </div>
@@ -131,7 +132,7 @@
     <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
   </div>
 </footer>
-<script src="assets/js/main.js?v=2026-12-08d" defer></script>
+<script src="assets/js/main.js?v=2026-12-10a" defer></script>
 
 </body>
 </html>
