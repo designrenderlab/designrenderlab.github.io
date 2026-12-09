@@ -1,10 +1,10 @@
 ---
-title: "Collov AI review 2027: where $19/mo is enough (and where it isn't)"
-seo_title: "Collov AI review 2027: where $19/mo is enough"
+title: "Collov AI review (2026–27): where $19/mo is enough (and where it isn't)"
+seo_title: "Collov AI review (2026–27): where $19/mo is enough"
 slug: collov-ai-review
 meta_description: "Collov AI's $19 plan: 60 photo credits, no watermark, every room type. We ran a real kitchen through the trial on 7 Dec 2026 and priced where it stops."
 publish_date: 2026-12-07
-last_checked: 2026-12-07
+last_checked: 2026-12-10
 category: Reviews
 tags: [collov ai review, collov ai pricing, virtual staging, ai interior design, design build]
 thumb: b3-collov-thumb.jpg
@@ -216,6 +216,8 @@ Then the exclusion list, which matters more than the percentages:
 
 Read item 4 against our test. A white dishwasher that comes back stainless, a mosaic band that disappears, a water dispenser that becomes a picture frame — the vendor's written position is that this is not grounds for a refund. That is what the trial is for: upload your own worst room, switch the detector off, spend the ten free images before you commit.
 
+**What paying users say.** Our test is one kitchen on one morning, so it is worth reading the people who paid. Collov's Trustpilot profile, as captured on 27 October 2026, had a **TrustScore of 2.5 out of 5 from 37 reviews**: 38% five-star and 51% one-star, with almost nothing in between. The five-star reviews praise speed and realism. The one-star reviews repeat three complaints: **charges after a trial or an accidental upgrade**, **refunds refused under the usage limits**, and **renders that changed the room's layout** while using up credits. Several say they could not reach a person, and the profile shows Collov had not replied to negative reviews. Thirty-seven reviews is a small sample, and Trustpilot does not verify them, but the complaints line up with the two clauses above: the auto-renewal and refund exclusion 4. Set a calendar reminder for day six of any trial.
+
 **The affiliate numbers, disclosed.** Collov pays **20% of the original price for up to 12 months** per referred customer, every two weeks by PayPal with no minimum payout. On the $228 Standard year that is about $46; on a $1,524 Enterprise year, $305. We are in that programme, which is why this page has affiliate links and why the recommendation is the $19 plan rather than the $127 one.
 
 ## For a design-build or cabinet shop
@@ -228,7 +230,7 @@ A cabinet dealer or small design-build firm is the reader this category serves w
 
 **The working rule that follows.** Photograph the room once the millwork is set, then stage it, and never send the result to a client as "your kitchen" until you have checked five things against the original: the number of cabinet doors, the position of the hood and range, the appliance fronts, the backsplash band and the window mullions. Our renders failed at least three of those five.
 
-**And label it.** The one-click virtual staging disclaimer is a paid feature (Advanced and above), which is backwards for the people who need it most. §10 prohibits presenting AI output as a real photograph without disclosure. On a listing that label is not a nicety; on a client presentation it is the difference between a concept and a lie.
+**And label it.** The one-click virtual staging disclaimer is a paid feature (Advanced and above), which is backwards for the people who need it most. §10 prohibits presenting AI output as a real photograph without disclosure. On a listing that label is not a nicety; on a client presentation it is the difference between a concept and a lie. In California it is also the law: **AB 723**, in force since 1 January 2026, requires a label on or next to every altered listing photo and a link to the original, and a re-split cabinet door is exactly the kind of changed finish it covers. [Our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/) sorts which edits count.
 
 **Measure from the drawing.** If the island has to fit a 3.6 m run, the tape measure decides that, not the render.
 
@@ -257,7 +259,7 @@ No card and no account. It hides more than the pricing page implies: four room t
 
 ### Are the images commercially usable?
 
-Yes, with conditions; the commercial photo licence is included from the $19 plan. You must not present the output as a real photograph without disclosure. The terms explicitly exclude reliance on it for construction or structural decisions.
+Yes, with conditions; the commercial photo licence is included from the $19 plan. You must not present the output as a real photograph without disclosure, and on a California listing AB 723 adds a link to the original photo ([our guide](/posts/virtual-staging-disclosure-ab-723/)). The terms explicitly exclude reliance on it for construction or structural decisions.
 
 ### Can I get a refund if the renders get the room wrong?
 
@@ -284,6 +286,8 @@ All checked 7 December 2026.
 | Prices ($19/$49/$79/$127 yearly, $27/$59/$99/$170 monthly), credits (60/150/263/526), $0.24 and $0.32 per-photo add-on, Standard features, "Modify wall, floor, ceiling, countertop, and cabinet appearances" from Advanced, 3 credits per multi-angle image, 5 per human-assisted, 20 per tour, API on Enterprise | https://collov.ai/pricing?via=min-soo |
 | Credit rules: 1 credit per generation vs 1 per 4 images, interface controls on conflict, 20 credits per multi-angle image with a 3-image minimum, 40 per tour video, 20 per 360° and 3D tour, no rollover, auto-renewal, licence conditions, §4 not an architectural or interior design firm, §5 accuracy and MLS, §10 no unlabelled AI photos | https://collov.ai/terms |
 | Refund: 7 days, 10 photo generations, 2 videos, 2 panoramas; 3 days for upgrades; renewal pro-rating; non-refundable list including "outputs are not identical to reference images" | https://collov.ai/refund |
+| Trustpilot: 2.5/5, 37 reviews, star split, recurring complaints, no replies to negative reviews, as captured 27 Oct 2026 | https://www.trustpilot.com/review/collov.ai |
+| California AB 723 | [our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/) |
 | Cancel any time, access to end of billing cycle | https://collov.ai/cancellation-policy |
 | FAQ: cancel, refunds, switching plans, extra photos, no rollover, 4 renders per version | https://collov.ai/pricing?via=min-soo (FAQ) |
 | 20% for up to 12 months on the original price, biweekly PayPal, no minimum payout | https://collov.ai/affiliate |
