@@ -1,0 +1,53 @@
+# Publish only the built site to GitHub Pages.
+#
+# The repository root holds both the generated site and the files that make it
+# (build.py, content/*.md, scripts/, README.md). Serving the root from a branch
+# would publish all of those too, so this workflow copies only what a visitor
+# needs into _site and deploys that.
+#
+# Requires: Settings → Pages → Build and deployment → Source = "GitHub Actions".
+name: Deploy site to Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Assemble the public site
+        run: |
+          set -euo pipefail
+          mkdir _site
+          # Top-level pages, feeds, robots.txt, favicons and the IndexNow key file
+          cp ./*.html ./*.xml ./*.txt ./favicon.* _site/
+          # Generated directories
+          cp -R assets posts tools _site/
+          # Never publish sources or notes that sit beside the output
+          find _site \( -name '*.md' -o -name '*.py' -o -name '.DS_Store' \) -delete
+          echo "Files published:"; find _site -type f | sort | sed 's#^_site/#  #'
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

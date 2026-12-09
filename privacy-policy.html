@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; https://www.googletagmanager.com; connect-src &#x27;self&#x27; https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src &#x27;self&#x27; data: https://*.google-analytics.com https://*.googletagmanager.com; style-src &#x27;self&#x27;; font-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Privacy Policy — DesignRenderLab</title>
 <meta name="description" content="What DesignRenderLab collects, what it does not, and how cookies, advertising and affiliate links affect visitors.">
 <meta name="author" content="Mike Hwang">
@@ -10,14 +12,12 @@
 <meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
 <meta name="p:domain_verify" content="5b7357aaae9c0b8dcd7738cbf7aa1b7e"/>
 <meta name="impact-site-verification" value="f18ef4c2-d4f5-4e35-937b-a5ab59919817">
-<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab -->
+<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab.
+     consent.js loads first (not deferred): it sets the Consent Mode defaults and
+     runs the GA4 config. It is a file, not an inline script, because the CSP
+     allows no inline scripts. -->
+<script src="assets/js/consent.js?v=2026-12-10a" data-ga="G-0VMTD618ZX"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0VMTD618ZX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-0VMTD618ZX');
-</script>
 <link rel="canonical" href="https://designrenderlab.github.io/privacy-policy.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DesignRenderLab">
@@ -40,7 +40,7 @@
 <link rel="alternate" type="application/rss+xml" title="DesignRenderLab — RSS" href="rss.xml">
 <link rel="preload" href="assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=2026-12-08d">
+<link rel="stylesheet" href="assets/css/style.css?v=2026-12-10a">
 
 
 </head>
@@ -73,12 +73,12 @@
     <p class="kicker">DesignRenderLab</p>
     <h1>Privacy Policy</h1>
     
-    <p class="page-updated">Last updated 8 December 2026</p>
+    <p class="page-updated">Last updated 10 December 2026</p>
   </div>
 </section>
 <section class="section section-page">
   <div class="wrap prose">
-    <p><strong>Effective date: 3 December 2026.</strong> This policy describes how DesignRenderLab ("we", "us") handles information when you visit this website. It is written to be read, not to be skimmed past.</p>
+    <p><strong>Effective date: 10 December 2026.</strong> This policy describes how DesignRenderLab ("we", "us") handles information when you visit this website. It is written to be read, not to be skimmed past.</p>
 <h2 id="the-short-version">The short version</h2>
 <ul><li>We do not ask you to create an account, and there is no sign-up form.</li><li>The site sets <strong>no cookies of its own</strong>. It uses <strong>Google Analytics 4</strong> to count visits, which sets its own cookies as described under <a href="#cookies">Cookies</a>.</li><li>If you email us, we receive what you send and keep it only as long as needed to answer.</li><li>Third parties — the host, and any advertising or affiliate service we use — may process limited technical data as described below.</li></ul>
 <h2 id="who-is-responsible">Who is responsible</h2>
@@ -89,14 +89,14 @@
 <p><strong>No accounts, no payments.</strong> We do not process payments on this site, and we do not collect names, postal addresses or card details.</p>
 <h2 id="cookies">Cookies</h2>
 <p>A cookie is a small text file a site stores in your browser. We do not set cookies for accounts, for advertising, or for tracking of our own. Cookies can still reach your browser in the following ways:</p>
-<ul><li><strong>Affiliate links.</strong> When you click a link to a vendor's site, that vendor (or its affiliate tracking network) may set a cookie to attribute a later subscription to this site. Those cookies are set by the vendor's domain, not ours, and typically last between 30 and 90 days depending on the programme. The vendor's own privacy policy governs them.</li><li><strong>Advertising.</strong> If advertising is enabled on this site in future — for example Google AdSense — Google and its partners may use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies is described at <a href="https://policies.google.com/technologies/ads" rel="noopener">Google's Advertising Policies</a>, and you can opt out of personalised advertising at <a href="https://adssettings.google.com/" rel="noopener">Google Ad Settings</a>. You can also opt out of third-party vendor cookies at <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a> or <a href="https://www.youronlinechoices.eu/" rel="noopener">youronlinechoices.eu</a> in the EU.</li><li><strong>Analytics.</strong> This site uses <strong>Google Analytics 4</strong> (Google LLC) to count page views and see which articles are read. It sets first-party cookies named <code>_ga</code> and <code>_ga_&lt;container-id&gt;</code>, which hold a random identifier and last about two years, and records the page you requested, the site that referred you, an approximate location derived from your IP address (city level), device type, browser and basic interaction events. Reports we see are aggregated; we do not try to identify individual readers, and we do not use this data for advertising. Event-level data is kept for <strong>two months</strong> and user-level data for <strong>14 months</strong> (refreshed on each new visit), under the property settings in Google Analytics. Google's handling is described in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites that use our services</a>. You can refuse these cookies by blocking cookies for this site in your browser, and you can install Google's <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Analytics opt-out browser add-on</a>.</li></ul>
+<ul><li><strong>Affiliate links.</strong> When you click a link to a vendor's site, that vendor (or its affiliate tracking network) may set a cookie to attribute a later subscription to this site. Those cookies are set by the vendor's domain, not ours, and typically last between 30 and 90 days depending on the programme. The vendor's own privacy policy governs them.</li><li><strong>Advertising.</strong> If advertising is enabled on this site in future — for example Google AdSense — Google and its partners may use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies is described at <a href="https://policies.google.com/technologies/ads" rel="noopener">Google's Advertising Policies</a>, and you can opt out of personalised advertising at <a href="https://adssettings.google.com/" rel="noopener">Google Ad Settings</a>. You can also opt out of third-party vendor cookies at <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a> or <a href="https://www.youronlinechoices.eu/" rel="noopener">youronlinechoices.eu</a> in the EU.</li><li><strong>Analytics.</strong> This site uses <strong>Google Analytics 4</strong> (Google LLC) to count page views and see which articles are read. It sets first-party cookies named <code>_ga</code> and <code>_ga_&lt;container-id&gt;</code>, which hold a random identifier and last about two years, and records the page you requested, the site that referred you, an approximate location derived from your IP address (city level), device type, browser and basic interaction events. Reports we see are aggregated; we do not try to identify individual readers, and we do not use this data for advertising. Event-level data is kept for <strong>two months</strong> and user-level data for <strong>14 months</strong> (refreshed on each new visit), under the property settings in Google Analytics. Google's handling is described in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites that use our services</a>. <strong>In the EEA, the UK and Switzerland, Google Analytics stores no cookies until you press Accept on the cookie banner</strong> (Google Consent Mode); if you decline, or have not chosen yet, Google receives only cookieless, aggregated signals. Anyone can change the choice with <strong>Cookie settings</strong> at the bottom of every page; the choice itself is kept in your browser's local storage under <code>drl-consent</code>, not in a cookie. You can also block cookies for this site in your browser, and you can install Google's <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Analytics opt-out browser add-on</a>.</li></ul>
 <p>You can block or delete cookies in your browser settings at any time. Blocking cookies does not prevent you from reading this site; it may affect how a vendor attributes a subscription, which is between you and the vendor.</p>
 <h2 id="advertising">Advertising</h2>
 <p>This site may display advertising in future, including through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads based on visits to this site and/or other sites on the internet. Visitors may opt out of personalised advertising by visiting <a href="https://adssettings.google.com/" rel="noopener">Google Ads Settings</a>. Where required by law — for example in the EEA and the UK — a consent banner will be shown before any non-essential advertising cookie is set, and you can change your choice at any time.</p>
 <h2 id="affiliate-links">Affiliate links</h2>
 <p>Some outbound links are affiliate links, disclosed on every article that contains them. Clicking one takes you to the vendor's website, which operates under its own privacy policy. We do not receive your name, email address or payment details from the vendor — only, at most, an aggregated report showing that a subscription was referred.</p>
 <h2 id="legal-bases-and-your-rights">Legal bases and your rights</h2>
-<p>Where the GDPR or UK GDPR applies, our legal basis for processing an email you send us is our legitimate interest in answering readers and correcting published information, and, where you ask us to act on your request, the performance of that request. For the analytics described above, the basis is our legitimate interest in measuring readership and improving the site, with the opt-outs described under Cookies; for any future advertising, the basis will be consent where required by law.</p>
+<p>Where the GDPR or UK GDPR applies, our legal basis for processing an email you send us is our legitimate interest in answering readers and correcting published information, and, where you ask us to act on your request, the performance of that request. For the analytics described above, the basis is your consent, given or refused on the cookie banner and changeable under Cookie settings; for any future advertising, the basis will be consent where required by law.</p>
 <p>Depending on where you live, you may have the right to:</p>
 <ul><li>ask what personal data we hold about you, and receive a copy;</li><li>ask us to correct or delete it;</li><li>object to or restrict its processing;</li><li>withdraw consent to cookies at any time;</li><li>lodge a complaint with your local data protection authority.</li></ul>
 <p>California residents have the right to know what personal information is collected, to request its deletion, and to opt out of its sale or sharing. We do not sell personal information.</p>
@@ -139,6 +139,7 @@
       <h3>Legal</h3>
       <a href="affiliate-disclosure.html">Affiliate disclosure</a>
       <a href="privacy-policy.html">Privacy policy</a>
+      <button type="button" class="foot-link-btn" data-consent-open>Cookie settings</button>
       <a href="sitemap.xml">Sitemap</a>
       <a href="mailto:sis00337@gmail.com">sis00337@gmail.com</a>
     </div>
@@ -148,7 +149,7 @@
     <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
   </div>
 </footer>
-<script src="assets/js/main.js?v=2026-12-08d" defer></script>
+<script src="assets/js/main.js?v=2026-12-10a" defer></script>
 
 </body>
 </html>

@@ -2,8 +2,8 @@
  *
  * Vanilla JS, no dependencies. Every price and credit rule below is copied from
  * the site's own reviews, which quote the vendors' pages on the dates given:
- *   Collov AI            /posts/collov-ai-review-2027/            (checked 7 Dec 2026)
- *   Virtual Staging AI   /posts/virtual-staging-ai-pricing-2027/  (checked 4 Dec 2026)
+ *   Collov AI            /posts/collov-ai-review/            (checked 7 Dec 2026)
+ *   Virtual Staging AI   /posts/virtual-staging-ai-pricing/  (checked 4 Dec 2026)
  *   Both, head to head   /posts/collov-ai-vs-virtual-staging-ai/  (checked 4 Dec 2026)
  * When a review is re-checked, update the numbers here in the same commit.
  */
@@ -16,7 +16,7 @@
     collov: {
       name: "Collov AI",
       checked: "7 December 2026",
-      review: { label: "Collov AI review 2027", href: "collov-ai-review-2027/" },
+      review: { label: "Collov AI review 2027", href: "collov-ai-review/" },
       // Affiliate link (same one the reviews use); see the affiliate disclosure page
       visit: "https://collov.ai/pricing?via=min-soo",
       // price per month: yearly billing (y) and month to month (m); credits reset monthly
@@ -33,7 +33,7 @@
     vsai: {
       name: "Virtual Staging AI",
       checked: "7 December 2026",
-      review: { label: "Virtual Staging AI pricing 2027", href: "virtual-staging-ai-pricing-2027/" },
+      review: { label: "Virtual Staging AI pricing 2027", href: "virtual-staging-ai-pricing/" },
       // Affiliate link (same one the reviews use); see the affiliate disclosure page
       visit: "https://www.virtualstagingai.app/prices?via=min-soo",
       // Enterprise is a slider from 150 to 10,000 photos a month. The steps below
@@ -50,6 +50,25 @@
       ],
       unit: "photos"
     }
+  };
+
+  // Not ranked against the two above: on 9 December 2026 its free tier showed no
+  // staged render, so credits per staged photo and the tier that includes staging
+  // are unconfirmed (plan cards say every tier, the FAQ says the top one). It is
+  // shown as a priced alternative with those caveats, never as a pick.
+  // Source: /posts/best-ai-virtual-staging-software/ (checked 9 Dec 2026).
+  var HDA = {
+    name: "HomeDesignsAI",
+    checked: "9 December 2026",
+    review: { label: "Six staging tools on one listing", href: "best-ai-virtual-staging-software/" },
+    visit: "https://homedesigns.ai?fpr=minsu-0566a6",
+    // y = yearly price per month (first-year discount; renewal price not printed)
+    plans: [
+      { name: "Standard", y: 9, m: 22, units: 100 },
+      { name: "Pro", y: 11, m: 29, units: 1000 },
+      { name: "2,000-credit plan", y: 14, m: 37, units: 2000 }
+    ],
+    unit: "credits"
   };
 
   var MULTI_ANGLE_PAGE = 3; // Collov pricing page: AI multi-angle, credits per image
@@ -371,6 +390,40 @@
     return card;
   }
 
+  // Priced alternative, outside the ranking (see the HDA comment at the top).
+  function altCard(input, base) {
+    var b = input.billing === "yearly" ? "y" : "m";
+    var plan = null;
+    for (var i = 0; i < HDA.plans.length; i++) {
+      if (HDA.plans[i].units >= input.photos) { plan = HDA.plans[i]; break; }
+    }
+    var top = HDA.plans[HDA.plans.length - 1];
+    var c = el("article", "calc-pick is-alt");
+    c.appendChild(el("p", "calc-pick-rank", "Also worth pricing · not ranked"));
+    if (plan) {
+      c.appendChild(el("h3", "calc-pick-name", HDA.name + " — " + plan.name));
+      c.appendChild(el("p", "calc-pick-price",
+        money(plan[b]) + "/mo · " + plan.units.toLocaleString("en-US") + " credits · " +
+        perPhoto(plan[b] / plan.units) + " a credit" + (b === "y" ? " (first-year price)" : "")));
+    } else {
+      c.appendChild(el("h3", "calc-pick-name", HDA.name));
+      c.appendChild(el("p", "calc-pick-price", "Above its largest plan (" + top.units.toLocaleString("en-US") + " credits)"));
+    }
+    c.appendChild(el("p", "calc-pick-why",
+      "The widest toolkit in our six-tool test (redesign, declutter, material swap, video, floor plans), but its free tier showed no staged render on " +
+      HDA.checked + ", so we cannot say how many credits one staged photo uses. The plan cards list staging on every tier; the FAQ says only the top one (" +
+      money(top[b]) + "/mo" + (b === "y" ? " yearly" : "") + "). " +
+      (b === "y" ? "The yearly price is a first-year discount and the renewal price is not printed. " : "") +
+      "Ask support in writing before you pay."));
+    var links = el("p", "calc-pick-links");
+    links.appendChild(link(base, HDA.review));
+    c.appendChild(links);
+    var cta = el("p", "calc-pick-cta");
+    cta.appendChild(visitButton(HDA, false));
+    c.appendChild(cta);
+    return c;
+  }
+
   function render(root, input, base) {
     var results = [collov(input), vsai(input)];
     var picks = rank(results);
@@ -417,14 +470,15 @@
       });
     }
 
-    if (picks.length) {
-      var disc = el("p", "calc-disclosure");
-      disc.appendChild(document.createTextNode("Plan buttons are affiliate links: we may earn a commission at no extra cost to you, and it never changes the ranking. "));
-      var d = el("a", null, "How we earn");
-      d.href = root.getAttribute("data-disclosure") || "/affiliate-disclosure.html";
-      disc.appendChild(d);
-      picksBox.appendChild(disc);
-    }
+    picksBox.appendChild(altCard(input, base));
+
+    // The HomeDesignsAI card always carries a plan button, so the disclosure always shows.
+    var disc = el("p", "calc-disclosure");
+    disc.appendChild(document.createTextNode("Plan buttons are affiliate links: we may earn a commission at no extra cost to you, and it never changes the ranking. "));
+    var d = el("a", null, "How we earn");
+    d.href = root.getAttribute("data-disclosure") || "/affiliate-disclosure.html";
+    disc.appendChild(d);
+    picksBox.appendChild(disc);
 
     var cmp = el("p", "calc-compare");
     cmp.appendChild(el("span", null, "Same room, both tools: "));

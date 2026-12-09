@@ -121,13 +121,13 @@ Of six tools, **two produced a render without an account**, and the difference b
 
 ## Virtual Staging AI — the safest output, no way to see it first
 
-**$16–$79 a month** for 6–150 photos, unlimited renders and downloads, every room type, furniture removal, no watermark on any tier. On 4 December the free demo returned **three watermarked renders from one upload** in about 40 seconds, Bedroom and Living Room only; one deleted two radiator covers, the other two kept them — see the [pricing review](/posts/virtual-staging-ai-pricing-2027/).
+**$16–$79 a month** for 6–150 photos, unlimited renders and downloads, every room type, furniture removal, no watermark on any tier. On 4 December the free demo returned **three watermarked renders from one upload** in about 40 seconds, Bedroom and Living Room only; one deleted two radiator covers, the other two kept them — see the [pricing review](/posts/virtual-staging-ai-pricing/).
 
 **For a stager:** throughput — at $0.53 a photo the 150-photo tier moves a brokerage's month. But the first payment is the first test: $16 for six photos, one of them your worst room.
 
 ## Collov AI — $19, and the most generous unit
 
-**$19, $49, $79 or $127 a month** ($228–$1,524 yearly) for 60–526 credits. One credit is one uploaded photo, four renders, unlimited style re-runs — confirmed 7 December (4 → 3) and 9 December (2 → 1). Multi-angle staging, material changes, twilight and the editor start at Advanced, $49; multi-angle is **3 credits per image** on the page and **20 in the terms** — a three-angle set is either 9 credits or 60. Ask which the invoice follows; the [full review](/posts/collov-ai-review-2027/) has the clauses.
+**$19, $49, $79 or $127 a month** ($228–$1,524 yearly) for 60–526 credits. One credit is one uploaded photo, four renders, unlimited style re-runs — confirmed 7 December (4 → 3) and 9 December (2 → 1). Multi-angle staging, material changes, twilight and the editor start at Advanced, $49; multi-angle is **3 credits per image** on the page and **20 in the terms** — a three-angle set is either 9 credits or 60. Ask which the invoice follows; the [full review](/posts/collov-ai-review/) has the clauses.
 
 **For a stager:** the best value for single-photo staging at volume. Six photos a listing, $19 covers ten — **$1.90 a listing**. Its weakness is the one in the window above: it re-imagines the room.
 

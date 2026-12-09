@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; https://www.googletagmanager.com; connect-src &#x27;self&#x27; https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src &#x27;self&#x27; data: https://*.google-analytics.com https://*.googletagmanager.com; style-src &#x27;self&#x27;; font-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>DesignRenderLab — AI Design &amp; Virtual Staging Tool Tests</title>
 <meta name="description" content="Independent tests of AI interior design, render and virtual staging tools: real prices, credit rules and licence terms, checked on each vendor&#x27;s own pages.">
 <meta name="author" content="Mike Hwang">
@@ -10,14 +12,12 @@
 <meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
 <meta name="p:domain_verify" content="5b7357aaae9c0b8dcd7738cbf7aa1b7e"/>
 <meta name="impact-site-verification" value="f18ef4c2-d4f5-4e35-937b-a5ab59919817">
-<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab -->
+<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab.
+     consent.js loads first (not deferred): it sets the Consent Mode defaults and
+     runs the GA4 config. It is a file, not an inline script, because the CSP
+     allows no inline scripts. -->
+<script src="assets/js/consent.js?v=2026-12-10a" data-ga="G-0VMTD618ZX"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0VMTD618ZX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-0VMTD618ZX');
-</script>
 <link rel="canonical" href="https://designrenderlab.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DesignRenderLab">
@@ -40,7 +40,7 @@
 <link rel="alternate" type="application/rss+xml" title="DesignRenderLab — RSS" href="rss.xml">
 <link rel="preload" href="assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=2026-12-08d">
+<link rel="stylesheet" href="assets/css/style.css?v=2026-12-10a">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"DesignRenderLab","url":"https://designrenderlab.github.io/","description":"Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build.","publisher":{"@type":"Organization","name":"DesignRenderLab","logo":"https://designrenderlab.github.io/assets/images/logo-header.png"}}</script>
 <link rel="preload" href="assets/fonts/fraunces-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
@@ -105,18 +105,18 @@
     </div>
     
     <div class="grid-2"><article class="card">
-  <a class="card-media" href="posts/collov-ai-review-2027/" tabindex="-1"><picture><source type="image/webp" srcset="assets/images/b3-collov-thumb-800.webp 800w, assets/images/b3-collov-thumb.webp 1200w" sizes="(max-width: 760px) 92vw, 560px"><img src="assets/images/b3-collov-thumb.jpg" alt="The same empty condo kitchen before staging on the left and after one Collov AI free-trial credit on the right." width="800" height="450" loading="lazy" decoding="async"></picture></a>
+  <a class="card-media" href="posts/collov-ai-review/" tabindex="-1"><picture><source type="image/webp" srcset="assets/images/b3-collov-thumb-800.webp 800w, assets/images/b3-collov-thumb.webp 1200w" sizes="(max-width: 760px) 92vw, 560px"><img src="assets/images/b3-collov-thumb.jpg" alt="The same empty condo kitchen before staging on the left and after one Collov AI free-trial credit on the right." width="800" height="450" loading="lazy" decoding="async"></picture></a>
   <div class="card-body">
     <p class="card-kicker">Reviews <span>·</span> 18 min read</p>
-    <h3 class="card-title"><a href="posts/collov-ai-review-2027/">Collov AI review 2027: where $19/mo is enough (and where it isn't)</a></h3>
+    <h3 class="card-title"><a href="posts/collov-ai-review/">Collov AI review 2027: where $19/mo is enough (and where it isn't)</a></h3>
     <p class="card-desc">The $19 plan stages 60 photos a month with no watermark and every room type, and one credit re-runs the same photo in unlimited styles. We tested a real kitchen twice to find the line where the cheap plan stops: five features, one credit rule and two documents that disagree.</p>
     <p class="card-meta">Checked 7 December 2026</p>
   </div>
 </article><article class="card">
-  <a class="card-media" href="posts/virtual-staging-ai-pricing-2027/" tabindex="-1"><picture><source type="image/webp" srcset="assets/images/b2-vsai-before-after-thumb-800.webp 800w, assets/images/b2-vsai-before-after-thumb.webp 1200w" sizes="(max-width: 760px) 92vw, 560px"><img src="assets/images/b2-vsai-before-after-thumb.jpg" alt="The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right, with the demo watermark." width="800" height="450" loading="lazy" decoding="async"></picture></a>
+  <a class="card-media" href="posts/virtual-staging-ai-pricing/" tabindex="-1"><picture><source type="image/webp" srcset="assets/images/b2-vsai-before-after-thumb-800.webp 800w, assets/images/b2-vsai-before-after-thumb.webp 1200w" sizes="(max-width: 760px) 92vw, 560px"><img src="assets/images/b2-vsai-before-after-thumb.jpg" alt="The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right, with the demo watermark." width="800" height="450" loading="lazy" decoding="async"></picture></a>
   <div class="card-body">
     <p class="card-kicker">Pricing <span>·</span> 20 min read</p>
-    <h3 class="card-title"><a href="posts/virtual-staging-ai-pricing-2027/">Virtual Staging AI Pricing in 2027: $16 to $79 a Month — and What a Photo Really Costs</a></h3>
+    <h3 class="card-title"><a href="posts/virtual-staging-ai-pricing/">Virtual Staging AI Pricing in 2027: $16 to $79 a Month — and What a Photo Really Costs</a></h3>
     <p class="card-desc">The headline is $16 a month. The invoice is $192 a year, the credits expire every month, day-to-dusk is a second subscription, and the refund vanishes after ten uploads. We also ran the free upload — three outputs, one watermark, one deleted radiator cover — and did the arithmetic.</p>
     <p class="card-meta">Checked 7 December 2026</p>
   </div>
@@ -201,6 +201,7 @@
       <h3>Legal</h3>
       <a href="affiliate-disclosure.html">Affiliate disclosure</a>
       <a href="privacy-policy.html">Privacy policy</a>
+      <button type="button" class="foot-link-btn" data-consent-open>Cookie settings</button>
       <a href="sitemap.xml">Sitemap</a>
       <a href="mailto:sis00337@gmail.com">sis00337@gmail.com</a>
     </div>
@@ -210,7 +211,7 @@
     <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
   </div>
 </footer>
-<script src="assets/js/main.js?v=2026-12-08d" defer></script>
+<script src="assets/js/main.js?v=2026-12-10a" defer></script>
 
 </body>
 </html>
