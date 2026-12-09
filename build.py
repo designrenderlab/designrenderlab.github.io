@@ -1246,8 +1246,8 @@ Neither tool sells one-off credit packs: both sell monthly photo credits that re
 
 ### Read the full tests
 
-- [Collov AI review 2027: where $19/mo is enough](/posts/collov-ai-review-2027/)
-- [Virtual Staging AI pricing 2027: what a photo really costs](/posts/virtual-staging-ai-pricing-2027/)
+- [Collov AI review 2027: where $19/mo is enough](/posts/collov-ai-review/)
+- [Virtual Staging AI pricing 2027: what a photo really costs](/posts/virtual-staging-ai-pricing/)
 - [Collov AI vs Virtual Staging AI: one room, both free plans](/posts/collov-ai-vs-virtual-staging-ai/)
 
 *Prices, plan names and credit rules change without notice. If this page and a vendor's site disagree, trust the vendor and [tell us](/contact.html).*

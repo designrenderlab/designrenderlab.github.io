@@ -1,7 +1,7 @@
 ---
 title: "Collov AI review 2027: where $19/mo is enough (and where it isn't)"
 seo_title: "Collov AI review 2027: where $19/mo is enough"
-slug: collov-ai-review-2027
+slug: collov-ai-review
 meta_description: "Collov AI's $19 plan: 60 photo credits, no watermark, every room type. We ran a real kitchen through the trial on 7 Dec 2026 and priced where it stops."
 publish_date: 2026-12-07
 last_checked: 2026-12-07
@@ -156,7 +156,7 @@ That is why four-renders-per-credit cuts both ways: you are buying four drafts, 
 **Before and after, the full frame.** The furniture is convincing: scale, shadows, the rug and the sofa all sit in the room properly. The built-in kitchen behind it is close to the original and not identical to it.
 :::
 
-Our [Virtual Staging AI pricing review](/posts/virtual-staging-ai-pricing-2027/) found the same class of error on the other tool — one of three outputs deleted two radiator covers. Both products are a sales tool, not a document.
+Our [Virtual Staging AI pricing review](/posts/virtual-staging-ai-pricing/) found the same class of error on the other tool — one of three outputs deleted two radiator covers. Both products are a sales tool, not a document.
 
 A second room on 9 December made the same point: the free Collov credit turned a pass-through window into a suburban street, while REimagineHome, handed the same photo, kept the window, the reflection and the fireplace — [the six-tool comparison](/posts/best-ai-virtual-staging-software/) shows both renders against the original.
 
