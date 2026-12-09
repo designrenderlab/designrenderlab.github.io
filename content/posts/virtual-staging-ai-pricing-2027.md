@@ -294,13 +294,13 @@ All checked 4 December 2026. The Enterprise slider steps (500, 1,000 and 2,000 p
 
 | Claim | Source |
 |---|---|
-| Plan prices, photo allowances, per-photo rates, no watermark, "all room types and styles for standard staging", furniture removal, image storage from Standard, success manager, API access on Enterprise, Enterprise slider, monthly prices ($25 / $35 / $79 / $139) | https://www.virtualstagingai.app/prices |
-| **Enterprise slider steps, read 7 December 2026:** 500 photos $229/mo yearly ($249 monthly), 1,000 $439 ($499), 2,000 $879 ($979), 5,000 $1,999 ($2,299), 7,500 $2,999 ($3,299), 10,000 $3,999 ($4,199) | https://www.virtualstagingai.app/prices |
+| Plan prices, photo allowances, per-photo rates, no watermark, "all room types and styles for standard staging", furniture removal, image storage from Standard, success manager, API access on Enterprise, Enterprise slider, monthly prices ($25 / $35 / $79 / $139) | https://www.virtualstagingai.app/prices?via=min-soo |
+| **Enterprise slider steps, read 7 December 2026:** 500 photos $229/mo yearly ($249 monthly), 1,000 $439 ($499), 2,000 $879 ($979), 5,000 $1,999 ($2,299), 7,500 $2,999 ($3,299), 10,000 $3,999 ($4,199) | https://www.virtualstagingai.app/prices?via=min-soo |
 | No rollover, credit = one upload, unlimited renders and downloads, no overage purchase, upgrade-then-downgrade, full-year commitment, Image Editing subscription and yearly lock, refund link | https://www.virtualstagingai.app/faq |
 | Seven-day / ten-upload refund, no refund for unused time, ownership and "any lawful purpose", no human-generated claim, revocation on third-party rights, fees exclusive of tax, Paddle as merchant of record | https://www.virtualstagingai.app/terms-of-service |
 | Refund request route | https://www.virtualstagingai.app/refunds |
 | 30% for 12 months, 60-day cookie, EU/UK/EEA exclusion | https://www.virtualstagingai.app/affiliate · https://vsaiaffiliate.getrewardful.com/signup |
-| Free upload without an account, "Fully MLS compliant", 50+ styles, 15-second claim | https://www.virtualstagingai.app/ |
+| Free upload without an account, "Fully MLS compliant", 50+ styles, 15-second claim | https://www.virtualstagingai.app/?via=min-soo |
 | `multi-view-staging` type, optional virtually-staged watermark | https://docs.virtualstagingai.app/v2-api/endpoints |
 | Collov AI multi-angle: 20 credits per image, three-image minimum, three business days | https://collov.ai/multi-angle-staging |
 | **Our free-upload test, 4 December 2026:** one example photo, "Your results (3 outputs)", demo watermark, two room types open and five locked, radiator cover and shelf removed in output 1 but kept in 2 and 3, about 40 seconds | https://www.virtualstagingai.app/ (free upload, no account) |

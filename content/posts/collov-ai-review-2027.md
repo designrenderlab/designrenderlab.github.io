@@ -158,6 +158,8 @@ That is why four-renders-per-credit cuts both ways: you are buying four drafts, 
 
 Our [Virtual Staging AI pricing review](/posts/virtual-staging-ai-pricing-2027/) found the same class of error on the other tool — one of three outputs deleted two radiator covers. Both products are a sales tool, not a document.
 
+A second room on 9 December made the same point: the free Collov credit turned a pass-through window into a suburban street, while REimagineHome, handed the same photo, kept the window, the reflection and the fireplace — [the six-tool comparison](/posts/best-ai-virtual-staging-software/) shows both renders against the original.
+
 ## Where $19 a month is enough
 
 Four jobs that finish on the Standard plan, priced at 60 credits:
@@ -275,11 +277,11 @@ All checked 7 December 2026.
 
 | Claim | Source |
 |---|---|
-| Prices ($19/$49/$79/$127 yearly, $27/$59/$99/$170 monthly), credits (60/150/263/526), $0.24 and $0.32 per-photo add-on, Standard features, "Modify wall, floor, ceiling, countertop, and cabinet appearances" from Advanced, 3 credits per multi-angle image, 5 per human-assisted, 20 per tour, API on Enterprise | https://collov.ai/pricing |
+| Prices ($19/$49/$79/$127 yearly, $27/$59/$99/$170 monthly), credits (60/150/263/526), $0.24 and $0.32 per-photo add-on, Standard features, "Modify wall, floor, ceiling, countertop, and cabinet appearances" from Advanced, 3 credits per multi-angle image, 5 per human-assisted, 20 per tour, API on Enterprise | https://collov.ai/pricing?via=min-soo |
 | Credit rules: 1 credit per generation vs 1 per 4 images, interface controls on conflict, 20 credits per multi-angle image with a 3-image minimum, 40 per tour video, 20 per 360° and 3D tour, no rollover, auto-renewal, licence conditions, §4 not an architectural or interior design firm, §5 accuracy and MLS, §10 no unlabelled AI photos | https://collov.ai/terms |
 | Refund: 7 days, 10 photo generations, 2 videos, 2 panoramas; 3 days for upgrades; renewal pro-rating; non-refundable list including "outputs are not identical to reference images" | https://collov.ai/refund |
 | Cancel any time, access to end of billing cycle | https://collov.ai/cancellation-policy |
-| FAQ: cancel, refunds, switching plans, extra photos, no rollover, 4 renders per version | https://collov.ai/pricing (FAQ) |
+| FAQ: cancel, refunds, switching plans, extra photos, no rollover, 4 renders per version | https://collov.ai/pricing?via=min-soo (FAQ) |
 | 20% for up to 12 months on the original price, biweekly PayPal, no minimum payout | https://collov.ai/affiliate |
 | **Our test, 7 December 2026:** guest, no account or card; 1,024 × 682 CC0 photo of an empty condo kitchen; Living Room + Scandinavian; four rooms and two styles open, Kitchen and Bathroom locked; "Furnitures detected" with the cabinets, hood and refrigerator highlighted and "Remove all items" on; four renders per generation, 1,264 × 842 JPG with watermark; counter 4 → 3, unchanged after a free re-generation, 2 after the second upload; dishwasher, backsplash, faucet and dispenser changes; one render with the kitchen replaced by a TV wall | https://collov.ai/design-center/virtual-staging (free trial) |
 

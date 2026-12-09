@@ -84,6 +84,8 @@ Four things in that table are worth more than the rest.
 **The same window bay, 3× zoom, left to right.** Original, Virtual Staging AI, Collov AI. Mullions, blind box and sill line survive in both; the sill itself is decorated in the Collov version, and the outside view is re-drawn rather than copied.
 :::
 
+**Tested again on 9 December, on a different room.** A second empty living room — a pass-through window with the photographer in the glass, a brick fireplace — went through Collov's free credit and REimagineHome's free design: Collov repainted the window as a suburban street, while REimagineHome kept the window, the reflection and the firebox. [The six-tool comparison](/posts/best-ai-virtual-staging-software/) puts both renders next to the original.
+
 **Collov's default would have deleted the radiator cover.** On upload, its detector boxed the radiator covers and sill shelf and asked, "Furnitures detected! Do you want to empty your room?" — with **Remove all items switched on**. In an empty room, the only things it can find are the fixed elements. Leave it on and you quietly lose the details a buyer will check.
 :::figure /assets/images/b1-collov-upload-detect-2026-12-04.jpg
 **Collov's upload step, 4 December 2026.** The only "furniture" it detected in an empty room was the radiator cover and sill shelf — and the default is to remove them. We switched it off before generating.
@@ -271,16 +273,16 @@ Prices and terms checked 4 December 2026. Our test ran the same day.
 
 | Claim | Source |
 |---|---|
-| Collov plan prices, credits, features, watermark policy, add-on price, free-trial label | https://collov.ai/pricing |
-| Collov "4 renders per version" (pricing FAQ) | https://collov.ai/pricing |
+| Collov plan prices, credits, features, watermark policy, add-on price, free-trial label | https://collov.ai/pricing?via=min-soo |
+| Collov "4 renders per version" (pricing FAQ) | https://collov.ai/pricing?via=min-soo |
 | Collov credit rules, ownership, AI and MLS disclaimers | https://collov.ai/terms |
 | Collov refund policy (7 days, 10 images / 2 videos / 2 panoramas) | https://collov.ai/refund |
 | Collov multi-angle: 20 credits/image, minimum 3 images, 3 business days | https://collov.ai/multi-angle-staging |
 | Collov staging features, file formats, 50+ styles claim | https://collov.ai/virtual-staging |
-| Virtual Staging AI plan prices, photo counts, per-photo math, 10-second claim | https://www.virtualstagingai.app/prices |
+| Virtual Staging AI plan prices, photo counts, per-photo math, 10-second claim | https://www.virtualstagingai.app/prices?via=min-soo |
 | Virtual Staging AI credits = uploads, unlimited regeneration, no rollover | https://www.virtualstagingai.app/faq |
 | Virtual Staging AI ownership, "any lawful purpose", refund limit, Zillow ownership | https://www.virtualstagingai.app/terms-of-service |
-| Virtual Staging AI MLS compliance and "leaves room layout untouched" claims | https://www.virtualstagingai.app/ |
+| Virtual Staging AI MLS compliance and "leaves room layout untouched" claims | https://www.virtualstagingai.app/?via=min-soo |
 | Virtual Staging AI API: renders, variations, multi-view type | https://docs.virtualstagingai.app/v2-api/endpoints |
 
 *Our test outputs are watermarked free-tier renders, shown as delivered; the input photo is Virtual Staging AI's own demo preset, used identically in both tools. Prices change without notice — if you spot a difference between this page and a vendor's site, trust the vendor and [tell us](/contact.html).*
