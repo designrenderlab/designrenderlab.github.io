@@ -401,12 +401,12 @@
     var c = el("article", "calc-pick is-alt");
     c.appendChild(el("p", "calc-pick-rank", "Also worth pricing · not ranked"));
     if (plan) {
-      c.appendChild(el("h3", "calc-pick-name", HDA.name + " — " + plan.name));
+      c.appendChild(el("h2", "calc-pick-name", HDA.name + " — " + plan.name));
       c.appendChild(el("p", "calc-pick-price",
         money(plan[b]) + "/mo · " + plan.units.toLocaleString("en-US") + " credits · " +
         perPhoto(plan[b] / plan.units) + " a credit" + (b === "y" ? " (first-year price)" : "")));
     } else {
-      c.appendChild(el("h3", "calc-pick-name", HDA.name));
+      c.appendChild(el("h2", "calc-pick-name", HDA.name));
       c.appendChild(el("p", "calc-pick-price", "Above its largest plan (" + top.units.toLocaleString("en-US") + " credits)"));
     }
     c.appendChild(el("p", "calc-pick-why",
@@ -444,7 +444,7 @@
       var other = results.filter(function (x) { return x !== r && x.ok; })[0];
       var c = el("article", "calc-pick" + (i === 0 ? " is-first" : ""));
       c.appendChild(el("p", "calc-pick-rank", i === 0 ? "#1 pick" : "#2 pick"));
-      c.appendChild(el("h3", "calc-pick-name", r.tool.name + " — " + r.planLabel));
+      c.appendChild(el("h2", "calc-pick-name", r.tool.name + " — " + r.planLabel));
       c.appendChild(el("p", "calc-pick-price", r.monthly === null ? "Price on the vendor's slider" : money(r.monthly) + "/mo · " + perPhoto(r.perPhoto) + " a photo"));
       c.appendChild(el("p", "calc-pick-why", why(r, input, other)));
       var links = el("p", "calc-pick-links");
@@ -461,7 +461,7 @@
       out.forEach(function (r) {
         var c = el("article", "calc-pick is-out");
         c.appendChild(el("p", "calc-pick-rank", "Not a fit"));
-        c.appendChild(el("h3", "calc-pick-name", r.tool.name));
+        c.appendChild(el("h2", "calc-pick-name", r.tool.name));
         c.appendChild(el("p", "calc-pick-why", r.reason));
         var links = el("p", "calc-pick-links");
         links.appendChild(link(base, r.tool.review));

@@ -2600,3 +2600,22 @@ td a {
 .calc-pick.is-alt {
   border-style: dashed;
 }
+
+/* ---------- touch targets: at least 24px tall on touch screens (WCAG 2.2 2.5.8) ---------- */
+@media (pointer: coarse) {
+  .breadcrumb a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+  }
+
+  .toc-title {
+    min-height: 24px;
+  }
+
+  td[data-label="Source"] a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+  }
+}

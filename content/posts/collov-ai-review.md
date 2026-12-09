@@ -18,6 +18,10 @@ end_cta1_label: Collov AI pricing →
 end_cta1_url: https://collov.ai/pricing?via=min-soo
 end_cta2_label: Collov AI vs Virtual Staging AI →
 end_cta2_url: /posts/collov-ai-vs-virtual-staging-ai/
+software_name: Collov AI
+software_url: https://collov.ai/
+price_low: 19
+price_high: 127
 ---
 
 *All prices in USD, excluding tax, read from Collov AI's own pricing page, terms of service and refund policy on 7 December 2026. The test described below was run the same morning. Where a number is not published, this page says so.*
