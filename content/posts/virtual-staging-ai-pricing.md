@@ -1,10 +1,10 @@
 ---
-title: "Virtual Staging AI Pricing in 2027: $16 to $79 a Month — and What a Photo Really Costs"
-seo_title: "Virtual Staging AI Pricing 2027: $16 to $79 a Month"
+title: "Virtual Staging AI Pricing (2026–27): $16 to $79 a Month — and What a Photo Really Costs"
+seo_title: "Virtual Staging AI Pricing 2026–27: $16 to $79 a Month"
 slug: virtual-staging-ai-pricing
 meta_description: "Virtual Staging AI 2026–27 pricing: $16–$79 a month on the plan cards and $0.40–$0.53 a photo up the Enterprise slider, rollover, refund limits, free demo."
 publish_date: 2026-12-04
-last_checked: 2026-12-07
+last_checked: 2026-12-10
 category: Pricing
 tags: [virtual staging ai, virtual staging pricing, virtual staging cost per photo, real estate marketing, ai interior design]
 thumb: b2-vsai-before-after-thumb.jpg
@@ -193,6 +193,14 @@ Section 8.2 is blunt: a refund may be requested within **seven calendar days** o
 
 Prices exclude tax and the merchant of record is **Paddle.com Market Ltd**: the charge on your statement says Paddle, the invoice comes from Paddle, and VAT/GST/sales tax is added by billing country — a real percentage in the EU, the UK, Canada and much of Australia, state-dependent in the US. Comparing against a tax-inclusive vendor, add your local rate first.
 
+### What paying users report
+
+Virtual Staging AI's Trustpilot profile, as captured on 27 October 2026, showed a **TrustScore of 3.4 out of 5 from 176 reviews**: 52% five-star, 25% four-star, 15% one-star. The good reviews say what the homepage says: simple, fast, listings ready in minutes, and support that fixes things when it answers. The bad reviews are almost all about **cost number 1 and cost number 4** above: an **annual renewal nobody expected** (one reviewer reports about $552 with no reminder), charges after cancelling, and refund emails that went unanswered until the bank was involved. A smaller group wants features the tool does not have: moving single pieces of furniture and keeping the same furniture across angles. Trustpilot does not verify reviews and the company had not replied to negative ones, so read it as a pattern, not a verdict. The pattern says: turn off auto-renew the day you subscribe.
+
+## A human stager, for scale
+
+The National Association of Realtors' 2025 staging survey puts the median cost of a staging company at **$1,500** a home, before the furniture rent for each extra month. Six photos on Standard cost **$5.70**. The comparison is not quite fair, because a buyer at the showing walks into the real furniture in one case and an empty room in the other, but it explains why the label is the only real cost. [Our six-tool comparison](/posts/best-ai-virtual-staging-software/) prices the same listing both ways.
+
 ## What a room actually costs
 
 Credits are not rooms. A four-angle set is four uploads, and a client who wants the furniture removed twice burns two more.
@@ -227,7 +235,7 @@ Staging a December season and maybe stopping in February, pay monthly. If this i
 
 **Is there a watermark?** Not on paid plans. The API can add one (`add_virtually_staged_watermark`), which is the useful direction — a "virtually staged" label is what most MLS rules want.
 
-**Is it MLS compliant?** The homepage claims "Fully MLS compliant: No misrepresentation"; the terms push accuracy back to you, requiring human review and warning of "hallucinations". Our test is the practical version of that sentence: one of three outputs quietly removed two radiator covers. Label the image, keep the original, and put the responsibility somewhere that is not "the AI". One more clause: the licence covers your uploads for providing and improving the service — an NDA conversation to have before the first client photo.
+**Is it MLS compliant?** The homepage claims "Fully MLS compliant: No misrepresentation"; the terms push accuracy back to you, requiring human review and warning of "hallucinations". Our test is the practical version of that sentence: one of three outputs quietly removed two radiator covers. Label the image, keep the original, and put the responsibility somewhere that is not "the AI". In California that is no longer advice: **AB 723**, in force since 1 January 2026, requires a label on or next to each altered listing photo and a link or QR code to the unaltered original, and a removed radiator cover is a changed fixture it covers. [Our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/) sets out the line. One more clause: the licence covers your uploads for providing and improving the service — an NDA conversation to have before the first client photo.
 
 ## The affiliate maths, disclosed
 
@@ -304,6 +312,9 @@ All checked 4 December 2026. The Enterprise slider steps (500, 1,000 and 2,000 p
 | Seven-day / ten-upload refund, no refund for unused time, ownership and "any lawful purpose", no human-generated claim, revocation on third-party rights, fees exclusive of tax, Paddle as merchant of record | https://www.virtualstagingai.app/terms-of-service |
 | Refund request route | https://www.virtualstagingai.app/refunds |
 | 30% for 12 months, 60-day cookie, EU/UK/EEA exclusion | https://www.virtualstagingai.app/affiliate · https://vsaiaffiliate.getrewardful.com/signup |
+| Trustpilot: 3.4/5, 176 reviews, star split and recurring complaints, as captured 27 Oct 2026 | [trustpilot.com](https://www.trustpilot.com/review/virtualstagingai.app) |
+| NAR 2025 Profile of Home Staging: $1,500 median staging-company cost | [nar.realtor](https://www.nar.realtor/press-releases/nar-report-reveals-home-staging-boosts-sale-prices-and-reduces-time-on-market) |
+| California AB 723 | [our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/) |
 | Free upload without an account, "Fully MLS compliant", 50+ styles, 15-second claim | https://www.virtualstagingai.app/?via=min-soo |
 | `multi-view-staging` type, optional virtually-staged watermark | https://docs.virtualstagingai.app/v2-api/endpoints |
 | Collov AI multi-angle: 20 credits per image, three-image minimum, three business days | https://collov.ai/multi-angle-staging |
