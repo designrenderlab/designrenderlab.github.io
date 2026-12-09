@@ -507,6 +507,7 @@ def head(
 <meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
 <meta name="p:domain_verify" content="5b7357aaae9c0b8dcd7738cbf7aa1b7e"/>
+<meta name="impact-site-verification" value="f18ef4c2-d4f5-4e35-937b-a5ab59919817">
 <!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA4_MEASUREMENT_ID}"></script>
 <script>
