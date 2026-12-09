@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; https://www.googletagmanager.com; connect-src &#x27;self&#x27; https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src &#x27;self&#x27; data: https://*.google-analytics.com https://*.googletagmanager.com; style-src &#x27;self&#x27;; font-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Virtual staging disclosure under California AB 723</title>
+<meta name="description" content="Since 1 Jan 2026, California listings must label digitally altered photos and link the originals. What counts, what is exempt, and how staging tools help.">
+<meta name="author" content="Mike Hwang">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="google-site-verification" content="Z4xXoZBgJOxOonbFrWPmg0i9NQxK_c56J560SHRtLr4" />
+<meta name="p:domain_verify" content="5b7357aaae9c0b8dcd7738cbf7aa1b7e"/>
+<meta name="impact-site-verification" value="f18ef4c2-d4f5-4e35-937b-a5ab59919817">
+<!-- Google tag (gtag.js) — Google Analytics 4, property DesignRenderLab.
+     consent.js loads first (not deferred): it sets the Consent Mode defaults and
+     runs the GA4 config. It is a file, not an inline script, because the CSP
+     allows no inline scripts. -->
+<script src="../../assets/js/consent.js?v=2026-12-10b" data-ga="G-0VMTD618ZX"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0VMTD618ZX"></script>
+<link rel="canonical" href="https://designrenderlab.github.io/posts/virtual-staging-disclosure-ab-723/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DesignRenderLab">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Virtual staging and California&#x27;s AB 723: what to label, what to link, and what our test renders would have needed — DesignRenderLab">
+<meta property="og:description" content="Since 1 Jan 2026, California listings must label digitally altered photos and link the originals. What counts, what is exempt, and how staging tools help.">
+<meta property="og:url" content="https://designrenderlab.github.io/posts/virtual-staging-disclosure-ab-723/">
+<meta property="og:image" content="https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Virtual staging and California&#x27;s AB 723: what to label, what to link, and what our test renders would have needed — DesignRenderLab">
+<meta name="twitter:description" content="Since 1 Jan 2026, California listings must label digitally altered photos and link the originals. What counts, what is exempt, and how staging tools help.">
+<meta name="twitter:image" content="https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg">
+<meta name="theme-color" content="#0F172A">
+<link rel="icon" href="../../assets/images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../../assets/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/images/favicon-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="../../assets/images/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="DesignRenderLab — RSS" href="../../rss.xml">
+<link rel="preload" href="../../assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/style.css?v=2026-12-10b">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Virtual staging and California's AB 723: what to label, what to link, and what our test renders would have needed","description":"Since 1 Jan 2026, California listings must label digitally altered photos and link the originals. What counts, what is exempt, and how staging tools help.","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@type":"Person","name":"Mike Hwang","url":"https://designrenderlab.github.io/about.html"},"publisher":{"@type":"Organization","name":"DesignRenderLab","logo":{"@type":"ImageObject","url":"https://designrenderlab.github.io/assets/images/logo-header.png"}},"image":["https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg"],"mainEntityOfPage":{"@type":"WebPage","@id":"https://designrenderlab.github.io/posts/virtual-staging-disclosure-ab-723/"},"articleSection":"Guides","keywords":"virtual staging disclosure, ab 723, california listing photos, mls virtual staging rules, virtually staged label","isAccessibleForFree":true}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does AB 723 apply outside California?","acceptedAnswer":{"@type":"Answer","text":"No, it is California law, applying to California licensees. But it is the clearest written standard so far, and most MLS boards already ask for a \"virtually staged\" label. Following it everywhere costs one caption and one link."}},{"@type":"Question","name":"Is a watermark from the staging tool enough?","acceptedAnswer":{"@type":"Answer","text":"Only if it is readable on the image and you also give the link to the original. The law asks for both the statement and the route to the unaltered photo."}},{"@type":"Question","name":"Does it apply to interior designers or cabinet shops showing concepts to clients?","acceptedAnswer":{"@type":"Answer","text":"The statute is about real estate advertising by brokers and salespeople. A design concept shown to a client is a different situation, but the staging tools' own terms still forbid presenting an AI render as a photograph without saying so."}},{"@type":"Question","name":"Is there a fine?","acceptedAnswer":{"@type":"Answer","text":"The law itself sets none. A violation can be handled through the Department of Real Estate's disciplinary process, and CRMLS treats it as a rule violation to correct. CRMLS said it would revisit fines during 2026."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://designrenderlab.github.io/"},{"@type":"ListItem","position":2,"name":"Tests","item":"https://designrenderlab.github.io/posts/"},{"@type":"ListItem","position":3,"name":"Virtual staging and California's AB 723: what to label, what to link, and what our test renders would have needed"}]}</script>
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:modified_time" content="2026-12-10">
+<meta property="article:author" content="https://designrenderlab.github.io/about.html">
+</head>
+<body class="is-article">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="../../index.html" aria-label="DesignRenderLab — home">
+      <svg class="brand-mark" viewBox="0 0 512 512" width="30" height="30" aria-hidden="true" focusable="false">
+<rect width="512" height="512" rx="112" fill="#0F172A"/>
+<polygon points="256,96 406,182.6 256,269.2 106,182.6" fill="#34D399" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="106,182.6 256,269.2 256,419 106,332.6" fill="#10B981" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="256,269.2 406,182.6 406,332.6 256,419" fill="#047857" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+</svg>
+      <span class="brand-name">DesignRender<span class="brand-accent">Lab</span></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="../../index.html">Home</a><a href="../../posts/index.html" class="is-active">Tests</a><a href="../../tools/staging-cost-calculator/">Cost calculator</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a class="nav-rss" href="../../rss.xml" aria-label="RSS feed">RSS</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="article">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../../index.html">Home</a><span aria-hidden="true">/</span>
+      <a href="../../posts/index.html">Tests</a><span aria-hidden="true">/</span>
+      <span class="breadcrumb-current">Guides</span>
+    </nav>
+
+    <header class="article-head">
+      <p class="kicker">Guides</p>
+      <h1 class="article-title">Virtual staging and California's AB 723: what to label, what to link, and what our test renders would have needed</h1>
+      <p class="article-standfirst">California now requires a label on every digitally altered listing photo and a public link to the original. Furniture counts, a repainted wall counts, a new view out of the window counts. Brightness and white balance do not. Here is the line, with our own test renders sorted on each side of it.</p>
+      <div class="article-meta">
+        <span class="avatar" aria-hidden="true">MH</span>
+        <span class="meta-author">By Mike Hwang</span>
+        <span class="meta-dot" aria-hidden="true">·</span>
+        <time datetime="2026-12-10">Published 10 December 2026</time>
+        <span class="meta-dot" aria-hidden="true">·</span>
+        <span class="meta-check">Prices checked 10 December 2026</span>
+        <span class="meta-dot" aria-hidden="true">·</span>
+        <span>7 min read</span>
+        <a class="disclosure-chip" href="../../affiliate-disclosure.html">Affiliate links</a>
+      </div>
+    </header>
+
+    <figure class="article-hero">
+      <picture><source type="image/webp" srcset="../../assets/images/b2-vsai-before-after-thumb.webp"><img src="../../assets/images/b2-vsai-before-after-thumb.jpg" alt="The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right: the pair AB 723 expects a buyer to be able to see." width="1200" height="675" fetchpriority="high"></picture>
+      <figcaption>An unaltered original and a virtually staged render of the same room. Under California's AB 723 the right-hand image needs a label beside it and a link to the left-hand one.</figcaption>
+    </figure>
+
+    <div class="article-grid">
+      <aside class="article-aside">
+        <nav class="toc" aria-label="On this page">
+          <button class="toc-title" type="button" aria-expanded="false" aria-controls="toc-list">On this page</button>
+          <ol id="toc-list"><li><a href="#the-short-answer">The short answer</a></li><li><a href="#what-counts-as-digitally-altered">What counts as "digitally altered"</a></li><li><a href="#what-the-disclosure-has-to-look-like">What the disclosure has to look like</a></li><li><a href="#our-own-renders-sorted">Our own renders, sorted</a></li><li><a href="#what-each-tool-gives-you-to-comply">What each tool gives you to comply</a></li><li><a href="#a-five-step-routine-for-every-staged-listing">A five-step routine for every staged listing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#the-verdict">The verdict</a></li><li><a href="#sources">Sources</a></li></ol>
+        </nav>
+      </aside>
+      <div class="article-body">
+        <p><em>Read from the law as summarised by the California MLS (CRMLS) and by brokerage compliance providers, and from the staging tools' own terms, on 10 December 2026. This is a plain-language guide for people who stage and list homes, not legal advice; your broker and your MLS have the final word.</em></p>
+<p><strong>Affiliate disclosure:</strong> This page links to staging tools whose affiliate programmes we are in. Nothing on this page depends on which tool you use: the law applies to the image, not the software.</p>
+<p>Every staging tool on this site sells the same promise: an empty room becomes a furnished one in about ten seconds. In California, since 1 January 2026, that image comes with two obligations the tools do not fulfil for you. The picture needs a label, and a buyer needs a way to see the photo it was made from.</p>
+<p>The law is <strong>Assembly Bill 723</strong>, which added <strong>Section 10140.8 to the Business and Professions Code</strong>. It is short, and the questions it leaves open are long. This page sets out what it asks for, where the line between "edited" and "altered" falls, and which of our own test renders would have needed a label.</p>
+<h2 id="the-short-answer">The short answer</h2>
+<div class="box box-answer"><ul><li><strong>What it covers:</strong> listing images made by or for a California agent or broker that were changed with photo-editing software or AI to <strong>add, remove or change</strong> something about the property or its surroundings. Virtual staging is the plainest case.</li><li><strong>What you must do:</strong> put a <strong>reasonably conspicuous</strong> disclosure <strong>on or next to</strong> each altered image, and give a <strong>link, URL or QR code</strong> to the unaltered original. If you control the website the ad sits on, post the original there too.</li><li><strong>What is exempt:</strong> lighting, sharpening, white balance, colour correction, exposure, angle, straightening and cropping, <strong>as long as</strong> they do not change how the property is represented.</li><li><strong>Where it applies:</strong> online listings, brochures and other advertising, including what an MLS passes on to portals.</li><li><strong>Penalty:</strong> none written into the law. Enforcement runs through the Department of Real Estate's licence discipline, and CRMLS treats a missed disclosure as a rule violation to correct.</li></ul></div>
+<h2 id="what-counts-as-digitally-altered">What counts as "digitally altered"</h2>
+<p>The statute's test is not the tool you used. It is whether the image now shows the property differently from how it is. In practice that sorts staging work like this:</p>
+<div class="table-block"><div class="table-wrap"><table><thead><tr><th>Change</th><th>Label and original needed?</th></tr></thead><tbody><tr><td class="rowhead" data-label="Change">Virtual furniture, rugs, art or plants added to an empty room</td><td data-label="Label and original needed?"><strong>Yes</strong></td></tr><tr><td class="rowhead" data-label="Change">Existing furniture or clutter removed</td><td data-label="Label and original needed?"><strong>Yes</strong></td></tr><tr><td class="rowhead" data-label="Change">Wall colour, flooring, cabinet fronts or countertop changed</td><td data-label="Label and original needed?"><strong>Yes</strong>, and CRMLS adds that the change must match what the buyer will actually get</td></tr><tr><td class="rowhead" data-label="Change">Landscaping, a facade, or the view through a window changed</td><td data-label="Label and original needed?"><strong>Yes</strong></td></tr><tr><td class="rowhead" data-label="Change">Sky replaced</td><td data-label="Label and original needed?"><strong>Unclear.</strong> The text does not mention it; label it to be safe</td></tr><tr><td class="rowhead" data-label="Change">Brightness, exposure, white balance, colour correction</td><td data-label="Label and original needed?">No</td></tr><tr><td class="rowhead" data-label="Change">Straightening verticals, cropping, correcting the angle</td><td data-label="Label and original needed?">No, unless the crop hides something material</td></tr></tbody></table></div></div>
+<p>CRMLS's own guidance ends with the most useful sentence on the subject: if you cannot decide whether an image is covered, disclose it.</p>
+<h2 id="what-the-disclosure-has-to-look-like">What the disclosure has to look like</h2>
+<p>The law asks for three things, and none of them is a watermark in the corner of a file nobody opens:</p>
+<ol><li><strong>A statement that the image was altered.</strong> "Virtually staged" or "Digitally altered" is the common wording. It must be reasonably conspicuous.</li><li><strong>Placed on or adjacent to the image.</strong> A line in the remarks field three scrolls down is not adjacent. A caption, an overlay, or a label in the photo itself is.</li><li><strong>A way to reach the original.</strong> A link to a publicly accessible page, a URL, or a QR code, with a statement that the unaltered images are there. If you run the website showing the ad, the unaltered versions go on that site.</li></ol>
+<p>CRMLS adopted a new <strong>Rule 11.5.2</strong> to match the law and asks members to put the unaltered photo next to the enhanced one in the listing itself. The simplest workflow that satisfies all three readings is the same one we recommend for testing a tool: <strong>keep the original beside the render.</strong></p>
+<h2 id="our-own-renders-sorted">Our own renders, sorted</h2>
+<p>We have run four free tests for this site. Every render from them would need a label under AB 723, because every one adds furniture. Some needed more than a label, because they changed the property itself:</p>
+<ul><li><strong>Collov AI, 9 December:</strong> the room was staged, and the hallway window behind it became a suburban street. That is a changed view, the exact category the law names. A label is the legal minimum; on a real listing we would not use the image at all. (<a href="../../posts/best-ai-virtual-staging-software/">The test</a>)</li><li><strong>Virtual Staging AI, 4 December:</strong> one of three outputs removed two radiator covers. Removing a fixture is a change to the property, not just staging. (<a href="../../posts/virtual-staging-ai-pricing/">The test</a>)</li><li><strong>Collov AI, 7 December, kitchen:</strong> the furniture detector treated built-in cabinets as furniture, and the default run re-split the upper doors and added a floating shelf. Changed cabinetry is a changed finish, which CRMLS says must match the delivered home. (<a href="../../posts/collov-ai-review/">The test</a>)</li><li><strong>REimagineHome, 9 December:</strong> kept the window, the fireplace and the wall colour, and added furniture. That is the clean case: label it, link the original, done.</li></ul>
+<p>The pattern is the reason this site judges tools on whether they leave the room alone. A render that only adds furniture needs one label. A render that quietly moves a window needs a reshoot.</p>
+<h2 id="what-each-tool-gives-you-to-comply">What each tool gives you to comply</h2>
+<p>No tool makes you compliant on its own; each one's terms put the duty on the user. Here is what they offer, as published:</p>
+<div class="table-block"><div class="table-wrap"><table><thead><tr><th>Tool</th><th>Disclosure help</th><th>What its terms say</th></tr></thead><tbody><tr><td class="rowhead" data-label="Tool"><strong>Collov AI</strong></td><td data-label="Disclosure help">One-click staging disclaimer, but only from the <strong>Advanced</strong> plan up</td><td data-label="What its terms say">Outputs are not guaranteed to meet MLS or advertising rules; AI output may not be presented as a real photo without disclosure</td></tr><tr><td class="rowhead" data-label="Tool"><strong>Virtual Staging AI</strong></td><td data-label="Disclosure help">API option to add a "virtually staged" watermark</td><td data-label="What its terms say">Markets itself as "Fully MLS compliant", yet requires human review and forbids presenting output as human-made</td></tr><tr><td class="rowhead" data-label="Tool"><strong>REimagineHome, HomeDesignsAI, Interior AI</strong></td><td data-label="Disclosure help">Nothing we could verify on the pages we read</td><td data-label="What its terms say">Check before relying on the tool for listing work</td></tr><tr><td class="rowhead" data-label="Tool"><strong>Apply Design</strong></td><td data-label="Disclosure help">Human revision on one-click images</td><td data-label="What its terms say">Check before relying on the tool for listing work</td></tr></tbody></table></div></div>
+<p>A built-in label is a convenience, not a requirement. Any image editor can add a caption, and the original-photo link is something only you can supply, because only you have the original.</p>
+<h2 id="a-five-step-routine-for-every-staged-listing">A five-step routine for every staged listing</h2>
+<ol><li><strong>Before staging,</strong> save every unaltered photo to a public folder or a page on your own site, with a short stable URL.</li><li><strong>Stage,</strong> then compare each render to its original at 100%: windows, cabinets, fixtures, floors. Reject any render that changed the property rather than furnished it.</li><li><strong>Label</strong> each kept render on or beside the image: "Virtually staged. Original photo: [link]".</li><li><strong>Add a QR code</strong> for print: flyers and brochures count as advertising too.</li><li><strong>Upload both</strong> to the MLS where its rules ask for the pair, and keep the originals for as long as the listing and any dispute might last.</li></ol>
+<h2 id="faq">FAQ</h2>
+<div class="box box-faq"><h3 id="does-ab-723-apply-outside-california">Does AB 723 apply outside California?</h3>
+<p>No, it is California law, applying to California licensees. But it is the clearest written standard so far, and most MLS boards already ask for a "virtually staged" label. Following it everywhere costs one caption and one link.</p>
+<h3 id="is-a-watermark-from-the-staging-tool-enough">Is a watermark from the staging tool enough?</h3>
+<p>Only if it is readable on the image and you also give the link to the original. The law asks for both the statement and the route to the unaltered photo.</p>
+<h3 id="does-it-apply-to-interior-designers-or-cabinet-shops-showing-concepts-to-clients">Does it apply to interior designers or cabinet shops showing concepts to clients?</h3>
+<p>The statute is about real estate advertising by brokers and salespeople. A design concept shown to a client is a different situation, but the staging tools' own terms still forbid presenting an AI render as a photograph without saying so.</p>
+<h3 id="is-there-a-fine">Is there a fine?</h3>
+<p>The law itself sets none. A violation can be handled through the Department of Real Estate's disciplinary process, and CRMLS treats it as a rule violation to correct. CRMLS said it would revisit fines during 2026.</p></div>
+<h2 id="the-verdict">The verdict</h2>
+<p>AB 723 does not ban virtual staging. It bans one thing: an altered photo that a buyer cannot check. The cost of compliance is a label and a link, which is less than the cost of the hour-long drive the law was written to prevent.</p>
+<p>The harder lesson is about the tools. A label covers furniture. It does not cover a window that turned into a street. Pick the tool that leaves the room alone, keep the original next to every render, and the law takes care of itself.</p>
+<p><strong>About the author.</strong> Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He judges every tool on this site by the question a contractor asks first: will this survive the build? <a href="../../about.html">About DesignRenderLab →</a></p>
+<h2 id="sources">Sources</h2>
+<p>All read 10 December 2026.</p>
+<div class="table-block"><div class="table-wrap"><table><thead><tr><th>Claim</th><th>Source</th></tr></thead><tbody><tr><td class="rowhead" data-label="Claim">AB 723 adds B&amp;P Code §10140.8; definition of a digitally altered image; exempt edits; disclosure on or adjacent to the image; link, URL or QR code to the original; originals on a website the poster controls</td><td data-label="Source"><a href="https://www.open-homes.com/blog/what-you-need-to-know-about-ab-723-digitally-altered-photo-disclosure/" rel="noopener">Open Homes: AB 723 explained</a></td></tr><tr><td class="rowhead" data-label="Claim">Effective 1 January 2026; CRMLS Rule 11.5.2; covered changes include virtual furniture and changed finishes; finishes must match the delivered home; no current CRMLS fine, revisited in 2026; "if unsure, disclose"</td><td data-label="Source"><a href="https://kb.crmls.org/knowledgebase/californias-altered-image-law-ca-ab-723-faqs/" rel="noopener">CRMLS: AB 723 FAQs</a></td></tr><tr><td class="rowhead" data-label="Claim">Applies to listings, brochures and promotional material; furniture, flooring, paint, landscaping and window views named; no set fine, DRE discipline</td><td data-label="Source"><a href="https://therealdeal.com/san-francisco/2026/01/26/ab-723-takes-effect-cracking-down-on-fake-listing-photos" rel="noopener">The Real Deal, 26 Jan 2026</a></td></tr><tr><td class="rowhead" data-label="Claim">Bill text and status</td><td data-label="Source"><a href="https://legiscan.com/CA/bill/AB723/2172" rel="noopener">LegiScan: CA AB723</a></td></tr><tr><td class="rowhead" data-label="Claim">Collov disclaimer from Advanced; terms on MLS and unlabelled AI images</td><td data-label="Source"><a href="https://collov.ai/pricing?via=min-soo" rel="sponsored noopener">collov.ai/pricing</a> · collov.ai/terms</td></tr><tr><td class="rowhead" data-label="Claim">Virtual Staging AI "Fully MLS compliant" claim, human-review clause, watermark API option</td><td data-label="Source"><a href="https://www.virtualstagingai.app/?via=min-soo" rel="sponsored noopener">virtualstagingai.app</a></td></tr><tr><td class="rowhead" data-label="Claim">Our test renders</td><td data-label="Source">Our captures, 4, 7 and 9 December 2026</td></tr></tbody></table></div></div>
+<p><em>Laws and MLS rules change. If this page and your MLS or broker disagree, follow them and <a href="../../contact.html">tell us</a>.</em></p>
+        
+        <nav class="related" aria-label="More tests">
+  <h2 class="related-title">More tests</h2>
+  <ul class="related-list">
+    <li><a href="../../posts/best-ai-virtual-staging-software/">Best AI virtual staging software for stagers (2026–27): 6 tools on one listing</a><span class="related-meta">Comparisons · checked 10 December 2026</span></li>
+    <li><a href="../../posts/collov-ai-review/">Collov AI review (2026–27): where $19/mo is enough (and where it isn't)</a><span class="related-meta">Reviews · checked 10 December 2026</span></li>
+    <li><a href="../../posts/virtual-staging-ai-pricing/">Virtual Staging AI Pricing (2026–27): $16 to $79 a Month — and What a Photo Really Costs</a><span class="related-meta">Pricing · checked 10 December 2026</span></li>
+  </ul>
+</nav>
+        <div class="author-card">
+          <span class="avatar avatar-lg" aria-hidden="true">MH</span>
+          <div>
+            <p class="author-name">Written by Mike Hwang</p>
+            <p class="author-bio">Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He reads each vendor's own pricing page and terms, runs both tools on the same photo, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="../../about.html">About DesignRenderLab →</a></p>
+          </div>
+        </div>
+        <div class="end-cta">
+          <p class="kicker">Before your next listing</p>
+          <h2>Keep the original next to the render</h2>
+          <p>Save every unaltered photo in a public folder before you stage it, label each staged image on or beside the picture, and put the folder link or a QR code in the same place. That one habit covers the California law, most MLS rules, and every staging tool's terms of service.</p>
+          <div class="cta-row">
+            <a class="btn" href="../../posts/collov-ai-vs-virtual-staging-ai/">Collov AI vs Virtual Staging AI →</a>
+            <a class="btn btn-ghost" href="../../posts/best-ai-virtual-staging-software/">Best AI staging software →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand brand-foot" href="../../index.html"><svg class="brand-mark" viewBox="0 0 512 512" width="30" height="30" aria-hidden="true" focusable="false">
+<rect width="512" height="512" rx="112" fill="#0F172A"/>
+<polygon points="256,96 406,182.6 256,269.2 106,182.6" fill="#34D399" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="106,182.6 256,269.2 256,419 106,332.6" fill="#10B981" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+<polygon points="256,269.2 406,182.6 406,332.6 256,419" fill="#047857" stroke="#0F172A" stroke-width="14" stroke-linejoin="round"/>
+</svg><span class="brand-name">DesignRender<span class="brand-accent">Lab</span></span></a>
+      <p>Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build.</p>
+      <p class="foot-disclosure">Some links on this site are affiliate links. If you subscribe through one, we may earn a commission at no extra cost to you. It never decides a ranking. <a href="../../affiliate-disclosure.html">How this works →</a></p>
+    </div>
+    <div class="foot-col">
+      <h3>Site</h3>
+      <a href="../../index.html">Home</a>
+      <a href="../../posts/index.html">All tests</a>
+      <a href="../../tools/staging-cost-calculator/">Staging cost calculator</a>
+      <a href="../../about.html">About</a>
+      <a href="../../contact.html">Contact</a>
+      <a href="../../rss.xml">RSS feed</a>
+    </div>
+    <div class="foot-col">
+      <h3>Legal</h3>
+      <a href="../../affiliate-disclosure.html">Affiliate disclosure</a>
+      <a href="../../privacy-policy.html">Privacy policy</a>
+      <button type="button" class="foot-link-btn" data-consent-open>Cookie settings</button>
+      <a href="../../sitemap.xml">Sitemap</a>
+      <a class="js-email" data-u="73300sis" data-d="moc.liamg" href="../../contact.html">Email us</a>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <p>© 2026 DesignRenderLab. Researched and written by Mike Hwang. Prices and plan terms are checked against each vendor's own pages and dated in every article.</p>
+    <p class="foot-note">DesignRenderLab is reader-supported. No sponsored posts, no paid rankings.</p>
+  </div>
+</footer>
+<script src="../../assets/js/main.js?v=2026-12-10b" defer></script>
+
+</body>
+</html>
