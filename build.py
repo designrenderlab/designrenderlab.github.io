@@ -107,14 +107,16 @@ def fix_href(href: str, depth: int) -> str:
 
 
 # Affiliate tracking parameters used by the programs this site belongs to
-# (Rewardful "?via=" and FirstPromoter "?fpr="). A link carrying one of them is
-# a paid endorsement: mark it sponsored so search engines and readers see it as
-# what it is, on top of the disclosure line every post carries.
+# (Rewardful "?via=", FirstPromoter "?fpr=", and Foyr's own portal
+# "foyr.com/partners?id="). A link carrying one of them is a paid endorsement:
+# mark it sponsored so search engines and readers see it as what it is, on top
+# of the disclosure line every post carries.
 AFFILIATE_PARAMS = ("?via=", "&via=", "?fpr=", "&fpr=")
+AFFILIATE_LINK_PREFIXES = ("https://foyr.com/partners?id=", "https://www.foyr.com/partners?id=")
 
 
 def link_rel(href: str) -> str:
-    if any(p in href for p in AFFILIATE_PARAMS):
+    if any(p in href for p in AFFILIATE_PARAMS) or href.startswith(AFFILIATE_LINK_PREFIXES):
         return ' rel="sponsored noopener"'
     if href.startswith("http"):
         return ' rel="noopener"'
