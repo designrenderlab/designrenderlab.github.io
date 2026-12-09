@@ -18,6 +18,10 @@ end_cta1_label: Virtual Staging AI pricing →
 end_cta1_url: https://www.virtualstagingai.app/prices?via=min-soo
 end_cta2_label: Collov AI vs Virtual Staging AI →
 end_cta2_url: /posts/collov-ai-vs-virtual-staging-ai/
+software_name: Virtual Staging AI
+software_url: https://www.virtualstagingai.app/
+price_low: 16
+price_high: 79
 ---
 
 *All prices in USD, excluding tax, read from Virtual Staging AI's own pages on 4 December 2026, with the Enterprise slider steps re-read on 7 December 2026. The free upload described below was run on 4 December. Where a number is not on their site, this page says so.*

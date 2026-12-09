@@ -52,7 +52,7 @@ COUNTER_TOTAL_KEY = "total-visits"
 # counter called a third-party server on every page. GA4 already has the visits.
 # Set True to bring the footer badge and its script back.
 SHOW_VISIT_COUNTER = False
-STYLE_VERSION = "2026-12-10a"
+STYLE_VERSION = "2026-12-10b"
 # Content-Security-Policy. GitHub Pages cannot set response headers, so it is sent
 # as a <meta http-equiv> tag in every page's <head> instead.
 CSP = "; ".join([
@@ -117,6 +117,40 @@ def fmt_date(iso: str) -> str:
 
 def rel(depth: int, path: str = "") -> str:
     return "../" * depth + path
+
+
+def email_link(depth: int, keep_text: str | None = None) -> str:
+    """The contact address as a link that never puts the address in the HTML.
+
+    The user and domain parts are written backwards in data attributes and
+    assets/js/main.js turns the link into a mailto: showing the address. Without
+    JavaScript it is a plain link to the contact page. keep_text keeps the
+    link's own words instead of swapping in the address."""
+    user, _, domain = EMAIL.partition("@")
+    keep = ' data-keep-text=""' if keep_text else ""
+    return (
+        f'<a class="js-email" data-u="{attr(user[::-1])}" data-d="{attr(domain[::-1])}"{keep} '
+        f'href="{attr(rel(depth, "contact.html"))}">{esc(keep_text or "Email us")}</a>'
+    )
+
+
+EMAIL_TOKEN = "{{EMAIL_LINK}}"
+_MAILTO_A = re.compile(r'<a\b[^>]*\bhref="mailto:[^"]*"[^>]*>(.*?)</a>', re.S)
+
+
+def obfuscate_email(html_frag: str, depth: int) -> str:
+    """Swap {{EMAIL_LINK}}, any mailto: link and any bare address in rendered
+    HTML for email_link(), so markdown pages can write the address normally."""
+    html_frag = html_frag.replace(EMAIL_TOKEN, email_link(depth))
+
+    def swap(m: re.Match) -> str:
+        text = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+        return email_link(depth, None if (not text or "@" in text) else text)
+
+    html_frag = _MAILTO_A.sub(swap, html_frag)
+    for form in {EMAIL, esc(EMAIL)}:
+        html_frag = html_frag.replace(form, email_link(depth))
+    return html_frag
 
 
 def fix_href(href: str, depth: int) -> str:
@@ -465,7 +499,7 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
             i += 1
         out.append("<p>" + inline(" ".join(buf), depth) + "</p>")
 
-    return "\n".join(out)
+    return obfuscate_email("\n".join(out), depth)
 
 
 def reading_time(md: str) -> int:
@@ -621,7 +655,7 @@ def site_footer(depth: int) -> str:
       <a href="{a('privacy-policy.html')}">Privacy policy</a>
       <button type="button" class="foot-link-btn" data-consent-open>Cookie settings</button>
       <a href="{a('sitemap.xml')}">Sitemap</a>
-      <a href="mailto:{EMAIL}">{EMAIL}</a>
+      {email_link(depth)}
     </div>
   </div>
   <div class="wrap foot-base">
@@ -792,11 +826,14 @@ def card(post: dict, depth: int, big: bool = False) -> str:
         else ""
     )
     cls = "card card-feature" if big else "card"
+    # The featured card sits straight under the home page h1, so it is an h2;
+    # the other cards sit under a section h2 and stay h3.
+    hx = "h2" if big else "h3"
     return f"""<article class="{cls}">
   {media}
   <div class="card-body">
     <p class="card-kicker">{esc(post.get('category', 'Test'))} <span>·</span> {post['read']} min read</p>
-    <h3 class="card-title"><a href="{attr(rel(depth, f"posts/{post['slug']}/"))}">{esc(post['title'])}</a></h3>
+    <{hx} class="card-title"><a href="{attr(rel(depth, f"posts/{post['slug']}/"))}">{esc(post['title'])}</a></{hx}>
     <p class="card-desc">{esc(post.get('excerpt', post.get('meta_description', '')))}</p>
     <p class="card-meta">Checked {fmt_date(post.get('last_checked', post['publish_date']))}</p>
   </div>
@@ -989,6 +1026,34 @@ def build_posts_index(posts: list[dict]) -> str:
     )
 
 
+def software_about(post: dict) -> dict:
+    """An "about" SoftwareApplication for a review or pricing article.
+
+    Driven by optional front matter: software_name, software_url (the vendor's
+    homepage, no affiliate parameters), price_low and price_high (monthly USD
+    plan prices quoted in the article). Deliberately carries no rating or
+    review score: the site does not score tools."""
+    name = post.get("software_name")
+    if not name or post.get("category") not in ("Reviews", "Pricing"):
+        return {}
+    app: dict = {
+        "@type": "SoftwareApplication",
+        "name": name,
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+    }
+    if post.get("software_url"):
+        app["url"] = post["software_url"]
+    if post.get("price_low") and post.get("price_high"):
+        app["offers"] = {
+            "@type": "AggregateOffer",
+            "priceCurrency": "USD",
+            "lowPrice": post["price_low"],
+            "highPrice": post["price_high"],
+        }
+    return {"about": app}
+
+
 def jsonld_script(obj: dict) -> str:
     import json
 
@@ -1057,6 +1122,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
             "articleSection": post.get("category", ""),
             "keywords": ", ".join(post.get("tags", [])),
             "isAccessibleForFree": True,
+            **software_about(post),
         }
     )
     if faq:
@@ -1501,6 +1567,9 @@ def build_rss(posts: list[dict]) -> str:
 # build
 # --------------------------------------------------------------------------- #
 def write(path: Path, content: str) -> None:
+    # The contact address must only ever reach a page through email_link().
+    if EMAIL in content or "mailto:" in content:
+        raise SystemExit(f"build stopped: {path.name} would contain the contact address or a mailto: link")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content, encoding="utf-8")
     print(f"  wrote {path.relative_to(ROOT)}")
