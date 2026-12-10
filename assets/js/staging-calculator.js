@@ -5,6 +5,7 @@
  *   Collov AI            /posts/collov-ai-review/            (checked 10 Dec 2026)
  *   Virtual Staging AI   /posts/virtual-staging-ai-pricing/  (checked 10 Dec 2026)
  *   Both, head to head   /posts/collov-ai-vs-virtual-staging-ai/  (checked 10 Dec 2026)
+ *   HomeDesignsAI        /posts/best-ai-virtual-staging-software/ (support reply 10 Dec 2026)
  * When a review is re-checked, update the numbers here in the same commit.
  */
 (function () {
@@ -57,21 +58,25 @@
     }
   };
 
-  // Not ranked against the two above: on 9 December 2026 its free tier showed no
-  // staged render, so credits per staged photo and the tier that includes staging
-  // are unconfirmed (plan cards say every tier, the FAQ says the top one). It is
-  // shown as a priced alternative with those caveats, never as a pick.
-  // Source: /posts/best-ai-virtual-staging-software/ (checked 9 Dec 2026).
+  // Not ranked against the two above: its free tier showed no staged render on
+  // 10 December 2026 and no plan was bought, so credits per staged photo and the
+  // output itself are unverified. The tier question is settled — HomeDesigns AI
+  // support confirmed in writing on 10 December 2026 that Virtual Staging and
+  // 3D Floorplans are Expert-only, and that a card line reading "Stage empty
+  // rooms in one click" is the staging screen, not a plan inclusion. It is shown
+  // as a priced alternative with those caveats, never as a pick.
+  // Source: /posts/best-ai-virtual-staging-software/ (support reply, 10 Dec 2026).
   var HDA = {
     name: "HomeDesignsAI",
-    checked: "9 December 2026",
+    checked: "10 December 2026",
     review: { label: "Six staging tools on one listing", href: "best-ai-virtual-staging-software/" },
     visit: "https://homedesigns.ai?fpr=minsu-0566a6",
     // y = yearly price per month (first-year discount; renewal price not printed)
+    // staging = Virtual Staging and 3D Floorplans, Expert only (support, 10 Dec 2026)
     plans: [
-      { name: "Standard", y: 9, m: 22, units: 100 },
-      { name: "Pro", y: 11, m: 29, units: 1000 },
-      { name: "2,000-credit plan", y: 14, m: 37, units: 2000 }
+      { name: "Standard", y: 9, m: 22, units: 100, staging: false },
+      { name: "Pro", y: 11, m: 29, units: 1000, staging: false },
+      { name: "Expert", y: 14, m: 37, units: 2000, staging: true }
     ],
     unit: "credits"
   };
@@ -400,28 +405,25 @@
   // Priced alternative, outside the ranking (see the HDA comment at the top).
   function altCard(input, base) {
     var b = input.billing === "yearly" ? "y" : "m";
-    var plan = null;
-    for (var i = 0; i < HDA.plans.length; i++) {
-      if (HDA.plans[i].units >= input.photos) { plan = HDA.plans[i]; break; }
-    }
-    var top = HDA.plans[HDA.plans.length - 1];
+    var plan = HDA.plans[HDA.plans.length - 1]; // staging is Expert-only
     var c = el("article", "calc-pick is-alt");
     c.appendChild(el("p", "calc-pick-rank", "Also worth pricing · not ranked"));
-    if (plan) {
+    if (input.photos <= plan.units) {
       c.appendChild(el("h2", "calc-pick-name", HDA.name + " — " + plan.name));
       c.appendChild(el("p", "calc-pick-price",
         money(plan[b]) + "/mo · " + plan.units.toLocaleString("en-US") + " credits · " +
         perPhoto(plan[b] / plan.units) + " a credit" + (b === "y" ? " (first-year price)" : "")));
     } else {
       c.appendChild(el("h2", "calc-pick-name", HDA.name));
-      c.appendChild(el("p", "calc-pick-price", "Above its largest plan (" + top.units.toLocaleString("en-US") + " credits)"));
+      c.appendChild(el("p", "calc-pick-price", "Above its largest plan (" + plan.units.toLocaleString("en-US") + " credits)"));
     }
     c.appendChild(el("p", "calc-pick-why",
-      "The widest toolkit in our six-tool test (redesign, declutter, material swap, video, floor plans), but its free tier showed no staged render on " +
-      HDA.checked + ", so we cannot say how many credits one staged photo uses. The plan cards list staging on every tier; the FAQ says only the top one (" +
-      money(top[b]) + "/mo" + (b === "y" ? " yearly" : "") + "). " +
+      "The widest toolkit in our six-tool test (redesign, declutter, material swap, video, floor plans). Virtual Staging and 3D Floorplans are Expert-only — its support confirmed in writing on " +
+      HDA.checked + " that the “Stage empty rooms in one click” line on all three cards is the staging screen, not a plan inclusion — so staging starts at " +
+      money(plan.m) + "/mo, not the " + money(HDA.plans[0].m) + "/mo Standard card. Its free tier still showed no staged render that day, so how many credits one staged photo uses is unconfirmed: at one credit a photo, as a redesign is, that is " +
+      perPhoto(plan[b] / plan.units) + " a photo. " +
       (b === "y" ? "The yearly price is a first-year discount and the renewal price is not printed. " : "") +
-      "Ask support in writing before you pay."));
+      "No render from us either, so treat its output as unverified."));
     var links = el("p", "calc-pick-links");
     links.appendChild(link(base, HDA.review));
     c.appendChild(links);
