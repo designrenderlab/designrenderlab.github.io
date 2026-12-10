@@ -147,7 +147,7 @@ Of six tools, **two produced a render without an account**, and the difference b
 
 ## Collov AI — $19, and the most generous unit
 
-**$19, $49, $79 or $127 a month** ($228–$1,524 yearly) for 60–526 credits. One credit is one uploaded photo, four renders, unlimited style re-runs — confirmed 7 December (4 → 3) and 9 December (2 → 1). Multi-angle staging, material changes, twilight and the editor start at Advanced, $49; multi-angle is **3 credits per image** on the page and **20 in the terms** — a three-angle set is either 9 credits or 60. Ask which the invoice follows; the [full review](/posts/collov-ai-review/) has the clauses.
+**$19, $49, $79 or $127 a month** ($228–$1,524 yearly) for 60–526 credits. One credit is one uploaded photo, four renders, unlimited style re-runs — confirmed 7 December (4 → 3) and 9 December (2 → 1). Multi-angle staging, material changes, twilight and the editor start at Advanced, $49. Multi-angle is two products: **AI multi-angle at 3 credits per image** (instant, from Advanced) and **human-assisted multi-angle at 20 credits per image with a three-image minimum** (from Premium, about three business days) — a three-angle set is 9 credits or 60. The [full review](/posts/collov-ai-review/) has both price lists and the clauses.
 
 **For a stager:** the best value for single-photo staging at volume. Six photos a listing, $19 covers ten — **$1.90 a listing**. Its weakness is the one in the window above: it re-imagines the room.
 
@@ -252,7 +252,7 @@ Vendor pages checked 9 December 2026; Collov AI, Virtual Staging AI and REimagin
 | Claim | Source |
 |---|---|
 | Virtual Staging AI: plan prices, unlimited renders, furniture removal on every tier; no guest upload on 9 Dec, still none on 10 Dec | [virtualstagingai.app/prices](https://www.virtualstagingai.app/prices?via=min-soo) · /app · our test |
-| Collov AI: $19–$127 a month, 60–526 credits, multi-angle 3 vs 20 credits, 4 renders per upload, 5 trial photos, 7-day refund | [collov.ai/pricing](https://collov.ai/pricing?via=min-soo) · /terms · /refund |
+| Collov AI: $19–$127 a month, 60–526 credits, AI multi-angle 3 credits/image vs human-assisted 20 (3-image minimum), 4 renders per upload, 5 trial photos, 7-day refund | [collov.ai/pricing](https://collov.ai/pricing?via=min-soo) · /terms · /refund |
 | REimagineHome: $19–$119 for 30–900 credits, 1 credit a design, Essential without high resolution, five free designs without an account, 7-day/10-credit refund, title says $14–$99, Pro $0.19 vs $0.18 in-app | reimaginehome.ai/pricing · /refund-policy · our test |
 | HomeDesignsAI: $22–$37 monthly, $9–$14 yearly, ₩25,900–₩34,900 localised, cards vs FAQ on staging. **Unrendered — no plan bought, no render run** | homedesigns.ai · our test |
 | Interior AI: $49/$99/$199 monthly, staging on Premium, no free plan, no refunds. **Unrendered** | interiorai.com |

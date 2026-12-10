@@ -120,7 +120,7 @@ Collov began as an interior design service with human designers and grew into an
 
 **Collov — pros.** Cheapest photo at volume ($0.32 at 60 a month, included in the entry plan). The only one of the two that edits **finishes** — walls, floors, countertops, cabinet surfaces, material overlays. Four renders per credit, so one room is four options. A free trial you can actually download from, a commercial licence and a one-click disclaimer.
 
-**Collov — cons.** The credit maths stays murky above standard staging (3 credits for AI multi-angle, 20 for human-assisted), and the terms and pricing table do not describe it the same way. Panoramas and 3D tours are Beta. Its upload step assumes furniture to remove. No MLS compliance guarantee.
+**Collov — cons.** The credit maths above standard staging takes reading: the pricing table prices AI multi-angle at 3 credits per image and human-assisted at 20 with a three-image minimum, while the terms describe only the 20-credit service, so the two documents look like they disagree until you match the number to the right feature. Its upload step assumes furniture to remove. No MLS compliance guarantee.
 
 **Virtual Staging AI — pros.** The fastest route from photo to clean listing image, few decisions, no watermark on paid plans, unlimited regenerations once a photo is uploaded. Cheapest entry point at $16. Zillow ownership, a documented v2 API, terms unusually clear on ownership.
 
