@@ -56,7 +56,7 @@ COUNTER_TOTAL_KEY = "total-visits"
 # counter called a third-party server on every page. GA4 already has the visits.
 # Set True to bring the footer badge and its script back.
 SHOW_VISIT_COUNTER = False
-STYLE_VERSION = "2026-12-10d"
+STYLE_VERSION = "2026-12-10e"
 # Content-Security-Policy. GitHub Pages cannot set response headers, so it is sent
 # as a <meta http-equiv> tag in every page's <head> instead.
 CSP = "; ".join([
@@ -1502,7 +1502,7 @@ def build_calculator() -> str:
     <p class="kicker">Tool</p>
     <h1>AI virtual staging cost calculator</h1>
     <p class="page-lede">Tell it how many photos you stage a month, which rooms and what you need done. It picks the smallest plan that fits on each tool, prices it per photo, and flags where a free tier or entry plan stops you.</p>
-    <p class="page-updated">Prices checked 10 December 2026 (Collov AI, and Virtual Staging AI including its Enterprise slider steps), from our own reviews</p>
+    <p class="page-updated">Prices checked 10 December 2026 (Collov AI, Virtual Staging AI including its Enterprise slider steps, and HomeDesignsAI's plan line, answered by its support team), from our own reviews</p>
   </div>
 </section>
 <section class="section section-calc">
