@@ -420,7 +420,7 @@
     c.appendChild(el("p", "calc-pick-why",
       "The widest toolkit in our six-tool test (redesign, declutter, material swap, video, floor plans). Virtual Staging and 3D Floorplans are Expert-only — its support confirmed in writing on " +
       HDA.checked + " that the “Stage empty rooms in one click” line on all three cards is the staging screen, not a plan inclusion — so staging starts at " +
-      money(plan.m) + "/mo, not the " + money(HDA.plans[0].m) + "/mo Standard card. Its free tier still showed no staged render that day, so how many credits one staged photo uses is unconfirmed: at one credit a photo, as a redesign is, that is " +
+      money(plan.m) + "/mo month to month (" + money(plan.y) + "/mo yearly), not the " + money(HDA.plans[0].m) + "/mo Standard card. Its free tier still showed no staged render that day, so how many credits one staged photo uses is unconfirmed: at one credit a photo, as a redesign is, that is " +
       perPhoto(plan[b] / plan.units) + " a photo. " +
       (b === "y" ? "The yearly price is a first-year discount and the renewal price is not printed. " : "") +
       "No render from us either, so treat its output as unverified."));
