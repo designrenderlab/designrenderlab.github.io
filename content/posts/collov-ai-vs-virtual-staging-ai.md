@@ -219,7 +219,7 @@ Show a living room from two sides and the same sofa, rug and art must appear in 
 
 **Disclosure is on you.** US MLS and portal rules vary by board; the safe pattern is to label the image "Virtually staged" and keep the original. Collov gives you a one-click disclaimer, then states its outputs are "not guaranteed to comply with MLS, advertising, or regulatory standards". Virtual Staging AI claims full MLS compliance and forbids presenting output as human-made. Same duty either way, and in California it is now law: **AB 723** (since 1 January 2026) requires a label on or next to each altered listing photo and a link or QR code to the original. [Our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/) covers what counts.
 
-**What paying users report.** On Trustpilot, as captured in late October 2026, **Virtual Staging AI scored 3.4 out of 5 from 176 reviews** (77% four or five stars) and **Collov AI 2.5 from 37** (51% one-star). The praise is the same for both: fast, easy, listing-ready in minutes. So are the complaints: **renewals and annual charges users did not expect**, and refund requests that went nowhere. Collov's low scores add renders that changed the room's layout. Neither company had replied to its negative reviews. Small, unverified samples, but they point at the same clause on both sides: the refund window.
+**What paying users report.** On Trustpilot, checked on 10 December 2026, **Virtual Staging AI scored 3.4 out of 5 from 176 reviews** (77% four or five stars) and **Collov AI 2.5 from 37** (51% one-star); 12 of Virtual Staging AI's reviews and 8 of Collov's were written in the past year. The praise is the same for both: fast, easy, listing-ready in minutes. So are the complaints: **renewals and annual charges users did not expect**, and refund requests that went nowhere. Collov's low scores add renders that changed the room's layout. Neither company had replied to its negative reviews. Small, unverified samples, but they point at the same clause on both sides: the refund window.
 
 **Refunds are nearly identical and both tight.** Seven days on both. Collov caps eligibility at 10 images, 2 videos and 2 panoramas; Virtual Staging AI excludes you once you have uploaded 10 or more. Test early.
 
@@ -287,7 +287,7 @@ Prices and terms re-checked on 10 December 2026. Our test ran on 4 December.
 | Virtual Staging AI ownership, "any lawful purpose", refund limit, Zillow ownership | https://www.virtualstagingai.app/terms-of-service |
 | Virtual Staging AI MLS compliance and "leaves room layout untouched" claims | https://www.virtualstagingai.app/?via=min-soo |
 | Virtual Staging AI API: renders, variations, multi-view type | https://docs.virtualstagingai.app/v2-api/endpoints |
-| Trustpilot: Virtual Staging AI 3.4/5 from 176, Collov AI 2.5/5 from 37, as captured late Oct 2026 | https://www.trustpilot.com/review/virtualstagingai.app · https://www.trustpilot.com/review/collov.ai |
+| Trustpilot: Virtual Staging AI 3.4/5 from 176, Collov AI 2.5/5 from 37, read 10 December 2026 | https://www.trustpilot.com/review/virtualstagingai.app · https://www.trustpilot.com/review/collov.ai |
 | California AB 723 | [our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/) |
 
 *Our test outputs are watermarked free-tier renders, shown as delivered; the input photo is Virtual Staging AI's own demo preset, used identically in both tools. Prices change without notice — if you spot a difference between this page and a vendor's site, trust the vendor and [tell us](/contact.html).*

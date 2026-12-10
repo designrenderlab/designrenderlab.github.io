@@ -143,7 +143,7 @@ Of six tools, **two produced a render without an account**, and the difference b
 
 **$16–$79 a month** for 6–150 photos, unlimited renders and downloads, every room type, furniture removal, no watermark on any tier. On 4 December the free demo returned **three watermarked renders from one upload** in about 40 seconds, Bedroom and Living Room only; one deleted two radiator covers, the other two kept them — see the [pricing review](/posts/virtual-staging-ai-pricing/). **By 9 December that no-account upload was gone**: the guest library showed 0 photos, no upload control, and the homepage's buttons lead only to "Go to my photos", which asks for an account. 4 December is the last free test we could make.
 
-**For a stager:** throughput — at $0.53 a photo the 150-photo tier moves a brokerage's month. But the first payment is now the first test: $16 for six photos, one of them your worst room.
+**For a stager:** throughput — at $0.53 a photo the 150-photo tier moves a brokerage's month. But the first payment is now the first test: $16 for six photos, one of them your worst room. Day-to-dusk is a separate plan list, not a feature of the staging plans: $16, $26, $39 or $69 a month for 20, 60, 200 or 500 photos, or $9, $16, $29 and $49 billed yearly, read on its own page on 10 December 2026 — the pricing page does not link to it or show its price.
 
 ## Collov AI — $19, and the most generous unit
 
@@ -159,7 +159,7 @@ The free tier is the most usable of the six, and it changed: on 9 December the "
 
 It is a conversation, not a slider: reference images, edits that build on the last one, and a **Design reasoning** panel that lists what it decided — on our plain prompt, "Preserving the warm walls and existing window" and "Keeping the brick fireplace and hearth clear". It did.
 
-Where it loses to Collov: one credit buys one design, not four, and free files are watermarked and need an account before download. Refunds: 7 days, under 10 credits, subscription cancelled. The pricing page still advertises "$14–$99/mo" while its cards read $19–$119, and quotes Pro at $0.19 a credit where the in-app screen says $0.18.
+Where it loses to Collov: one credit buys one design, not four, and free files are watermarked and need an account before download. Refunds: 7 days, under 10 credits, subscription cancelled. Two price lists disagree on the same page: its title and description advertise "$14–$99/mo", while the plan data behind the cards gives Essential **$19**, Pro **$36**, Advanced **$59** and Agency **$119** a month, and it quotes Pro at $0.19 a credit where the in-app screen says $0.18. We use the plan data ($19–$119) and asked the vendor on 10 December 2026 whether $14–$99 is the annual-billing rate.
 
 **For a stager:** the right first free test for any listing with a window, a firebox or a finish that must not be invented — and the better subscription when the room has to look like itself. Pro at $36 is the first tier worth sending; $1.08 a listing at six photos.
 
@@ -167,7 +167,7 @@ Where it loses to Collov: one credit buys one design, not four, and free files a
 
 **Unrendered — pricing & specs only.** We did not buy a plan or produce a render here, so what follows is the vendor's price list and the vendor's own contradiction, nothing more.
 
-**$22, $29 or $37 a month; $9, $11 or $14 yearly** for 100, 1,000 or 2,000 credits, month to month. The yearly price is a first-year discount; the FAQ says it renews at the standard annual price and prints neither number. A Korean session showed ₩25,900–₩34,900. The product is the broadest here — redesign, staging, declutter, material swap, video, floor plans, a budget estimator on one login — and the staging line the least clear: the cards say **"Stage empty rooms in one click"** on all three tiers, the FAQ says **Expert** adds virtual staging. Both, same page, same day.
+**$22, $29 or $37 a month; $9, $11 or $14 yearly** for 100, 1,000 or 2,000 credits, month to month. The yearly price is a first-year discount; the FAQ says it renews at the standard annual price and prints neither number. A Korean session on 10 December showed ₩25,900–₩34,900. The product is the broadest here — redesign, staging, declutter, material swap, video, floor plans, a budget estimator on one login — and the staging line the least clear: the cards say **"Stage empty rooms in one click"** on all three tiers, the FAQ says **Expert** adds virtual staging. Both, same page, same day. We put the question to support in writing on 10 December 2026, with the currency question alongside it, and will date the answer here.
 
 **For a stager:** a design-build tool that also stages, not a staging subscription, until that tier question is answered in writing — and since we have no render from it, treat its output quality as unverified. [HomeDesignsAI plans →](https://homedesigns.ai?fpr=minsu-0566a6)
 
@@ -251,10 +251,10 @@ Vendor pages checked 9 December 2026; Collov AI, Virtual Staging AI and REimagin
 
 | Claim | Source |
 |---|---|
-| Virtual Staging AI: plan prices, unlimited renders, furniture removal on every tier; no guest upload on 9 Dec, still none on 10 Dec | [virtualstagingai.app/prices](https://www.virtualstagingai.app/prices?via=min-soo) · /app · our test |
+| Virtual Staging AI: plan prices, unlimited renders, furniture removal on every tier; no guest upload on 9 Dec, still none on 10 Dec; day-to-dusk on its own plan list ($16/$26/$39/$69 monthly, $9/$16/$29/$49 yearly for 20/60/200/500 photos) | [virtualstagingai.app/prices](https://www.virtualstagingai.app/prices?via=min-soo) · [/day-to-dusk](https://www.virtualstagingai.app/day-to-dusk?via=min-soo) · /app · our test |
 | Collov AI: $19–$127 a month, 60–526 credits, AI multi-angle 3 credits/image vs human-assisted 20 (3-image minimum), 4 renders per upload, 5 trial photos, 7-day refund | [collov.ai/pricing](https://collov.ai/pricing?via=min-soo) · /terms · /refund |
-| REimagineHome: $19–$119 for 30–900 credits, 1 credit a design, Essential without high resolution, five free designs without an account, 7-day/10-credit refund, title says $14–$99, Pro $0.19 vs $0.18 in-app | reimaginehome.ai/pricing · /refund-policy · our test |
-| HomeDesignsAI: $22–$37 monthly, $9–$14 yearly, ₩25,900–₩34,900 localised, cards vs FAQ on staging. **Unrendered — no plan bought, no render run** | homedesigns.ai · our test |
+| REimagineHome: $19–$119 for 30–900 credits, 1 credit a design, Essential without high resolution, five free designs without an account, 7-day/10-credit refund, title says $14–$99 while the plan data says $19/$36/$59/$119, Pro $0.19 vs $0.18 in-app | reimaginehome.ai/pricing · /refund-policy · our test |
+| HomeDesignsAI: $22–$37 monthly, $9–$14 yearly, ₩25,900–₩34,900 localised, cards vs FAQ on staging; question sent to support 10 Dec 2026. **Unrendered — no plan bought, no render run** | homedesigns.ai · our test |
 | Interior AI: $49/$99/$199 monthly, staging on Premium, no free plan, no refunds. **Unrendered** | interiorai.com |
 | Apply Design: coins $10/$8/$7, 1.5 coins per one-click 2D image, 1 coin DIY. **Unrendered** | applydesign.io/pricing |
 | NAR 2025 Profile of Home Staging: $1,500 / $500 median cost, 83% of buyers' agents, 49% less time on market, 34% / 24% on virtual staging, rooms staged | [nar.realtor](https://www.nar.realtor/press-releases/nar-report-reveals-home-staging-boosts-sale-prices-and-reduces-time-on-market) |

@@ -31,7 +31,7 @@ price_high: 79
 
 Virtual Staging AI has the cleanest price list in this category: four plans, one number each, printed per photo on the card. $16 for 6 photos, $19 for 20, $39 for 60, $79 for 150.
 
-That list is accurate and incomplete — not through any trick, but because a subscription has more numbers in it than a price card can hold: the $16 is a twelve-month commitment paid up front, unused photos vanish every month, day-to-dusk lives in a second subscription whose price is unpublished, and the refund window closes at your tenth upload. None of that makes it a bad tool. It makes it a tool you should cost properly before subscribing — which is what follows.
+That list is accurate and incomplete — not through any trick, but because a subscription has more numbers in it than a price card can hold: the $16 is a twelve-month commitment paid up front, unused photos vanish every month, day-to-dusk sits on a second price list that the pricing page never shows, and the refund window closes at your tenth upload. None of that makes it a bad tool. It makes it a tool you should cost properly before subscribing — which is what follows.
 
 ## The short answer
 
@@ -180,11 +180,22 @@ Credits renew on the same day each month as your purchase date. There is no over
 **"No, unused credits do not roll over."** The vendor is candid about why: forecasting compute.
 :::
 
-### 3. Day-to-dusk is a second subscription, priced out of sight
+### 3. Day-to-dusk is a second subscription with its own price list
 
-Every card says "Free image editing trial included". Enhancement and day-to-dusk (three sky styles) are **not** part of a staging plan: they belong to a separate Image Editing subscription, bought from the My Photos page, and **its price is published nowhere on the site**. We did not create an account to find it, so this page cannot give you the number — only two conditions that matter. On a yearly staging plan the add-on **locks for the year too**. And if you upgrade by mistake, the FAQ points to a self-service downgrade link that refunds "within seconds".
+Every card says "Free image editing trial included". Enhancement and day-to-dusk (three sky styles) are **not** part of a staging plan: the pricing page describes them as a separate subscription, bought from the My Photos page, and **shows no price for it**. The price is on a different page. The **Day To Dusk landing page** (`virtualstagingai.app/day-to-dusk`), which the pricing page does not link to, sells the same bundle — lighting, contrast and colour, blue sky and green grass, day-to-dusk — on its own four plans, read on 10 December 2026:
 
-One dusk exterior per listing is standard, so the second subscription is part of the real cost. Ask support for its price, and whether it can be bought monthly, before choosing between $19 and $39.
+| Day To Dusk plan | Photos a month | Monthly billing | Yearly billing, per month | Per photo (monthly) |
+|---|---|---|---|---|
+| Basic | 20 | **$16** | $9 (billed $108) | $0.80 |
+| Standard | 60 | **$26** | $16 (billed $192) | $0.43 |
+| Professional | 200 | **$39** | $29 (billed $348) | $0.20 |
+| Enterprise | 500 | **$69** | $49 (billed $588) | $0.14 |
+
+The same page's own headline copy says "Starting at only $7 a month you can turn 25 images from day to dusk", which matches none of its cards — the cheapest is $9 a month for 20 photos, or $16 for 20 on monthly billing. We asked the vendor on 10 December 2026 which figure is current and whether this is the same subscription the staging page points to, and we will date the answer here when it comes.
+
+Two conditions still matter before you buy it. On a yearly staging plan the add-on **locks for the year too**. And if you upgrade by mistake, the FAQ points to a self-service downgrade link that refunds "within seconds".
+
+One dusk exterior per listing is standard, so the second subscription is part of the real cost: on a $19 Standard staging plan, day-to-dusk adds $16 a month month-to-month, or $9 on yearly billing — a second bill larger than the first.
 
 ### 4. The refund is seven days and ten uploads — whichever ends first
 
@@ -200,7 +211,7 @@ Prices exclude tax and the merchant of record is **Paddle.com Market Ltd**: the 
 
 ### What paying users report
 
-Virtual Staging AI's Trustpilot profile, as captured on 27 October 2026, showed a **TrustScore of 3.4 out of 5 from 176 reviews**: 52% five-star, 25% four-star, 15% one-star. The good reviews say what the homepage says: simple, fast, listings ready in minutes, and support that fixes things when it answers. The bad reviews are almost all about **cost number 1 and cost number 4** above: an **annual renewal nobody expected** (one reviewer reports about $552 with no reminder), charges after cancelling, and refund emails that went unanswered until the bank was involved. A smaller group wants features the tool does not have: moving single pieces of furniture and keeping the same furniture across angles. Trustpilot does not verify reviews and the company had not replied to negative ones, so read it as a pattern, not a verdict. The pattern says: turn off auto-renew the day you subscribe.
+Virtual Staging AI's Trustpilot profile, checked on 10 December 2026, shows a **TrustScore of 3.4 out of 5 from 176 reviews**: 52% five-star, 25% four-star, 15% one-star, with 12 of the reviews written in the past year. The good reviews say what the homepage says: simple, fast, listings ready in minutes, and support that fixes things when it answers. The bad reviews are almost all about **cost number 1 and cost number 4** above: an **annual renewal nobody expected** (one reviewer reports about $552 with no reminder), charges after cancelling, and refund emails that went unanswered until the bank was involved. A smaller group wants features the tool does not have: moving single pieces of furniture and keeping the same furniture across angles. Trustpilot does not verify reviews and the company had not replied to negative ones, so read it as a pattern, not a verdict. The pattern says: turn off auto-renew the day you subscribe.
 
 ## A human stager, for scale
 
@@ -262,7 +273,7 @@ Virtual Staging AI pays affiliates **30% of payments in the first 12 months** of
 
 1. **Count your uploads for the last three months** — second angles and re-removals included. Rooms are not credits.
 2. **Pick the plan that covers your busiest month**, not your average.
-3. **Get the Image Editing price from support** before committing to a year; the add-on locks for the year too.
+3. **Price day-to-dusk on its own page** before committing to a year; the add-on locks for the year too, and it is a second bill, not a feature of the staging plan.
 4. **Do your testing inside seven days and under ten uploads**, and count those ten uploads as a paid test, not a free one.
 5. **Choose yearly or monthly by the break-even month**, not by the size of the discount.
 6. **Write the review routine before the first listing**: who checks each output against the original, where the original is kept, what the label says. Our test showed why that check is not optional.
@@ -280,7 +291,7 @@ No — "unused credits do not roll over", and the annual discount is the compens
 
 ### Is day-to-dusk included in the plan?
 
-Not in a staging plan. Enhancement and day-to-dusk belong to a separate Image Editing subscription, included only as a free trial. Its price is not public, and adding it on a yearly staging plan locks it for the year.
+Not in a staging plan. Enhancement and day-to-dusk belong to a separate Day To Dusk subscription, included in a staging plan only as a free trial. Its price is on its own page rather than the pricing page: $16, $26, $39 or $69 a month for 20, 60, 200 or 500 photos, or $9, $16, $29 and $49 a month billed yearly (read 10 December 2026), and adding it on a yearly staging plan locks it for the year.
 
 ### Can I cancel a yearly plan and get money back?
 
@@ -299,7 +310,7 @@ Yes. You own the output and may use it "for any lawful purpose", provided you do
 
 The pricing is straightforward at the top and awkward at the edges. Four honest plans, the per-photo arithmetic printed for you, $0.65 a photo at Professional fair for a ten-second render, and one upload coming back as several renders — a real advantage over studios charging $20 an image.
 
-The awkwardness is in the commitment: a year that cannot be unwound at month three, credits that punish optimistic upgrades, a second subscription behind the two most useful editing features at an unpublished price, and a refund window that closes exactly when a serious test begins. The free test is watermarked, locked out of kitchens, and capable of deleting a radiator cover without telling you.
+The awkwardness is in the commitment: a year that cannot be unwound at month three, credits that punish optimistic upgrades, a second subscription behind the two most useful editing features at a price the pricing page never shows, and a refund window that closes exactly when a serious test begins. The free test is watermarked, locked out of kitchens, and capable of deleting a radiator cover without telling you.
 
 Buy it if your volume is steady and known: **Standard at $19 a month** for a solo agent, **Professional at $39** for a small team, yearly only after three months of usage prove the number. If your volume is seasonal, monthly at $25–$139 costs more per month and far less per mistake. And treat the render as a sales tool — the image wins the listing appointment; the tape measure decides whether the island fits.
 
@@ -307,17 +318,18 @@ Buy it if your volume is steady and known: **Standard at $19 a month** for a sol
 
 ## Sources
 
-All checked 4 December 2026, the plan prices and Enterprise slider re-read on 10 December 2026.
+All checked 4 December 2026, the plan prices, the Day To Dusk page and the Enterprise slider re-read on 10 December 2026.
 
 | Claim | Source |
 |---|---|
 | Plan prices, photo allowances, per-photo rates, no watermark, "all room types and styles for standard staging", furniture removal, image storage from Standard, success manager, API access on Enterprise, Enterprise slider, monthly prices ($25 / $35 / $79 / $139) | https://www.virtualstagingai.app/prices?via=min-soo |
 | **Enterprise slider steps, re-read 10 December 2026:** 500 photos $229/mo yearly ($249 monthly), 1,000 $439 ($499), 2,000 $879 ($979), 5,000 $1,999 ($2,299), 7,500 $2,999 ($3,299), 10,000 $3,999 ($4,199); per-photo $0.46 / $0.44 / $0.44 / $0.40 / $0.40 / $0.40 | https://www.virtualstagingai.app/prices?via=min-soo |
 | No rollover, credit = one upload, unlimited renders and downloads, no overage purchase, upgrade-then-downgrade, full-year commitment, Image Editing subscription and yearly lock, refund link | https://www.virtualstagingai.app/faq |
+| **Day-to-dusk plans, read 10 December 2026:** $16 / $26 / $39 / $69 a month for 20 / 60 / 200 / 500 photos, $9 / $16 / $29 / $49 a month billed yearly, "day to dusk included" on every plan; page copy "$7 a month … 25 images" | https://www.virtualstagingai.app/day-to-dusk |
 | Seven-day / ten-upload refund, no refund for unused time, ownership and "any lawful purpose", no human-generated claim, revocation on third-party rights, fees exclusive of tax, Paddle as merchant of record | https://www.virtualstagingai.app/terms-of-service |
 | Refund request route | https://www.virtualstagingai.app/refunds |
 | 30% for 12 months, 60-day cookie, EU/UK/EEA exclusion | https://www.virtualstagingai.app/affiliate · https://vsaiaffiliate.getrewardful.com/signup |
-| Trustpilot: 3.4/5, 176 reviews, star split and recurring complaints, as captured 27 Oct 2026 | [trustpilot.com](https://www.trustpilot.com/review/virtualstagingai.app) |
+| Trustpilot: 3.4/5, 176 reviews, star split and recurring complaints, read 10 December 2026 | [trustpilot.com](https://www.trustpilot.com/review/virtualstagingai.app) |
 | NAR 2025 Profile of Home Staging: $1,500 median staging-company cost | [nar.realtor](https://www.nar.realtor/press-releases/nar-report-reveals-home-staging-boosts-sale-prices-and-reduces-time-on-market) |
 | California AB 723 | [our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/) |
 | Free upload without an account, "Fully MLS compliant", 50+ styles, 15-second claim | https://www.virtualstagingai.app/?via=min-soo |

@@ -23,7 +23,7 @@ end_cta2_url: /posts/best-ai-virtual-staging-software/
 
 *Read from the law as summarised by the California MLS (CRMLS) and by brokerage compliance providers, and from the staging tools' own terms, on 10 December 2026. This is a plain-language guide for people who stage and list homes, not legal advice; your broker and your MLS have the final word.*
 
-**Affiliate disclosure:** This page links to staging tools whose affiliate programmes we are in. Nothing on this page depends on which tool you use: the law applies to the image, not the software.
+**Affiliate disclosure:** This page links to Collov AI, Virtual Staging AI, HomeDesignsAI and Foyr Neo through their affiliate programmes; REimagineHome's and Coohom's applications are pending and no link to either is used. Nothing on this page depends on which tool you use: the law applies to the image, not the software.
 
 Every staging tool on this site sells the same promise: an empty room becomes a furnished one in about ten seconds. In California, since 1 January 2026, that image comes with two obligations the tools do not fulfil for you. The picture needs a label, and a buyer needs a way to see the photo it was made from.
 
@@ -78,16 +78,30 @@ The pattern is the reason this site judges tools on whether they leave the room 
 
 ## What each tool gives you to comply
 
-No tool makes you compliant on its own; each one's terms put the duty on the user. Here is what they offer, as published:
+No tool makes you compliant on its own; each one's terms put the duty on the user. Here is what they offer, as published, with the tools named so you can price the one you pick:
 
 | Tool | Disclosure help | What its terms say |
 |---|---|---|
-| **Collov AI** | One-click staging disclaimer, but only from the **Advanced** plan up | Outputs are not guaranteed to meet MLS or advertising rules; AI output may not be presented as a real photo without disclosure |
-| **Virtual Staging AI** | API option to add a "virtually staged" watermark | Markets itself as "Fully MLS compliant", yet requires human review and forbids presenting output as human-made |
-| **REimagineHome, HomeDesignsAI, Interior AI** | Nothing we could verify on the pages we read | Check before relying on the tool for listing work |
-| **Apply Design** | Human revision on one-click images | Check before relying on the tool for listing work |
+| [Collov AI](https://collov.ai/pricing?via=min-soo) | One-click staging disclaimer, but only from the **Advanced** plan up | Outputs are not guaranteed to meet MLS or advertising rules; AI output may not be presented as a real photo without disclosure |
+| [Virtual Staging AI](https://www.virtualstagingai.app/prices?via=min-soo) | API option to add a "virtually staged" watermark | Markets itself as "Fully MLS compliant", yet requires human review and forbids presenting output as human-made |
+| [HomeDesignsAI](https://homedesigns.ai?fpr=minsu-0566a6) | Nothing we could verify on the pages we read | Check before relying on the tool for listing work |
+| [Foyr Neo](https://foyr.com/partners?id=MinSooHwang3S2SOOLY) | Nothing we could verify; a Foyr render exports like any other image | Check before using a render in an ad |
+| **REimagineHome**, **Coohom** | Nothing we could verify on the pages we read. Our affiliate applications with both are pending, so neither is linked here | Check before relying on the tool for listing work |
+| **Interior AI**, **Apply Design** | Nothing we could verify on the pages we read (Apply Design adds human revision on one-click images) | Check before relying on the tool for listing work |
 
 A built-in label is a convenience, not a requirement. Any image editor can add a caption, and the original-photo link is something only you can supply, because only you have the original.
+
+### Which tool does which step
+
+The routine below is written for the tools we tested; the tool matters at step two, where a render either leaves the room alone or does not.
+
+| Step | What we use | Why |
+|---|---|---|
+| **Stage** | [Collov AI](https://collov.ai/pricing?via=min-soo) for a staged room at volume (one upload, four renders), [Virtual Staging AI](https://www.virtualstagingai.app/prices?via=min-soo) when the exterior needs a dusk shot and the listing is priced per photo, [HomeDesignsAI](https://homedesigns.ai?fpr=minsu-0566a6) when the job is a redesign rather than staging | Each one's price list is dated in our [comparison](/posts/best-ai-virtual-staging-software/); REimagineHome is the tool that kept the window in our test, and it is not linked here while its programme is pending |
+| **Compare at 100%** | The same file, side by side — windows, cabinet fronts, fixtures, wall colour | A render that changed the property needs a reshoot, not a label; see our [Collov test](/posts/collov-ai-review/) and [Virtual Staging AI test](/posts/virtual-staging-ai-pricing/) |
+| **Label** | Collov's one-click disclaimer from Advanced; Virtual Staging AI's watermark through the API; a caption in any editor for the rest | Only the first two live on the image; none of them supplies the link the law also wants |
+| **Publish the original** | A folder or page you control, at a stable URL | No vendor can host it for you |
+| **Print** | A QR code on flyers and brochures | The law covers advertising, not just the portal |
 
 ## A five-step routine for every staged listing
 

@@ -891,7 +891,11 @@ def card(post: dict, depth: int, big: bool = False) -> str:
 # --------------------------------------------------------------------------- #
 def build_home(posts: list[dict]) -> str:
     lead = posts[0] if posts else None
-    rest = posts[1:]
+    # Every published test appears in the bench grid, the newest first, so the
+    # home page's article list is the whole site rather than everything but the
+    # featured card. The newest is still repeated above as the hero card; the
+    # section line tells the reader why it appears twice.
+    rest = posts
     depth = 0
 
     upcoming = "".join(
@@ -903,7 +907,10 @@ def build_home(posts: list[dict]) -> str:
 
     if rest:
         latest_title = "Latest tests"
-        latest_sub = ""
+        latest_sub = (
+            f'<p class="section-sub">All {len(posts)} tests, newest first — the newest one is also the card '
+            'at the top of this page. The next two are in build below.</p>'
+        )
         latest_inner = (
             '<div class="grid-2">'
             + "".join(card(p, depth) for p in rest)
