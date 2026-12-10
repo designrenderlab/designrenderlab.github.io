@@ -126,15 +126,19 @@
   document.addEventListener("auxclick", trackAffiliate);
 
   /* Contact address, kept out of the HTML source so address-harvesting bots that
-     read raw pages do not find it. build.py writes
-       <a class="js-email" data-u="(user, reversed)" data-d="(domain, reversed)" href="…/contact.html">…</a>
-     and this turns it back into a normal mailto: link showing the address. Without
-     JavaScript the link still goes to the contact page. */
+     read raw pages do not find a working address. build.py writes
+       <a class="js-email" data-u="(user, reversed)" data-d="(domain, reversed)"
+          data-label="(optional label)" href="…/contact.html">user at domain</a>
+     and this turns it back into a normal mailto: link showing the address. With
+     JavaScript off the link still goes to the contact page and its text is
+     already the address in words (“user at domain”), which a reader can retype,
+     so the contact route is never only a button that does nothing. */
   function rev(s) { return (s || "").split("").reverse().join(""); }
   var mails = document.querySelectorAll("a.js-email[data-u][data-d]");
   for (var m = 0; m < mails.length; m++) {
     var addr = rev(mails[m].getAttribute("data-u")) + "@" + rev(mails[m].getAttribute("data-d"));
+    var label = mails[m].getAttribute("data-label") || "";
     mails[m].href = "mailto:" + addr;
-    if (!mails[m].hasAttribute("data-keep-text")) mails[m].textContent = addr;
+    mails[m].textContent = label ? label + " (" + addr + ")" : addr;
   }
 })();

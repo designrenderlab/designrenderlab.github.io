@@ -5,6 +5,7 @@ slug: collov-ai-review
 meta_description: "Collov AI's $19 plan: 60 photo credits, no watermark, every room type. We ran a real kitchen through the trial on 7 Dec 2026 and priced where it stops."
 publish_date: 2026-12-07
 last_checked: 2026-12-10
+prices_checked: 2026-12-10
 category: Reviews
 tags: [collov ai review, collov ai pricing, virtual staging, ai interior design, design build]
 thumb: b3-collov-thumb.jpg
@@ -13,7 +14,7 @@ thumb_caption: "The same file, before and after one Collov AI credit: an empty g
 excerpt: "The $19 plan stages 60 photos a month with no watermark and every room type, and one credit re-runs the same photo in unlimited styles. We tested a real kitchen twice to find the line where the cheap plan stops: five features, one credit rule and two documents that disagree."
 end_kicker: Before you subscribe
 end_title: Run one of your own rooms first
-end_body: "The free trial needs no account and no card, but it locks the kitchen and leaves the furniture detector on by default. Upload your worst room, switch that toggle off, take your ten free images inside the first seven days, and check every render against the original before you pay for a year."
+end_body: "The free trial needs no account and no card and gives you five credits — five uploads, four watermarked renders each — but it locks the kitchen and leaves the furniture detector on by default. Upload your worst room, switch that toggle off, spend the five uploads, and check every render against the original before you pay for a year. The refund window (seven days, ten generations) is a separate limit, not more free images."
 end_cta1_label: Collov AI pricing →
 end_cta1_url: https://collov.ai/pricing?via=min-soo
 end_cta2_label: Collov AI vs Virtual Staging AI →
@@ -24,7 +25,7 @@ price_low: 19
 price_high: 127
 ---
 
-*All prices in USD, excluding tax, read from Collov AI's own pricing page, terms of service and refund policy on 7 December 2026. The test described below was run the same morning. Where a number is not published, this page says so.*
+*All prices in USD, excluding tax, read from Collov AI's own pricing page, terms of service and refund policy on 7 December 2026 and re-read on 10 December 2026. The test described below was run on the morning of 7 December. Where a number is not published, this page says so.*
 
 **Affiliate disclosure:** This page contains affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Placement is not for sale — the commission is the same 20% whichever plan you pick, and the plan this review recommends is the cheapest one.
 
@@ -39,9 +40,9 @@ To answer it we read every price, credit rule and refund clause on Collov's site
 :::answer
 - **The $19 plan is real and it is enough for listing staging.** Standard: **$19/month billed yearly ($228 a year), 60 photo credits**, $0.32 a credit, all room types and styles, no watermark on staging output, commercial licence, furniture removal, high-resolution downloads.
 - **One credit is one uploaded photo, not one image.** A generation returns four renders, and re-running that same photo in another style costs nothing extra — we tested it. 60 credits is up to 240 renders a month.
-- **It stops at twilight, seasons, material changes, multi-angle and video.** Twilight, lawn, rain and — the one that matters for kitchen work — changing wall, floor, ceiling, countertop or cabinet finishes are **Advanced, $49**, as is multi-angle. Listing video and 360° tours are **Premium, $79**; API access is **Enterprise, $127**.
-- **The credit costs for multi-angle and tours disagree between the pricing page and the terms** by up to six times. Both are quoted below.
-- **The refund is seven days and ten images**, and the policy explicitly excludes "claims that AI-generated outputs are not identical to reference images" — which is exactly what our test found.
+- **It stops at twilight, seasons, material changes and multi-angle.** Twilight, lawn, rain and — the one that matters for kitchen work — changing wall, floor, ceiling, countertop or cabinet finishes are **Advanced, $49**, as is AI multi-angle. Human-assisted multi-angle, listing video and 360° tours are **Premium, $79**; API access is **Enterprise, $127**.
+- **The credit costs for multi-angle look like a six-fold disagreement until you see they are two products.** AI multi-angle (instant, from Advanced) is **3 credits per image** on the pricing table; human-assisted multi-angle (from Premium, about three business days) is **20 credits per image with a three-image minimum**, the only multi-angle price the terms name. Both are quoted below.
+- **The refund is seven days and ten images**, and the policy explicitly excludes "claims that AI-generated outputs are not identical to reference images" — which is exactly what our test found. That ten-image cap is a refund limit, not a free trial: the trial itself is **five uploads**.
 :::
 
 :::cta
@@ -80,7 +81,7 @@ The same section ends with the tie-breaker:
 
 > "In the event of any conflict between these Terms and the product interface regarding credit deduction, the product interface shall control." — Terms of Service, §8.2
 
-Our run settles it in practice. The trial counter read **4 photos** before we uploaded. After the first generation — four renders — it read **3**. We then re-ran the same photograph in a second style, which returned four new renders, and the counter did not move. A second upload took it to **2**.
+Our run settles it in practice. The trial gives **five photo credits**, and the counter read **4 photos** before we uploaded, because our very first look at the room had already spent one. After the first generation — four renders — it read **3**. We then re-ran the same photograph in a second style, which returned four new renders, and the counter did not move. A second upload took it to **2**.
 
 So on a paid plan: **one credit per uploaded photo, four renders per generation, unlimited style re-runs on that photo.** Collov states the same in its pricing FAQ — *"For each uploaded photo, generate unlimited versions (4 renders per version) with different furniture styles—completely free."*
 
@@ -184,14 +185,17 @@ The gates are all in the pricing table's lower rows, and they are worth reading 
 | Twilight, day-to-dusk, seasons, rain removal, lawn, pool water | Advanced | $49/mo ($588/yr) |
 | Change a wall, floor, ceiling, countertop or cabinet finish | Advanced | $49/mo |
 | Add, edit or remove furniture beyond the removal tool | Advanced | $49/mo |
-| Multi-angle staging (one room, several angles) | Advanced | 3 credits per image on the page; 20 in the terms |
-| Listing video from photos, 360° panorama, 3D tour | Premium | $79/mo; 20 credits per generation |
+| Multi-angle staging (one room, several angles) | Advanced for the AI version, Premium for the human-assisted one | 3 credits per image (AI); 20 per image, 3-image minimum (human) |
+| Listing video from photos | Premium | 5 credits per image, up to 20 images per video (page); 40 credits per generated video (terms) |
+| 360° panorama, 3D tour | Premium | 20 credits per generation |
 | API access | Enterprise | $127/mo |
 | More than 60 photos in one month | Enterprise (add-on) | $0.24 per photo yearly, $0.32 monthly |
 
 Two notes on that table.
 
-**Multi-angle is the expensive one, and its price is ambiguous.** The pricing table lists AI multi-angle at **3 photo credits per image**; the terms list **20 credits per image with a three-image minimum**. A three-angle set is either 9 credits or 60; on Advanced's 150 credits that is 16 sets or two. Ask support which number the invoice follows.
+**Multi-angle has two prices because it is two products.** The pricing table lists **AI multi-angle at 3 photo credits per image**, on Advanced and above, and **human-assisted multi-angle at 20 photo credits per image with a three-image minimum**, on Premium and above, delivered by Collov's team in about three business days. The terms name only the second: "Multi-Angle Staging: 20 credits per image, with a minimum requirement of three (3) images per request." So the six-fold gap is not one price stated twice — it is an instant automated feature against a staffed one. A three-angle set is 9 credits on the AI feature and 60 on the human one; on Advanced's 150 credits that is sixteen sets or two.
+
+**Video and tours are counted differently again.** Listing video is priced on the page at 5 credits per image with up to 20 images per video; the terms put a generated video at 40 credits. A 360° panorama and a 3D tour are 20 credits per generation in both places. If a video is the reason for the upgrade, ask support which count applies before you buy the month.
 
 **There is no overage pack below Enterprise.** The "slide to add more photos" add-on sits on the Enterprise card only, at $0.24 a photo yearly and $0.32 monthly. Below it the FAQ's advice is to upgrade for the busy month and downgrade after: *"You can temporarily upgrade your plan for that month and downgrade it afterward."* Since credits reset monthly, the busy month is the month to be on the bigger tier.
 
@@ -255,7 +259,7 @@ Four renders per generation, and one generation per uploaded photo. Re-running t
 
 ### Does the free trial need a card, and what does it hide?
 
-No card and no account. It hides more than the pricing page implies: four room types open (no kitchen, no bathroom), two styles, a non-removable watermark, one resolution setting and the disclaimer overlay.
+No card and no account, and **five photo credits** — five uploads, four renders each, so up to twenty watermarked images. It hides more than the pricing page implies: four room types open (no kitchen, no bathroom), two styles, a non-removable watermark, one resolution setting and the disclaimer overlay. The "ten images" in the refund policy is a different number: it is the most you can generate and still get your money back in the first seven days.
 
 ### Are the images commercially usable?
 
@@ -279,12 +283,13 @@ Buy it if your work is listing staging at volume and you will check every render
 
 ## Sources
 
-All checked 7 December 2026.
+All checked on 7 December 2026 and re-read on 10 December 2026.
 
 | Claim | Source |
 |---|---|
-| Prices ($19/$49/$79/$127 yearly, $27/$59/$99/$170 monthly), credits (60/150/263/526), $0.24 and $0.32 per-photo add-on, Standard features, "Modify wall, floor, ceiling, countertop, and cabinet appearances" from Advanced, 3 credits per multi-angle image, 5 per human-assisted, 20 per tour, API on Enterprise | https://collov.ai/pricing?via=min-soo |
-| Credit rules: 1 credit per generation vs 1 per 4 images, interface controls on conflict, 20 credits per multi-angle image with a 3-image minimum, 40 per tour video, 20 per 360° and 3D tour, no rollover, auto-renewal, licence conditions, §4 not an architectural or interior design firm, §5 accuracy and MLS, §10 no unlabelled AI photos | https://collov.ai/terms |
+| Prices ($19/$49/$79/$127 yearly, $27/$59/$99/$170 monthly), credits (60/150/263/526), $0.24 and $0.32 per-photo add-on, Standard features, "Modify wall, floor, ceiling, countertop, and cabinet appearances" from Advanced, 3 credits per AI multi-angle image, 20 per human-assisted multi-angle image with a 3-image minimum, 5 credits per image for video (20-image max), 20 per 360° panorama and 3D tour, 5 free trial credits, API on Enterprise | https://collov.ai/pricing?via=min-soo |
+| Credit rules: 1 credit per generation vs 1 per 4 images, interface controls on conflict, 20 credits per multi-angle image with a 3-image minimum, 40 per generated video, 20 per 360° and 3D tour, no rollover, auto-renewal, licence conditions, §4 not an architectural or interior design firm, §5 accuracy and MLS, §8.3 five-image trial, §10 no unlabelled AI photos | https://collov.ai/terms |
+| Human-assisted multi-angle: 20 photo credits per image, minimum 3 images, 3 business days | https://collov.ai/multi-angle-staging |
 | Refund: 7 days, 10 photo generations, 2 videos, 2 panoramas; 3 days for upgrades; renewal pro-rating; non-refundable list including "outputs are not identical to reference images" | https://collov.ai/refund |
 | Trustpilot: 2.5/5, 37 reviews, star split, recurring complaints, no replies to negative reviews, as captured 27 Oct 2026 | https://www.trustpilot.com/review/collov.ai |
 | California AB 723 | [our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/) |

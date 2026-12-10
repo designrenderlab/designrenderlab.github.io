@@ -2,14 +2,16 @@
 title: "Contact"
 slug: contact
 description: "Corrections, tool suggestions and questions for DesignRenderLab. One address, read by the person who writes the tests."
-updated: 2026-12-03
+updated: 2026-12-10
 ---
 
 ## Write to us
 
-**[sis00337@gmail.com](mailto:sis00337@gmail.com)**
+**{{EMAIL_LINK}}**
 
 One address, read by the person who writes the tests. No support form, no ticket number, no autoresponder.
+
+**If the link does not open,** the address is written above in words — user **at** domain — instead of as a live address, so that address-harvesting bots do not collect it. Type it into any mail app with **@** in place of **at** and you reach the same inbox.
 
 ## What is useful to send
 

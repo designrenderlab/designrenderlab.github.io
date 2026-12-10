@@ -2,18 +2,19 @@
 title: "Virtual Staging AI Pricing (2026–27): $16 to $79 a Month — and What a Photo Really Costs"
 seo_title: "Virtual Staging AI Pricing 2026–27: $16 to $79 a Month"
 slug: virtual-staging-ai-pricing
-meta_description: "Virtual Staging AI 2026–27 pricing: $16–$79 a month on the plan cards and $0.40–$0.53 a photo up the Enterprise slider, rollover, refund limits, free demo."
+meta_description: "Virtual Staging AI 2026–27 pricing: $16–$79 a month, $0.40–$0.53 a photo up the Enterprise slider, rollover rules and refund limits. Free demo closed 9 Dec 2026."
 publish_date: 2026-12-04
 last_checked: 2026-12-10
+prices_checked: 2026-12-10
 category: Pricing
 tags: [virtual staging ai, virtual staging pricing, virtual staging cost per photo, real estate marketing, ai interior design]
 thumb: b2-vsai-before-after-thumb.jpg
 thumb_alt: "The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right, with the demo watermark."
 thumb_caption: "One upload, before and after: the empty living room we sent to Virtual Staging AI's free demo on 4 December 2026, and one of the three outputs it returned. Left: the upload. Right: output 2, watermarked as delivered."
-excerpt: "The headline is $16 a month. The invoice is $192 a year, the credits expire every month, day-to-dusk is a second subscription, and the refund vanishes after ten uploads. We also ran the free upload — three outputs, one watermark, one deleted radiator cover — and did the arithmetic."
+excerpt: "The headline is $16 a month. The invoice is $192 a year, the credits expire every month, day-to-dusk is a second subscription, and the refund vanishes after ten uploads. We ran the free upload before it closed in December 2026 — three outputs, one watermark, one deleted radiator cover — and did the arithmetic."
 end_kicker: Before you subscribe
 end_title: Spend one credit before you spend $192
-end_body: "The free upload is a real test — no account, no card, three outputs — but it is watermarked and locked to a bedroom or a living room. Run it on a room you know, compare every output to the original wall by wall, then buy one month at $25 before you commit to a year at $16."
+end_body: "The free no-account upload we used on 4 December was gone by 9 December 2026, so the first paid month is now the only real test: buy one month at $25, run your worst room, and compare every output to the original wall by wall before you commit to a year at $16."
 end_cta1_label: Virtual Staging AI pricing →
 end_cta1_url: https://www.virtualstagingai.app/prices?via=min-soo
 end_cta2_label: Collov AI vs Virtual Staging AI →
@@ -24,7 +25,7 @@ price_low: 16
 price_high: 79
 ---
 
-*All prices in USD, excluding tax, read from Virtual Staging AI's own pages on 4 December 2026, with the Enterprise slider steps re-read on 7 December 2026. The free upload described below was run on 4 December. Where a number is not on their site, this page says so.*
+*All prices in USD, excluding tax, read from Virtual Staging AI's own pages on 4 December 2026, with the Enterprise slider steps re-read on 7 December 2026 and every plan price and slider step re-read on 10 December 2026. The free upload described below was run on 4 December 2026. Where a number is not on their site, this page says so.*
 
 **Affiliate disclosure:** This page contains affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Placement is not for sale — the vendor pays the same rate whether we recommend the $16 plan or the $79 one, and this article spends most of its length on the reasons not to buy.
 
@@ -93,7 +94,11 @@ The rule: **buy the smallest plan that covers your busiest month, not your avera
 
 Per-photo pricing assumes one image per credit. It says nothing about how many usable images come back, which is what decides whether $0.95 is cheap.
 
-On 4 December 2026 we used the free upload the homepage advertises — "No sign up | No credit card" — with no account and no card, on one of the vendor's own example photos (a vacant living room), with **Room type: Living room** and **Furniture style: Modern**.
+On 4 December 2026 we used the free upload the homepage then advertised — "No sign up | No credit card" — with no account and no card, on one of the vendor's own example photos (a vacant living room), with **Room type: Living room** and **Furniture style: Modern**.
+
+:::note Read this first: the free upload has closed
+**The no-account upload was gone by 9 December 2026.** On that date the guest library showed 0 photos and no upload control at all, and the homepage's buttons now lead only to "Go to my photos", which asks for an account. The 4 December run described here is the last free test we could make, and it is the reason the rest of this page still matters: nothing on the site lets you check a kitchen, a second angle, or a full-resolution file before paying. Treat the first paid month as the test.
+:::
 
 :::figure /assets/images/b2-vsai-before-after-2026-12-04.jpg
 **Our test, one photo in and one furnished room out.** The empty living room we uploaded, and one of the three outputs the demo returned. The fixed room survived — window, parquet, ceiling, outlets — and the furniture, rug and TV were added. The watermark is the demo's, not the paid plan's.
@@ -135,7 +140,7 @@ None of this changes the plan maths. It sharpens one line of it: **you buy uploa
 
 ## The volume ceiling: 150 is not the top
 
-Enterprise is not a fixed 150 photos. Its card carries a slider labelled "Slide for more photos" that runs to **10,000 photos a month** — $3,999/month yearly, or $0.40 a photo. Below 150 photos, the slider is scenery; above it, the slider is the price list, and we read its steps on 7 December 2026:
+Enterprise is not a fixed 150 photos. Its card carries a slider labelled "Slide for more photos" that runs to **10,000 photos a month** — $3,999/month yearly, or $0.40 a photo. Below 150 photos, the slider is scenery; above it, the slider is the price list, and we re-read its steps on 10 December 2026:
 
 | Slider step | Yearly billing | Month to month | Per photo (yearly) |
 |---|---|---|---|
@@ -143,11 +148,11 @@ Enterprise is not a fixed 150 photos. Its card carries a slider labelled "Slide 
 | 500 photos | $229/mo ($2,748/yr) | $249 | $0.46 |
 | 1,000 photos | $439/mo ($5,268/yr) | $499 | $0.44 |
 | 2,000 photos | $879/mo ($10,548/yr) | $979 | $0.44 |
-| 5,000 photos | $1,999/mo ($23,988/yr) | $2,299 | $0.46 |
-| 7,500 photos | $2,999/mo ($35,988/yr) | $3,299 | $0.44 |
+| 5,000 photos | $1,999/mo ($23,988/yr) | $2,299 | $0.40 |
+| 7,500 photos | $2,999/mo ($35,988/yr) | $3,299 | $0.40 |
 | 10,000 photos | $3,999/mo ($47,988/yr) | $4,199 | $0.40 |
 
-Five things follow. **The step is all-or-nothing:** a month of 160 photos is not $79 plus ten extra at the $0.53 rate (about $84); it costs $229, because the next step on the slider is 500. At 160 photos that is **$1.43 a photo**, worse than Standard's rate at 20 — so a studio that outgrows 150 should plan its volume or split months, not edge over the line. **The yearly discount shrinks as you climb:** 76% more for the monthly option at 150 photos, but only 9% at 500, 14% at 1,000 and 11% at 2,000 — above 500 the monthly plan is a reasonable way to keep a seasonal volume flexible. **The per-photo rate is not monotonic:** $0.46 at 500, $0.44 at 1,000 and 2,000, then back to $0.46 at 5,000 — a bigger step is not automatically a better rate, so price the step above your volume, not the one that looks like a deal. **It flattens fast:** $0.44 at 2,000 against $0.40 at 10,000 is 9% across five times the volume, so there is little reason to buy capacity you do not expect to use. And **at the top end**, monthly ($4,199) versus yearly ($3,999) is $2,400 a year — at that size the commitment is the smaller risk.
+Five things follow. **The step is all-or-nothing:** a month of 160 photos is not $79 plus ten extra at the $0.53 rate (about $84); it costs $229, because the next step on the slider is 500. At 160 photos that is **$1.43 a photo**, worse than Standard's rate at 20 — so a studio that outgrows 150 should plan its volume or split months, not edge over the line. **The yearly discount shrinks as you climb:** 76% more for the monthly option at 150 photos, but only 9% at 500, 14% at 1,000 and 11% at 2,000 — above 500 the monthly plan is a reasonable way to keep a seasonal volume flexible. **The per-photo rate bottoms out:** $0.46 at 500, $0.44 at 1,000 and 2,000, then **$0.40 at 5,000 and every step above it** — 9% better than the 2,000 step, and unchanged to 10,000, so the saving is real but small and there is nothing more to win by buying a bigger step than you need. **It flattens fast,** which is the same point from the other side: capacity you do not expect to use is money spent. And **at the top end**, monthly ($4,199) versus yearly ($3,999) is $2,400 a year — at that size the commitment is the smaller risk.
 
 ## Five costs the pricing page does not show
 
@@ -249,16 +254,16 @@ Virtual Staging AI pays affiliates **30% of payments in the first 12 months** of
 
 - **Solo agent, 1–4 listings a month:** **Basic at $16 while you stay at or under 6 uploads; Standard at $19 the month you go to 7.** The crossover is exact, and $3 buys 14 more photos. Do not buy Professional to grow into it: at 20 uploads it costs $1.95 a photo.
 - **Top producer or small team, 30–60 uploads:** **Professional, $39/month** — where $0.65 finally beats the lower tiers.
-- **Studio or brokerage, 150+ uploads:** **Enterprise, $79/month** for 150 photos, then the slider: **$229/month for 500, $439 for 1,000, $879 for 2,000, $3,999 for 10,000** (yearly). Size the month first — the step above your volume is a jump, not a top-up — and compare against Collov's $127 Enterprise for 526 credits, which comes back as four renders each.
-- **Design-build firm or cabinet dealer:** **Standard to start, and settle the kitchen question first** — all paid plans include all room types, but the free demo does not; [our Collov AI review](/posts/collov-ai-review/) runs a real kitchen through the same kind of trial to show what that blind spot hides. Expect the Image Editing subscription for twilight, and take dimensions from the drawing; the terms say the output should not be relied on for construction.
-- **Still deciding:** one free upload for taste, then one paid month at **$25**, then the year. The refund window is too narrow to be your safety net.
+- **Studio or brokerage, 150+ uploads:** **Enterprise, $79/month** for 150 photos, then the slider: **$229/month for 500, $439 for 1,000, $879 for 2,000, $1,999 for 5,000, $2,999 for 7,500 and $3,999 for 10,000** (yearly). Size the month first — the step above your volume is a jump, not a top-up — and compare against Collov's $127 Enterprise for 526 credits, which comes back as four renders each.
+- **Design-build firm or cabinet dealer:** **Standard to start, and settle the kitchen question first** — all paid plans include all room types, but with the no-account demo closed there is nothing to try before paying; [our Collov AI review](/posts/collov-ai-review/) runs a real kitchen through a free trial that still exists, to show what that blind spot hides. Expect the Image Editing subscription for twilight, and take dimensions from the drawing; the terms say the output should not be relied on for construction.
+- **Still deciding:** with the no-account upload closed, one paid month at **$25** is the test — count it as the cost of finding out, not a free look.
 
 ## Before you pay: a six-point check
 
 1. **Count your uploads for the last three months** — second angles and re-removals included. Rooms are not credits.
 2. **Pick the plan that covers your busiest month**, not your average.
 3. **Get the Image Editing price from support** before committing to a year; the add-on locks for the year too.
-4. **Do your testing inside seven days and under ten uploads**, or use the free upload.
+4. **Do your testing inside seven days and under ten uploads**, and count those ten uploads as a paid test, not a free one.
 5. **Choose yearly or monthly by the break-even month**, not by the size of the discount.
 6. **Write the review routine before the first listing**: who checks each output against the original, where the original is kept, what the label says. Our test showed why that check is not optional.
 
@@ -267,7 +272,7 @@ Virtual Staging AI pays affiliates **30% of payments in the first 12 months** of
 :::faq
 ### How much does Virtual Staging AI cost per photo?
 
-$2.67 at Basic (6 photos for $16 a month), $0.95 at Standard (20 for $19), $0.65 at Professional (60 for $39), $0.53 at Enterprise (150 for $79) — yearly billing, assuming you use every photo. Above 150 the Enterprise slider steps to $0.46 at 500 photos, $0.44 at 1,000 and 2,000, and $0.40 at 10,000. Use half and the real cost roughly doubles. One upload returns several renders, so cost per published image is lower, but you pay per upload.
+$2.67 at Basic (6 photos for $16 a month), $0.95 at Standard (20 for $19), $0.65 at Professional (60 for $39), $0.53 at Enterprise (150 for $79) — yearly billing, assuming you use every photo. Above 150 the Enterprise slider steps to $0.46 at 500 photos, $0.44 at 1,000 and 2,000, and $0.40 at 5,000, 7,500 and 10,000. Use half and the real cost roughly doubles. One upload returns several renders, so cost per published image is lower, but you pay per upload.
 
 ### Do unused credits roll over?
 
@@ -283,7 +288,7 @@ You can cancel so it will not renew, but a yearly plan is a twelve-month commitm
 
 ### Can I see what the tool does before paying?
 
-Yes, and we ran it. The free upload needs no account and no card, returns three outputs from one photo, and is watermarked and below the paid plans' resolution. It offers only Bedroom and Living room, so kitchen work cannot be judged without paying or asking support for a sample.
+Not any more without paying. Until 4 December 2026 the site offered a no-account upload that returned three watermarked outputs from one photo, below the paid plans' resolution and limited to Bedroom and Living room; by 9 December the guest library was empty, with no upload control, and every button led to "Go to my photos", which asks for an account. So kitchen work, full resolution and a second angle can only be judged after paying, or by asking support for a sample.
 
 ### Do I own the images and can I use them commercially?
 
@@ -302,12 +307,12 @@ Buy it if your volume is steady and known: **Standard at $19 a month** for a sol
 
 ## Sources
 
-All checked 4 December 2026. The Enterprise slider steps (500, 1,000 and 2,000 photos) were read from the pricing page on 7 December 2026.
+All checked 4 December 2026, the plan prices and Enterprise slider re-read on 10 December 2026.
 
 | Claim | Source |
 |---|---|
 | Plan prices, photo allowances, per-photo rates, no watermark, "all room types and styles for standard staging", furniture removal, image storage from Standard, success manager, API access on Enterprise, Enterprise slider, monthly prices ($25 / $35 / $79 / $139) | https://www.virtualstagingai.app/prices?via=min-soo |
-| **Enterprise slider steps, read 7 December 2026:** 500 photos $229/mo yearly ($249 monthly), 1,000 $439 ($499), 2,000 $879 ($979), 5,000 $1,999 ($2,299), 7,500 $2,999 ($3,299), 10,000 $3,999 ($4,199) | https://www.virtualstagingai.app/prices?via=min-soo |
+| **Enterprise slider steps, re-read 10 December 2026:** 500 photos $229/mo yearly ($249 monthly), 1,000 $439 ($499), 2,000 $879 ($979), 5,000 $1,999 ($2,299), 7,500 $2,999 ($3,299), 10,000 $3,999 ($4,199); per-photo $0.46 / $0.44 / $0.44 / $0.40 / $0.40 / $0.40 | https://www.virtualstagingai.app/prices?via=min-soo |
 | No rollover, credit = one upload, unlimited renders and downloads, no overage purchase, upgrade-then-downgrade, full-year commitment, Image Editing subscription and yearly lock, refund link | https://www.virtualstagingai.app/faq |
 | Seven-day / ten-upload refund, no refund for unused time, ownership and "any lawful purpose", no human-generated claim, revocation on third-party rights, fees exclusive of tax, Paddle as merchant of record | https://www.virtualstagingai.app/terms-of-service |
 | Refund request route | https://www.virtualstagingai.app/refunds |
@@ -318,7 +323,7 @@ All checked 4 December 2026. The Enterprise slider steps (500, 1,000 and 2,000 p
 | Free upload without an account, "Fully MLS compliant", 50+ styles, 15-second claim | https://www.virtualstagingai.app/?via=min-soo |
 | `multi-view-staging` type, optional virtually-staged watermark | https://docs.virtualstagingai.app/v2-api/endpoints |
 | Collov AI multi-angle: 20 credits per image, three-image minimum, three business days | https://collov.ai/multi-angle-staging |
-| **Our free-upload test, 4 December 2026:** one example photo, "Your results (3 outputs)", demo watermark, two room types open and five locked, radiator cover and shelf removed in output 1 but kept in 2 and 3, about 40 seconds | https://www.virtualstagingai.app/ (free upload, no account) |
+| **Our free-upload test, 4 December 2026:** one example photo, "Your results (3 outputs)", demo watermark, two room types open and five locked, radiator cover and shelf removed in output 1 but kept in 2 and 3, about 40 seconds. **9 December 2026:** guest library empty, no upload control, homepage leading to "Go to my photos" | https://www.virtualstagingai.app/ (free upload, no account) · our test |
 
 *Prices and plan names change without notice. If you spot a difference between this page and the vendor's site, trust the vendor's site and [tell us](/contact.html) — we re-check every price article each quarter.*
 

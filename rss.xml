@@ -6,7 +6,7 @@
     <description>Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build.</description>
     <language>en</language>
     <atom:link href="https://designrenderlab.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 23:44:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:10:41 +0000</lastBuildDate>
     <item>
       <title>Virtual staging and California&#x27;s AB 723: what to label, what to link, and what our test renders would have needed</title>
       <link>https://designrenderlab.github.io/posts/virtual-staging-disclosure-ab-723/</link>
@@ -40,7 +40,7 @@
       <guid isPermaLink="true">https://designrenderlab.github.io/posts/virtual-staging-ai-pricing/</guid>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
       <category>Pricing</category>
-      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg&quot; alt=&quot;The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right, with the demo watermark.&quot; width=&quot;1200&quot; height=&quot;675&quot;&gt;&lt;/p&gt;&lt;p&gt;The headline is $16 a month. The invoice is $192 a year, the credits expire every month, day-to-dusk is a second subscription, and the refund vanishes after ten uploads. We also ran the free upload — three outputs, one watermark, one deleted radiator cover — and did the arithmetic.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg&quot; alt=&quot;The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right, with the demo watermark.&quot; width=&quot;1200&quot; height=&quot;675&quot;&gt;&lt;/p&gt;&lt;p&gt;The headline is $16 a month. The invoice is $192 a year, the credits expire every month, day-to-dusk is a second subscription, and the refund vanishes after ten uploads. We ran the free upload before it closed in December 2026 — three outputs, one watermark, one deleted radiator cover — and did the arithmetic.&lt;/p&gt;</description>
       <media:content url="https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
     </item>
     <item>

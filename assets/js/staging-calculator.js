@@ -2,9 +2,9 @@
  *
  * Vanilla JS, no dependencies. Every price and credit rule below is copied from
  * the site's own reviews, which quote the vendors' pages on the dates given:
- *   Collov AI            /posts/collov-ai-review/            (checked 7 Dec 2026)
- *   Virtual Staging AI   /posts/virtual-staging-ai-pricing/  (checked 4 Dec 2026)
- *   Both, head to head   /posts/collov-ai-vs-virtual-staging-ai/  (checked 4 Dec 2026)
+ *   Collov AI            /posts/collov-ai-review/            (checked 10 Dec 2026)
+ *   Virtual Staging AI   /posts/virtual-staging-ai-pricing/  (checked 10 Dec 2026)
+ *   Both, head to head   /posts/collov-ai-vs-virtual-staging-ai/  (checked 10 Dec 2026)
  * When a review is re-checked, update the numbers here in the same commit.
  */
 (function () {
@@ -15,7 +15,7 @@
   var TOOLS = {
     collov: {
       name: "Collov AI",
-      checked: "7 December 2026",
+      checked: "10 December 2026",
       review: { label: "Collov AI review 2027", href: "collov-ai-review/" },
       // Affiliate link (same one the reviews use); see the affiliate disclosure page
       visit: "https://collov.ai/pricing?via=min-soo",
@@ -32,13 +32,15 @@
     },
     vsai: {
       name: "Virtual Staging AI",
-      checked: "7 December 2026",
+      checked: "10 December 2026",
       review: { label: "Virtual Staging AI pricing 2027", href: "virtual-staging-ai-pricing/" },
       // Affiliate link (same one the reviews use); see the affiliate disclosure page
       visit: "https://www.virtualstagingai.app/prices?via=min-soo",
       // Enterprise is a slider from 150 to 10,000 photos a month. The steps below
-      // are the ones read off that slider on 7 December 2026: 151-500 photos is
-      // priced at the 500 step, 501-1,000 at 1,000, 1,001-2,000 at 2,000.
+      // are the ones read off that slider on 7 December 2026 and re-read on
+      // 10 December 2026: 151-500 photos is priced at the 500 step, 501-1,000 at
+      // 1,000, 1,001-2,000 at 2,000, 2,001-5,000 at 5,000, 5,001-7,500 at 7,500
+      // and 7,501-10,000 at 10,000. Every step is all-or-nothing.
       plans: [
         { name: "Basic", y: 16, m: 25, units: 6, breakeven: 7.7 },
         { name: "Standard", y: 19, m: 35, units: 20, breakeven: 6.5 },
@@ -46,7 +48,10 @@
         { name: "Enterprise", label: "Enterprise (150 photos)", y: 79, m: 139, units: 150, breakeven: 6.8 },
         { name: "Enterprise", label: "Enterprise (500 photos)", y: 229, m: 249, units: 500, breakeven: 11.0 },
         { name: "Enterprise", label: "Enterprise (1,000 photos)", y: 439, m: 499, units: 1000, breakeven: 10.6 },
-        { name: "Enterprise", label: "Enterprise (2,000 photos)", y: 879, m: 979, units: 2000, breakeven: 10.8 }
+        { name: "Enterprise", label: "Enterprise (2,000 photos)", y: 879, m: 979, units: 2000, breakeven: 10.8 },
+        { name: "Enterprise", label: "Enterprise (5,000 photos)", y: 1999, m: 2299, units: 5000, breakeven: 10.4 },
+        { name: "Enterprise", label: "Enterprise (7,500 photos)", y: 2999, m: 3299, units: 7500, breakeven: 10.9 },
+        { name: "Enterprise", label: "Enterprise (10,000 photos)", y: 3999, m: 4199, units: 10000, breakeven: 11.4 }
       ],
       unit: "photos"
     }
@@ -111,7 +116,7 @@
   function read(form) {
     var photos = parseInt(form.querySelector("#calc-photos-num").value, 10);
     if (!isFinite(photos) || photos < 1) photos = 1;
-    if (photos > 2000) photos = 2000;
+    if (photos > 10000) photos = 10000;
     return {
       photos: photos,
       room: form.querySelector('input[name="room"]:checked').value,
@@ -129,7 +134,7 @@
     try { q = new URLSearchParams(window.location.search); } catch (e) { return; }
     var p = parseInt(q.get("photos"), 10);
     if (isFinite(p) && p >= 1) {
-      p = Math.min(p, 2000);
+      p = Math.min(p, 10000);
       num.value = String(p);
       range.value = String(Math.min(p, parseInt(range.max, 10)));
     }
@@ -219,10 +224,12 @@
         if (t.plans[j].tier >= 2 && t.plans[j].units >= termsNeed) { termsPlan = t.plans[j]; break; }
       }
       res.warnings.push(
-        "Multi-angle credits are ambiguous: the pricing page says " + MULTI_ANGLE_PAGE + " credits per image (used above), the terms say " +
-        MULTI_ANGLE_TERMS + " with a three-image minimum. At " + MULTI_ANGLE_TERMS + " credits, " + input.photos + " images need " +
-        termsNeed.toLocaleString("en-US") + " credits — " + (termsPlan ? termsPlan.name + " (" + money(termsPlan[b]) + "/mo)." : "more than Enterprise's 526, so add-on photos on top.") +
-        " Ask support which number the invoice follows. Finish changes alone are not given a separate credit price."
+        "Multi-angle is two products. AI multi-angle (instant, from Advanced) is " + MULTI_ANGLE_PAGE +
+        " credits per image, which is what the total above uses. Human-assisted multi-angle (from Premium, delivered in about 3 business days) is " +
+        MULTI_ANGLE_TERMS + " credits per image with a three-image minimum — the only multi-angle price the terms name. At " +
+        MULTI_ANGLE_TERMS + " credits, " + input.photos + " images need " + termsNeed.toLocaleString("en-US") + " credits — " +
+        (termsPlan ? termsPlan.name + " (" + money(termsPlan[b]) + "/mo)." : "more than Enterprise's 526, so add-on photos on top.") +
+        " Finish changes alone are not given a separate credit price."
       );
     } else if (input.photos > 60) {
       res.warnings.push("Standard's 60 credits do not cover " + input.photos + " photos, and there is no overage pack below Enterprise. For one busy month, upgrade that month and downgrade after.");
@@ -234,8 +241,8 @@
       res.warnings.push("Free trial: Kitchen and Bathroom are locked. Every paid plan includes all room types, so the first paid month is your kitchen test.");
       res.warnings.push("The furniture detector defaults to “Remove all items” and flagged built-in cabinets, the hood and the refrigerator as furniture in our test. Switch it off before you generate.");
     }
-    res.warnings.push("Free trial: watermark you cannot remove, four room types (Living Room, Bedroom, Dining Room, Home Office), two styles, no card needed.");
-    res.warnings.push("Credits reset every month and do not roll over. Refund: within 7 days and 10 photo generations — four renders from one upload count as four.");
+    res.warnings.push("Free trial: five photo credits — five uploads, four watermarked renders each — with Kitchen, Bathroom, Outdoor and Kids Room locked, two styles, no account or card needed.");
+    res.warnings.push("Credits reset every month and do not roll over. Refund: within 7 days and 10 photo generations — four renders from one upload count as four. The trial allowance (5) and the refund limit (10 generations) are different numbers.");
     return res;
   }
 
@@ -256,13 +263,13 @@
     }
 
     if (!plan) {
-      // Above 2,000 photos only the top of the Enterprise slider is quoted in the review
+      // Above 10,000 photos the slider ends; the review quotes the top step only
       res.ok = true;
       res.quote = true;
       res.plan = t.plans[t.plans.length - 1];
-      res.planLabel = "Enterprise, slider above 2,000 photos";
+      res.planLabel = "Enterprise, above the 10,000-photo step";
       res.monthly = null;
-      res.notes.push("Enterprise slides from 150 to 10,000 photos a month. Above 2,000 photos the price is on the vendor's slider; the top end, 10,000 photos, is $3,999/mo yearly ($0.40 a photo) or $4,199 month to month.");
+      res.notes.push("Enterprise slides from 150 to 10,000 photos a month, and 10,000 photos is the top step ($3,999/mo yearly, $4,199 month to month). Above that, ask the vendor for a quote.");
     } else {
       res.ok = true;
       res.plan = plan;
@@ -274,7 +281,7 @@
       res.used = input.photos;
       res.unitLabel = "photos (1 credit per upload)";
       if (plan.units > 150) {
-        res.notes.push("Enterprise is a slider from 150 to 10,000 photos, and the slider sets the step: any month just over the last step pays for the whole next one. The steps we read on 7 December 2026 are 500 photos at $229/mo yearly ($249 monthly), 1,000 at $439 ($499), 2,000 at $879 ($979), 5,000 at $1,999 ($2,299) and 7,500 at $2,999 ($3,299); 10,000 is $3,999/mo yearly ($4,199 monthly).");
+        res.notes.push("Enterprise is a slider from 150 to 10,000 photos, and the slider sets the step: any month just over the last step pays for the whole next one. The steps, re-read on 10 December 2026: 500 photos at $229/mo yearly ($249 monthly), 1,000 at $439 ($499), 2,000 at $879 ($979), 5,000 at $1,999 ($2,299), 7,500 at $2,999 ($3,299); 10,000 is $3,999/mo yearly ($4,199 monthly).");
       }
       if (input.billing === "yearly") {
         res.notes.push("Yearly billing is " + money(plan.y) + "/mo, " + money(plan.y * 12) + " paid up front. Month to month, the same plan is " + money(plan.m) + ".");
@@ -294,9 +301,9 @@
       res.warnings.push("Furniture removal is on the paid plans, but a second removal of the same room is another upload and another credit.");
     }
     if (input.room === "kitchen") {
-      res.warnings.push("Free demo: only Bedroom and Living room are open; Kitchen and four other room types say “Upgrade to unlock”. Paid plans list all room types.");
+      res.warnings.push("No free demo since 9 December 2026: the no-account upload we used on 4 December had gone, and the site now leads to “Go to my photos”, which asks for an account. Paid plans list all room types.");
     }
-    res.warnings.push("Free demo: three watermarked outputs, below paid resolution, and no download.");
+    res.warnings.push("The free no-account upload stopped between 4 and 9 December 2026: on 4 December it returned three watermarked outputs; on 9 December the guest library was empty with no upload control. The first paid month is now the test.");
     res.warnings.push("Day-to-dusk and enhancement are a separate Image Editing subscription whose price is not published.");
     res.warnings.push("Credits do not roll over and there is no overage pack. Refund: within 7 days, and void once you upload 10 or more images.");
     return res;
@@ -539,7 +546,7 @@
     num.addEventListener("change", function () {
       var v = parseInt(num.value, 10);
       if (!isFinite(v) || v < 1) v = 1;
-      if (v > 2000) v = 2000;
+      if (v > 10000) v = 10000;
       num.value = String(v);
       range.value = String(Math.min(v, parseInt(range.max, 10)));
       update();

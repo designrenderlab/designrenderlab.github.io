@@ -429,6 +429,107 @@ h4 {
   letter-spacing: 0.01em;
 }
 
+/* Who the tests are written for, and in which currency. */
+.hero-audience {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  color: var(--faint);
+  letter-spacing: 0.01em;
+}
+
+/* ---------- calculator teaser on the home page ---------- */
+.tool-teaser {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 30px 32px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.tool-teaser-text {
+  min-width: 0;
+}
+
+.tool-teaser-title {
+  font-size: clamp(22px, 2.4vw, 28px);
+  line-height: 1.2;
+  margin: 6px 0 10px;
+}
+
+.tool-teaser-text p:not(.card-kicker) {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.tool-teaser-cta {
+  flex: none;
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+
+.tool-teaser-cta .card-meta {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .tool-teaser {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px 22px;
+  }
+}
+
+/* ---------- jump links at the top of a long article ---------- */
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin: 0 0 26px;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.jump-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--faint);
+  margin-right: 2px;
+}
+
+.jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--wash-2);
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.jump a:hover,
+.jump a:focus-visible {
+  border-color: var(--emerald);
+  color: var(--emerald-dark);
+  background: var(--emerald-soft);
+}
+
 /* ---------- cards ---------- */
 .card {
   background: var(--paper);

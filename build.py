@@ -35,6 +35,10 @@ SITE_URL = os.environ.get("SITE_URL", "https://designrenderlab.github.io").rstri
 AUTHOR = "Mike Hwang"
 EMAIL = "sis00337@gmail.com"
 TAGLINE = "Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build."
+# Who the tests are written for, and the currency they are priced in. Shown on
+# the home page and on About, because a US listing price and an MLS rule only
+# mean something to a reader working in that market.
+AUDIENCE_NOTE = "Written for US &amp; Canadian stagers and design-build teams · All prices in USD"
 DEFAULT_OG = "og-default.png"
 CALCULATOR_OG = "calc-staging-cost-og.jpg"
 GA4_MEASUREMENT_ID = "G-0VMTD618ZX"
@@ -52,7 +56,7 @@ COUNTER_TOTAL_KEY = "total-visits"
 # counter called a third-party server on every page. GA4 already has the visits.
 # Set True to bring the footer badge and its script back.
 SHOW_VISIT_COUNTER = False
-STYLE_VERSION = "2026-12-10b"
+STYLE_VERSION = "2026-12-10c"
 # Content-Security-Policy. GitHub Pages cannot set response headers, so it is sent
 # as a <meta http-equiv> tag in every page's <head> instead.
 CSP = "; ".join([
@@ -90,6 +94,17 @@ UPCOMING = [
 ]
 
 
+# The five sections a reader of a long test looks for first, matched on the
+# article's own h2 text to build the jump list at the top of the page.
+JUMP_GROUPS = [
+    ("Short answer", ("short answer", "quick answer")),
+    ("Pricing", ("pricing", "cost per photo", "what a photo costs", "$19 plan")),
+    ("Test", ("our test", "what one upload", "our own renders")),
+    ("FAQ", ("faq",)),
+    ("Verdict", ("verdict",)),
+]
+
+
 # --------------------------------------------------------------------------- #
 # helpers
 # --------------------------------------------------------------------------- #
@@ -115,22 +130,53 @@ def fmt_date(iso: str) -> str:
     return f"{d.day} {d.strftime('%B')} {d.year}"
 
 
+def latest_cta(post: dict | None) -> str:
+    """What the hero button promises, in the words of the post's own category —
+    the newest post is a guide as often as a comparison."""
+    if not post:
+        return "Read the tests →"
+    noun = {
+        "Guides": "guide",
+        "Reviews": "review",
+        "Pricing": "pricing test",
+        "Comparisons": "comparison",
+    }.get(post.get("category", ""), "test")
+    return f"Read the latest {noun} →"
+
+
+def prices_label(post: dict) -> str:
+    """The date the prices in a post were last read on the vendor's page.
+
+    A post is often edited later (a new section, a corrected number) without
+    every price being re-read, so the article's update date and its price-check
+    date are shown separately instead of one date standing for both. A post may
+    give prices_checked_label instead of a single date when its prices were read
+    from different vendors on different days."""
+    if post.get("prices_checked_label"):
+        return post["prices_checked_label"]
+    return fmt_date(post.get("prices_checked") or post.get("last_checked") or post["publish_date"])
+
+
 def rel(depth: int, path: str = "") -> str:
     return "../" * depth + path
 
 
 def email_link(depth: int, keep_text: str | None = None) -> str:
-    """The contact address as a link that never puts the address in the HTML.
+    """The contact address as a link that never puts a working address in the HTML.
 
     The user and domain parts are written backwards in data attributes and
-    assets/js/main.js turns the link into a mailto: showing the address. Without
-    JavaScript it is a plain link to the contact page. keep_text keeps the
-    link's own words instead of swapping in the address."""
+    assets/js/main.js turns the link into a mailto: showing the address. The
+    link's own text is written as "user at domain", which a reader can retype
+    even when JavaScript never runs or the mail link does not open, while a
+    scraper looking for an address does not find one. keep_text puts a label in
+    front of the address ("Email us (user at domain)")."""
     user, _, domain = EMAIL.partition("@")
-    keep = ' data-keep-text=""' if keep_text else ""
+    readable = f"{user} at {domain}"
+    label = f"{keep_text} ({readable})" if keep_text else readable
     return (
-        f'<a class="js-email" data-u="{attr(user[::-1])}" data-d="{attr(domain[::-1])}"{keep} '
-        f'href="{attr(rel(depth, "contact.html"))}">{esc(keep_text or "Email us")}</a>'
+        f'<a class="js-email" data-u="{attr(user[::-1])}" data-d="{attr(domain[::-1])}"'
+        f' data-label="{attr(keep_text or "")}" href="{attr(rel(depth, "contact.html"))}">'
+        f'{esc(label)}</a>'
     )
 
 
@@ -835,7 +881,7 @@ def card(post: dict, depth: int, big: bool = False) -> str:
     <p class="card-kicker">{esc(post.get('category', 'Test'))} <span>·</span> {post['read']} min read</p>
     <{hx} class="card-title"><a href="{attr(rel(depth, f"posts/{post['slug']}/"))}">{esc(post['title'])}</a></{hx}>
     <p class="card-desc">{esc(post.get('excerpt', post.get('meta_description', '')))}</p>
-    <p class="card-meta">Checked {fmt_date(post.get('last_checked', post['publish_date']))}</p>
+    <p class="card-meta">Updated {fmt_date(post.get('last_checked', post['publish_date']))} <span>·</span> Prices checked {prices_label(post)}</p>
   </div>
 </article>"""
 
@@ -886,6 +932,29 @@ def build_home(posts: list[dict]) -> str:
             + "</div>"
         )
 
+    tools_section = f"""<section class="section section-tint" id="tools">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Tool</p>
+        <h2 class="section-title">Price the month before you pick a plan</h2>
+      </div>
+      <a class="section-link" href="{attr(rel(depth, CALCULATOR_PATH + '/'))}">Open the calculator →</a>
+    </div>
+    <div class="tool-teaser">
+      <div class="tool-teaser-text">
+        <p class="card-kicker">Free · no sign-up · runs in the browser</p>
+        <h3 class="tool-teaser-title">AI virtual staging cost calculator</h3>
+        <p>Enter the photos you stage a month, the rooms and what you need done. It picks the smallest plan that fits on Collov AI and Virtual Staging AI, prices it per photo, and flags the free tiers and entry plans that stop you.</p>
+      </div>
+      <div class="tool-teaser-cta">
+        <a class="btn" href="{attr(rel(depth, CALCULATOR_PATH + '/'))}">Price a month →</a>
+        <p class="card-meta">Prices checked {fmt_date(CALCULATOR_CHECKED)}</p>
+      </div>
+    </div>
+  </div>
+</section>"""
+
     latest_section = f"""<section class="section" id="latest">
   <div class="wrap">
     <div class="section-head">
@@ -907,16 +976,19 @@ def build_home(posts: list[dict]) -> str:
       <h1>We test the render the way a <em>cabinet shop</em> would.</h1>
       <p class="hero-lede">AI staging and interior design tools all produce a pretty room. The question that decides a subscription is whether the room survives the client meeting, the listing deadline and the cabinet order. That is what we measure — with the vendor's own prices, terms and dates on the table.</p>
       <div class="cta-row">
-        <a class="btn" href="{attr(rel(depth, 'posts/' + lead['slug'] + '/')) if lead else '#'}">Read the {('latest comparison' if lead else 'tests')} →</a>
-        <a class="btn btn-ghost" href="{attr(rel(depth, 'about.html'))}">How we test</a>
+        <a class="btn" href="{attr(rel(depth, 'posts/' + lead['slug'] + '/')) if lead else '#'}">{latest_cta(lead)}</a>
+        <a class="btn btn-ghost" href="{attr(rel(depth, CALCULATOR_PATH + '/'))}">Price a month of staging →</a>
       </div>
-      <p class="hero-meta">Prices read from vendor pages · Last check {fmt_date(lead['last_checked']) if lead else fmt_date(BUILT.isoformat())} · No paid placement</p>
+      <p class="hero-meta">Prices read from vendor pages · Prices checked {prices_label(lead) if lead else fmt_date(BUILT.isoformat())} · No paid placement</p>
+      <p class="hero-audience">{AUDIENCE_NOTE}</p>
     </div>
     <div class="hero-aside">
       {featured}
     </div>
   </div>
 </section>
+
+{tools_section}
 
 {latest_section}
 
@@ -999,7 +1071,7 @@ def build_posts_index(posts: list[dict]) -> str:
     <p class="card-kicker">{esc(p.get('category', 'Test'))} <span>·</span> {p['read']} min read</p>
     <h2 class="archive-title"><a href="{attr(p['slug'] + '/')}">{esc(p['title'])}</a></h2>
     <p class="card-desc">{esc(p.get('excerpt', ''))}</p>
-    <p class="card-meta">Published {fmt_date(p['publish_date'])} · Checked {fmt_date(p['last_checked'])}</p>
+    <p class="card-meta">Published {fmt_date(p['publish_date'])} · Updated {fmt_date(p.get('last_checked', p['publish_date']))} · Prices checked {prices_label(p)}</p>
   </div>
 </li>"""
         for p in posts
@@ -1086,6 +1158,26 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
 
     faq_html = ""
 
+    # Jump links at the top of a long article: the sections a reader arrives
+    # wanting first, found by their headings rather than typed in by hand, so a
+    # renamed section cannot leave a dead link. Rendered only when at least
+    # three of them exist, and as ordinary anchors (the CSP allows no scripts).
+    jump_html = ""
+    found = []
+    for label, needles in JUMP_GROUPS:
+        for level, hid, text in toc:
+            low = text.lower()
+            if level == 2 and any(n in low for n in needles) and all(hid != h for _, h, _ in found):
+                found.append((label, hid, text))
+                break
+    if len(found) >= 3:
+        jump_html = (
+            '<nav class="jump" aria-label="Jump to a section">\n'
+            '  <span class="jump-label">Jump to</span>\n'
+            + "".join(f'  <a href="#{hid}">{esc(label)}</a>\n' for label, hid, _ in found)
+            + "</nav>"
+        )
+
     # Related posts are generated from the posts that actually exist on this
     # build, so a link here can never point at a page that was never written.
     others = [p for p in (others or []) if p.get("slug") != slug]
@@ -1095,7 +1187,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         '  <h2 class="related-title">More tests</h2>\n  <ul class="related-list">\n'
         + "".join(
             f'    <li><a href="{attr(rel(depth, "posts/" + p["slug"] + "/"))}">{esc(p["title"])}</a>'
-            f'<span class="related-meta">{esc(p.get("category", "Test"))} · checked {fmt_date(p.get("last_checked", p["publish_date"]))}</span></li>\n'
+            f'<span class="related-meta">{esc(p.get("category", "Test"))} · prices checked {esc(prices_label(p))}</span></li>\n'
             for p in related
         )
         + "  </ul>\n</nav>"
@@ -1197,12 +1289,16 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         <span class="meta-dot" aria-hidden="true">·</span>
         <time datetime="{post['publish_date']}">Published {fmt_date(post['publish_date'])}</time>
         <span class="meta-dot" aria-hidden="true">·</span>
-        <span class="meta-check">Prices checked {fmt_date(post['last_checked'])}</span>
+        <time datetime="{post.get('last_checked', post['publish_date'])}">Updated {fmt_date(post.get('last_checked', post['publish_date']))}</time>
+        <span class="meta-dot" aria-hidden="true">·</span>
+        <span class="meta-check">Prices checked {prices_label(post)}</span>
         <span class="meta-dot" aria-hidden="true">·</span>
         <span>{rt} min read</span>
         <a class="disclosure-chip" href="{attr(rel(depth, 'affiliate-disclosure.html'))}">Affiliate links</a>
       </div>
     </header>
+
+    {jump_html}
 
     <figure class="article-hero">
       {picture(rel(depth, 'assets/images/' + thumb), post.get('thumb_alt', 'Interior render used as the illustration for this comparison'), HERO_ATTRS)}
@@ -1289,13 +1385,13 @@ def build_page(meta: dict, body_md: str) -> str:
 CALCULATOR_PATH = "tools/staging-cost-calculator"
 # The newest "checked" date among the reviews the calculator's prices come from.
 # Re-check the reviews, update assets/js/staging-calculator.js, then move this.
-CALCULATOR_CHECKED = "2026-12-07"
+CALCULATOR_CHECKED = "2026-12-10"
 
 CALCULATOR_METHOD_MD = """## How the numbers are worked out
 
 Every price and credit rule comes from our own reviews, which quote each vendor's pricing page, FAQ and terms on the date shown. Prices are in USD and exclude tax. Nothing here is an estimate of a price a vendor has not published: where a number is not public, the calculator says so instead of guessing.
 
-### Collov AI — checked 7 December 2026
+### Collov AI — checked 10 December 2026
 
 | Plan | Yearly billing | Month to month | Photo credits/month | Per credit (yearly) |
 |---|---|---|---|---|
@@ -1305,11 +1401,11 @@ Every price and credit rule comes from our own reviews, which quote each vendor'
 | Enterprise | $127/mo | $170 | 526 | $0.24 |
 
 - **One credit = one uploaded photo.** It returns four renders, and re-running the same photo in another style is free.
-- **Multi-angle and finish changes start on Advanced.** AI multi-angle is 3 credits per image on the pricing page and 20 (three-image minimum) in the terms; the calculator uses 3 and shows the 20-credit case as a warning.
+- **Multi-angle is two products, not one price.** **AI multi-angle** (instant, Advanced and above) is **3 credits per image** on the pricing table. **Human-assisted multi-angle** (Premium and above, delivered by Collov's team in about 3 business days) is **20 credits per image with a 3-image minimum** — the only multi-angle price the terms name. A three-angle set is 9 credits on the AI feature or 60 on the human one.
 - **Extra photos above the plan** are sold only on Enterprise: $0.24 each yearly, $0.32 monthly.
-- **Free trial:** no card, watermarked, Kitchen and Bathroom locked.
+- **Free trial:** no account and no card, **5 free photo credits** — one upload and four renders each, so up to 20 watermarked images — with Kitchen, Bathroom, Outdoor and Kids Room locked.
 
-### Virtual Staging AI — checked 7 December 2026
+### Virtual Staging AI — checked 10 December 2026
 
 | Plan | Yearly billing | Month to month | Photos/month | Per photo (yearly) |
 |---|---|---|---|---|
@@ -1320,11 +1416,14 @@ Every price and credit rule comes from our own reviews, which quote each vendor'
 | Enterprise, 500 photos | $229/mo | $249 | 500 | $0.46 |
 | Enterprise, 1,000 photos | $439/mo | $499 | 1,000 | $0.44 |
 | Enterprise, 2,000 photos | $879/mo | $979 | 2,000 | $0.44 |
+| Enterprise, 5,000 photos | $1,999/mo | $2,299 | 5,000 | $0.40 |
+| Enterprise, 7,500 photos | $2,999/mo | $3,299 | 7,500 | $0.40 |
+| Enterprise, 10,000 photos | $3,999/mo | $4,199 | 10,000 | $0.40 |
 
 - **One credit = one upload**, with several renders back. A second angle of the same room is a second upload.
 - **No finish editing and no multi-angle plan feature**, so the calculator marks it "not available" for that option.
-- **Above 150 photos** Enterprise uses a slider up to 10,000 photos. The four plan cards were first read on 4 December 2026; the slider steps were read on 7 December 2026: 500 photos at $229/mo yearly, 1,000 at $439, 2,000 at $879, and the 10,000 end at $3,999/mo yearly ($0.40 a photo) or $4,199 month to month. The slider sets a step, not a per-photo add-on, so the calculator prices 151–500 photos at the 500 step, 501–1,000 at 1,000, and 1,001–2,000 at 2,000.
-- **Free demo:** watermarked, no download, Bedroom and Living room only.
+- **Above 150 photos** Enterprise uses a slider up to 10,000 photos. The four plan cards were first read on 4 December 2026; the slider steps were read on 7 December 2026 and re-read on 10 December 2026: 500 photos at $229/mo yearly, 1,000 at $439, 2,000 at $879, 5,000 at $1,999, 7,500 at $2,999, and the 10,000 end at $3,999/mo yearly ($0.40 a photo) or $4,199 month to month. The slider sets a step, not a per-photo add-on, so the calculator prices 151–500 photos at the 500 step, 501–1,000 at 1,000, 1,001–2,000 at 2,000, 2,001–5,000 at 5,000, 5,001–7,500 at 7,500 and 7,501–10,000 at 10,000.
+- **Free demo: none since 9 December 2026.** The no-account upload that returned three watermarked renders on 4 December had gone by 9 December — the guest library showed 0 photos and no upload control, and the homepage now only leads to "Go to my photos", which asks for an account. Buttons, plan prices and the slider above were re-read on 10 December 2026.
 
 ### What "subscription" and "credits" mean here
 
@@ -1390,7 +1489,7 @@ def build_calculator() -> str:
     <p class="kicker">Tool</p>
     <h1>AI virtual staging cost calculator</h1>
     <p class="page-lede">Tell it how many photos you stage a month, which rooms and what you need done. It picks the smallest plan that fits on each tool, prices it per photo, and flags where a free tier or entry plan stops you.</p>
-    <p class="page-updated">Prices checked 7 December 2026 (Collov AI, and Virtual Staging AI including its Enterprise slider steps), from our own reviews</p>
+    <p class="page-updated">Prices checked 10 December 2026 (Collov AI, and Virtual Staging AI including its Enterprise slider steps), from our own reviews</p>
   </div>
 </section>
 <section class="section section-calc">
@@ -1401,9 +1500,9 @@ def build_calculator() -> str:
           <legend>Photos you stage a month</legend>
           <div class="calc-photos">
             <input type="range" id="calc-photos" min="1" max="300" step="1" value="20" aria-label="Photos per month (slider)">
-            <input type="number" id="calc-photos-num" min="1" max="2000" step="1" value="20" inputmode="numeric" aria-label="Photos per month">
+            <input type="number" id="calc-photos-num" min="1" max="10000" step="1" value="20" inputmode="numeric" aria-label="Photos per month">
           </div>
-          <p class="calc-help">Count every upload: second angles and re-runs after removing furniture are separate photos. Slider up to 300; type up to 2,000.</p>
+          <p class="calc-help">Count every upload: second angles and re-runs after removing furniture are separate photos. Slider up to 300; type up to 10,000.</p>
         </fieldset>
         <fieldset class="calc-field">
           <legend>Room type</legend>

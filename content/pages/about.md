@@ -2,9 +2,15 @@
 title: "About DesignRenderLab"
 slug: about
 description: "Who writes DesignRenderLab, how the tests are run, and the one question every review here has to answer: will this survive the build?"
-updated: 2026-12-08
+updated: 2026-12-10
 lede: "An independent test bench for the software that interior designers, home stagers, cabinet shops and design-build firms use to show clients what a room will look like."
 ---
+
+## Who this is written for
+
+**Written for US & Canadian stagers and design-build teams · All prices in USD.** The law, MLS rules and listing workflow on these pages are American and Canadian ones, and every price is the vendor's US dollar price, excluding tax.
+
+One exception, stated rather than hidden: **HomeDesignsAI** localises by country, so a session it reads as Korean shows its plans in won (₩25,900–₩34,900 a month) instead of the $22 / $29 / $37 monthly cards. The won figures are its local pricing, not a different product; the dollar figures quoted in our tests are the ones its US-facing cards print.
 
 ## The question we start from
 
@@ -39,7 +45,7 @@ There is no shortage of articles telling you which AI staging tool produces the 
 
 ## How the site is funded
 
-DesignRenderLab is reader-supported through affiliate commissions: when you subscribe to a tool through a link on this site, the vendor may pay us a percentage of the first year, at no extra cost to you. That is the whole revenue model. There are no sponsored posts, no paid rankings, and no ads at the time of writing.
+DesignRenderLab is reader-supported through affiliate commissions: when you subscribe to a tool through a link on this site, the vendor may pay us a percentage of the first year, at no extra cost to you. At the time of writing we hold affiliate links for **Collov AI (20%), Virtual Staging AI (30%), HomeDesignsAI and Foyr Neo**; applications to **REimagineHome** and **Coohom** are pending, and no link to either is used until they are approved. That is the whole revenue model. There are no sponsored posts, no paid rankings, and no ads at the time of writing. [How the disclosure works →](/affiliate-disclosure.html)
 
 ## Corrections
 

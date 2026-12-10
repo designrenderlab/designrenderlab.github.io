@@ -5,6 +5,7 @@ slug: virtual-staging-disclosure-ab-723
 meta_description: "Since 1 Jan 2026, California listings must label digitally altered photos and link the originals. What counts, what is exempt, and how staging tools help."
 publish_date: 2026-12-10
 last_checked: 2026-12-10
+prices_checked: 2026-12-10
 category: Guides
 tags: [virtual staging disclosure, ab 723, california listing photos, mls virtual staging rules, virtually staged label]
 thumb: b2-vsai-before-after-thumb.jpg
