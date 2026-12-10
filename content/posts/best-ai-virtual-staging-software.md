@@ -162,6 +162,8 @@ It is a conversation, not a slider: reference images, edits that build on the la
 
 Where it loses to Collov: one credit buys one design, not four, and free files are watermarked and need an account before download. Refunds: 7 days, under 10 credits, subscription cancelled. Two price lists disagree on the same page: its title and description advertise "$14–$99/mo", while the plan data behind the cards gives Essential **$19**, Pro **$36**, Advanced **$59** and Agency **$119** a month, and it quotes Pro at $0.19 a credit where the in-app screen says $0.18. We use the plan data ($19–$119) and asked the vendor on 10 December 2026 whether $14–$99 is the annual-billing rate.
 
+[Our full REimagineHome review](/posts/reimaginehome-review/) covers the plans, refunds and what we could not verify.
+
 **For a stager:** the right first free test for any listing with a window, a firebox or a finish that must not be invented — and the better subscription when the room has to look like itself. Pro at $36 is the first tier worth sending; $1.08 a listing at six photos.
 
 ## HomeDesignsAI — the widest toolkit, and staging only on Expert
