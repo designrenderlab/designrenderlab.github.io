@@ -6,15 +6,24 @@
     <description>Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build.</description>
     <language>en</language>
     <atom:link href="https://designrenderlab.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 12:59:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:16:20 +0000</lastBuildDate>
     <item>
-      <title>Virtual staging and California&#x27;s AB 723: what to label, what to link, and what our test renders would have needed</title>
+      <title>REimagineHome review (2026–27): the staging tool that left the room alone</title>
+      <link>https://designrenderlab.github.io/posts/reimaginehome-review/</link>
+      <guid isPermaLink="true">https://designrenderlab.github.io/posts/reimaginehome-review/</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <category>Reviews</category>
+      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b6-reimagine-thumb.jpg&quot; alt=&quot;An empty orange-walled living room with a hallway window and brick fireplace, beside REimagineHome&amp;#x27;s free staged design of the same room with the window&quot; width=&quot;1200&quot; height=&quot;630&quot;&gt;&lt;/p&gt;&lt;p&gt;Five free designs, no account, no card, and the same engine as the paid plans. On a real listing photo it kept the orange wall, the hallway window and the fireplace that Collov repainted. The catch is the unit: one credit buys one design, and the $19 plan is the legacy tool.&lt;/p&gt;</description>
+      <media:content url="https://designrenderlab.github.io/assets/images/b6-reimagine-thumb.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    </item>
+    <item>
+      <title>Virtual staging under California AB 723: label it, link the original</title>
       <link>https://designrenderlab.github.io/posts/virtual-staging-disclosure-ab-723/</link>
       <guid isPermaLink="true">https://designrenderlab.github.io/posts/virtual-staging-disclosure-ab-723/</guid>
       <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
       <category>Guides</category>
-      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg&quot; alt=&quot;The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right: the pair AB 723 expects a buyer to be able to&quot; width=&quot;1200&quot; height=&quot;675&quot;&gt;&lt;/p&gt;&lt;p&gt;California now requires a label on every digitally altered listing photo and a public link to the original. Furniture counts, a repainted wall counts, a new view out of the window counts. Brightness and white balance do not. Here is the line, with our own test renders sorted on each side of it.&lt;/p&gt;</description>
-      <media:content url="https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b5-ab723-thumb.jpg&quot; alt=&quot;An empty living room tagged Unaltered original beside the same room virtually staged, with a Virtually staged label and a QR code that opens the original photo.&quot; width=&quot;1200&quot; height=&quot;630&quot;&gt;&lt;/p&gt;&lt;p&gt;California now requires a label on every digitally altered listing photo and a public link to the original. Furniture counts, a repainted wall counts, a new view out of the window counts. Brightness and white balance do not. Here is the line, with our own test renders sorted on each side of it.&lt;/p&gt;</description>
+      <media:content url="https://designrenderlab.github.io/assets/images/b5-ab723-thumb.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     </item>
     <item>
       <title>Best AI virtual staging software for stagers (2026–27): 6 tools on one listing</title>

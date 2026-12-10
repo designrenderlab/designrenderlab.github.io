@@ -1,5 +1,5 @@
 ---
-title: "Virtual staging and California's AB 723: what to label, what to link, and what our test renders would have needed"
+title: "Virtual staging under California AB 723: label it, link the original"
 seo_title: "Virtual staging disclosure under California AB 723"
 slug: virtual-staging-disclosure-ab-723
 meta_description: "Since 1 Jan 2026, California listings must label digitally altered photos and link the originals. What counts, what is exempt, and how staging tools help."
@@ -8,9 +8,9 @@ last_checked: 2026-12-10
 prices_checked: 2026-12-10
 category: Guides
 tags: [virtual staging disclosure, ab 723, california listing photos, mls virtual staging rules, virtually staged label]
-thumb: b2-vsai-before-after-thumb.jpg
-thumb_alt: "The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right: the pair AB 723 expects a buyer to be able to see."
-thumb_caption: "An unaltered original and a virtually staged render of the same room. Under California's AB 723 the right-hand image needs a label beside it and a link to the left-hand one."
+thumb: b5-ab723-thumb.jpg
+thumb_alt: "An empty living room tagged Unaltered original beside the same room virtually staged, with a Virtually staged label and a QR code that opens the original photo."
+thumb_caption: "What AB 723 asks for, on one image: the staged render carries a Virtually staged label, and the QR code opens the unaltered original. Scan it; it works. The render is a Virtual Staging AI free-demo output from 4 December 2026."
 excerpt: "California now requires a label on every digitally altered listing photo and a public link to the original. Furniture counts, a repainted wall counts, a new view out of the window counts. Brightness and white balance do not. Here is the line, with our own test renders sorted on each side of it."
 end_kicker: Before your next listing
 end_title: "Keep the original next to the render"
@@ -62,6 +62,8 @@ The law asks for three things, and none of them is a watermark in the corner of 
 1. **A statement that the image was altered.** "Virtually staged" or "Digitally altered" is the common wording. It must be reasonably conspicuous.
 2. **Placed on or adjacent to the image.** A line in the remarks field three scrolls down is not adjacent. A caption, an overlay, or a label in the photo itself is.
 3. **A way to reach the original.** A link to a publicly accessible page, a URL, or a QR code, with a statement that the unaltered images are there. If you run the website showing the ad, the unaltered versions go on that site.
+
+The image at the top of this page is a working example: the label sits on the render, and the QR code opens the [unaltered original](/assets/images/b5-ab723-original.jpg).
 
 CRMLS adopted a new **Rule 11.5.2** to match the law and asks members to put the unaltered photo next to the enhanced one in the listing itself. The simplest workflow that satisfies all three readings is the same one we recommend for testing a tool: **keep the original beside the render.**
 
