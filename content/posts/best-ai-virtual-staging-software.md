@@ -222,6 +222,8 @@ So put the render and the original side by side at 100% and count: cabinet doors
 
 A **collaborative** budget (client presentations, a room that must look like itself) belongs with REimagineHome; a **production** one with Collov or Virtual Staging AI.
 
+If the firm also needs measured floor plans, elevations or a construction drawing set, that is design software rather than staging: [Coohom vs Foyr Neo](/posts/coohom-vs-foyr-neo/) prices it for a five-person team.
+
 ## FAQ
 
 :::faq

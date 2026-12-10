@@ -139,7 +139,7 @@ Ten credits is ten designs. If you run your test on the paid plan, you will pass
 | A team or brokerage staging 50+ listings a month | **Advanced or Agency** | $0.13 to $0.15 a design |
 | Someone who wants several options per photo for the price of one | **Collov AI, $19** | Four renders per credit ([our review](/posts/collov-ai-review/)) |
 
-We would not buy Essential. It is the one plan that does not include the engine the free tier shows you.
+We would not buy Essential. It is the one plan that does not include the engine the free tier shows you. A design-build firm that needs drawings as well as pictures should read [Coohom vs Foyr Neo](/posts/coohom-vs-foyr-neo/) first.
 
 ## FAQ
 
