@@ -22,7 +22,7 @@ end_cta2_label: "Coohom pricing →"
 end_cta2_url: https://www.coohom.com/pricing
 ---
 
-*Plans, prices, seat counts and refund terms were read from Coohom's and Foyr's own pages on 11 December 2026, in USD, from a browser in Korea. Where a vendor page contradicts itself, both numbers are on this page with the date. Foyr's 14-day trial was opened and run on the same afternoon; Coohom's editor was not, and "What we did, and what we did not" says exactly what that leaves unverified.*
+*Plans, prices, seat counts and refund terms were read from Coohom's and Foyr's own pages on 11 December 2026, in USD, from a browser in Korea. Where a vendor page contradicts itself, both numbers are on this page with the date. Foyr's 14-day trial was opened and run the same morning; Coohom's editor was not, and "What we could not verify" says exactly what that leaves open.*
 
 *Affiliate note: we are in Foyr's affiliate programme, so a link to Foyr on this page may earn us a commission at no extra cost to you. Coohom's affiliate application is still under review, so its links are plain. Neither arrangement decides the recommendation below.*
 
