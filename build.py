@@ -56,7 +56,7 @@ COUNTER_TOTAL_KEY = "total-visits"
 # counter called a third-party server on every page. GA4 already has the visits.
 # Set True to bring the footer badge and its script back.
 SHOW_VISIT_COUNTER = False
-STYLE_VERSION = "2026-12-10d"
+STYLE_VERSION = "2026-12-10e"
 # Content-Security-Policy. GitHub Pages cannot set response headers, so it is sent
 # as a <meta http-equiv> tag in every page's <head> instead.
 CSP = "; ".join([
