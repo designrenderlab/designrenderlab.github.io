@@ -416,7 +416,13 @@ def render_table(rows: list[str], depth: int) -> str:
         for i, c in enumerate(cells(r)):
             label = re.sub(r"<[^>]+>", "", head[i]) if i < len(head) else ""
             cls = ' class="rowhead"' if i == 0 else ""
-            out.append(f'<td{style(i)}{cls} data-label="{attr(plain(label))}">{inline(c, depth)}</td>')
+            # The cell's inline content sits in one span so the mobile layout can
+            # put the label on the left and the whole value on the right; without
+            # it, every <a>, <strong> and text node became its own grid item.
+            out.append(
+                f'<td{style(i)}{cls} data-label="{attr(plain(label))}">'
+                f'<span class="cell">{inline(c, depth)}</span></td>'
+            )
         out.append("</tr>")
     out.append("</tbody></table></div></div>")
     return "".join(out)

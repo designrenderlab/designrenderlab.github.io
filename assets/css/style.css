@@ -2178,6 +2178,12 @@ td a {
     padding-top: 2px;
   }
 
+  /* The value stays one grid item, so links and bold phrases inside a cell
+     wrap as text instead of each becoming a column of its own. */
+  tbody td > .cell {
+    min-width: 0;
+  }
+
   tbody td.rowhead {
     display: block;
     background: #f8fafc;
