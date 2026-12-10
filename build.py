@@ -89,8 +89,8 @@ NAV = [
 # Hand-written: whenever a post ships, move these two forward (the routine in
 # scheduled-actions/✍️-designrenderlab-주-3회-글-작성·배포/action.md says so).
 UPCOMING = [
-    ("Coohom vs Foyr Neo, 2027", "What a five-person design-build firm should actually buy.", "11 December"),
     ("Best AI rendering software for interior designers, 2027", "4K renders on a real client room, not a vendor gallery.", "14 December"),
+    ("Interior AI pricing and review, 2027", "$49 a month against Coohom, for firms restyling rooms in volume.", "16 December"),
 ]
 
 
