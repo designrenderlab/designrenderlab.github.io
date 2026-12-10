@@ -82,7 +82,7 @@ The per-photo figure is honest arithmetic — price divided by every photo in th
 
 Run the case most agents live in. Someone buys Professional because "60 photos for $39" sounds cheap, stages 20 a month, and pays **$1.95 a photo — double** what Standard charges for exactly those 20 uploads. The extra $20 bought 40 photos that expired.
 
-If you would rather not do that arithmetic for your own month, [our staging cost calculator](/tools/staging-cost-calculator/) takes 1 to 2,000 photos, picks the smallest plan that covers them on both tools, and shows the per-photo cost and where a tier jumps.
+If you would rather not do that arithmetic for your own month, [our staging cost calculator](/tools/staging-cost-calculator/) takes 1 to 10,000 photos, picks the smallest plan that covers them on both tools, and shows the per-photo cost and where a tier jumps.
 
 :::figure /assets/images/b2-cost-per-photo-2026-12-04.png
 **Cost per uploaded photo, yearly versus monthly billing.** The gap is the prepayment discount, and it widens with the tier: $0.58 a photo at Basic, $1.58 at Professional.

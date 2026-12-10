@@ -174,7 +174,7 @@ Four jobs that finish on the Standard plan, priced at 60 credits:
 3. **A photographer staging a month of shoots.** Fifteen properties at four photos each is 60 credits exactly.
 4. **A designer preparing style options for one client.** One photo, four renders per style, unlimited styles: a meeting's worth of directions for one credit.
 
-**You pay per photograph you send, not per image you show.** If your month is measured in rooms rather than edits, $19 covers a lot of rooms. To price a specific month — 1 to 2,000 photos, yearly or monthly, with Virtual Staging AI next to it — [our staging cost calculator](/tools/staging-cost-calculator/) picks the smallest plan on each tool and shows the per-photo cost.
+**You pay per photograph you send, not per image you show.** If your month is measured in rooms rather than edits, $19 covers a lot of rooms. To price a specific month — 1 to 10,000 photos, yearly or monthly, with Virtual Staging AI next to it — [our staging cost calculator](/tools/staging-cost-calculator/) picks the smallest plan on each tool and shows the per-photo cost.
 
 ## Where $19 stops
 
@@ -218,7 +218,7 @@ Renewals are treated better than a first purchase: a monthly renewal can be refu
 Then the exclusion list, which matters more than the percentages:
 > "Refunds will not be issued under the following circumstances: … 3. Dissatisfaction based solely on subjective preferences, including style, layout, design choices, or aesthetic differences. 4. Claims that AI-generated outputs are not identical to reference images."
 
-Read item 4 against our test. A white dishwasher that comes back stainless, a mosaic band that disappears, a water dispenser that becomes a picture frame — the vendor's written position is that this is not grounds for a refund. That is what the trial is for: upload your own worst room, switch the detector off, spend the ten free images before you commit.
+Read item 4 against our test. A white dishwasher that comes back stainless, a mosaic band that disappears, a water dispenser that becomes a picture frame — the vendor's written position is that this is not grounds for a refund. That is what the trial is for: upload your own worst room, switch the detector off, spend the five free uploads before you commit.
 
 **What paying users say.** Our test is one kitchen on one morning, so it is worth reading the people who paid. Collov's Trustpilot profile, as captured on 27 October 2026, had a **TrustScore of 2.5 out of 5 from 37 reviews**: 38% five-star and 51% one-star, with almost nothing in between. The five-star reviews praise speed and realism. The one-star reviews repeat three complaints: **charges after a trial or an accidental upgrade**, **refunds refused under the usage limits**, and **renders that changed the room's layout** while using up credits. Several say they could not reach a person, and the profile shows Collov had not replied to negative reviews. Thirty-seven reviews is a small sample, and Trustpilot does not verify them, but the complaints line up with the two clauses above: the auto-renewal and refund exclusion 4. Set a calendar reminder for day six of any trial.
 
@@ -251,7 +251,7 @@ A cabinet dealer or small design-build firm is the reader this category serves w
 :::faq
 ### Is the $19 plan enough for a full-time agent?
 
-For staging, usually yes: 60 uploads is roughly ten listings at six photos, and a photo re-runs in unlimited styles for free. It stops at twilight and environmental edits, material and cabinet-finish changes, and multi-angle sets — all Advanced, at $49.
+For staging, usually yes: 60 uploads is roughly ten listings at six photos, and a photo re-runs in unlimited styles for free. It stops at twilight and environmental edits, material and cabinet-finish changes, and AI multi-angle — all Advanced, at $49; the staffed multi-angle service is Premium, $79.
 
 ### How many images do I get for one credit?
 
