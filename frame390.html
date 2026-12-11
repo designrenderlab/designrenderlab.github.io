@@ -1,0 +1,11 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>390px frame</title>
+<style>html,body{margin:0;background:#bbb}iframe{display:block;width:390px;border:0;background:#fff}</style></head>
+<body><iframe id="f" scrolling="no"></iframe>
+<script>
+var q=new URLSearchParams(location.search);
+var f=document.getElementById('f');
+f.style.height=(parseInt(q.get('h')||'20000',10))+'px';
+f.src=q.get('u');
+</script></body></html>
