@@ -435,8 +435,11 @@ def render_table(rows: list[str], depth: int) -> str:
             # The cell's inline content sits in one span so the mobile layout can
             # put the label on the left and the whole value on the right; without
             # it, every <a>, <strong> and text node became its own grid item.
+            # A no-break space typed in a header ("(4\u00a0renders)") keeps those
+            # words together in the phone label; plain() would fold it to a space.
+            mlabel = plain(label.replace("\u00a0", "\x00")).replace("\x00", "\u00a0")
             out.append(
-                f'<td{style(i)}{cls} data-label="{attr(plain(label))}">'
+                f'<td{style(i)}{cls} data-label="{attr(mlabel)}">'
                 f'<span class="cell">{inline(c, depth)}</span></td>'
             )
         out.append("</tr>")

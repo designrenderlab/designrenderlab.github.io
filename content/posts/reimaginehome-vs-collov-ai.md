@@ -78,7 +78,7 @@ mobile: /assets/images/b8-collov-rerun-2026-12-11-mobile.jpg
 **Collov's four renders from one free upload, 11 December 2026.** The same 790-pixel photo and brief as REimagineHome. Watermarks are Collov's own free-plan marks.
 :::
 
-| Fixed element | Collov, 7 Dec (render shown) | Collov, 11 Dec (4 renders) | REimagineHome (4 designs) |
+| Fixed element | Collov, 7 Dec (render shown) | Collov, 11 Dec (4 renders) | REimagineHome (4 designs) |
 |---|---|---|---|
 | Cabinets, microwave, range | kept; doors re-split | kept in 3; **render 1 removed the kitchen** | **kept in 4** |
 | Dishwasher | **redrawn** | kept in 2; **a washing machine** in 3 | **kept in 4** |
@@ -135,22 +135,22 @@ We tested staging and one edit. The rows below come from each vendor's pricing p
 
 | Feature | Collov AI | REimagineHome |
 |---|---|---|
-| Remove existing furniture | Furniture removal tool from Standard; add, edit or remove single pieces from Advanced | "Empty Your Space" and "Object Removal" listed among its tools |
-| Change walls, floors, cabinets, counters | From Advanced | "Restyle Surfaces" and "Repaint Wall" listed; by request in the chat |
-| Exteriors | Twilight, sky and rain removal, seasons, lawn and pool from Advanced | Landscaping, hardscaping, sky replacement, day to dusk and lawn listed; Essential has "basic" exterior edits |
-| Video and 3D | Listing video from Premium (5 credits per image, up to 20 images); 360° panorama and 3D tour at 20 credits each | None on the pricing page |
-| Several angles of one room | AI multi-angle from Advanced; human-assisted from Premium | Not offered |
-| Output size | "High-resolution downloads" on every paid plan | High resolution from Pro; Essential leaves it out |
-| Shoppable furniture | No | "Real Products" from Pro, at 2 credits a design |
-| Staging label for listings | One-click virtual staging disclaimer on every paid plan | No label tool listed; its terms put disclosure on you |
+| Remove furniture | From Standard | Listed ("Empty Your Space") |
+| Video, 360° and 3D tours | Video from Premium; 360° and 3D at 20 credits each | None |
+| Several angles of one room | From Advanced | Not offered |
+| Shoppable furniture | No | From Pro, 2 credits a design |
+| Staging disclaimer | One click, every paid plan | None; disclosure is on you |
+
+Both also list wall, floor and cabinet restyling and exterior edits such as sky replacement and day to dusk; on Collov those start at Advanced. Collov gives high-resolution downloads on every paid plan, REimagineHome from Pro.
 
 Commercial use is covered in the table at the top. REimagineHome's terms also let it train its AI models on your uploads, subject to the choices in its privacy policy, and both vendors' terms say outputs are not guaranteed to meet MLS or advertising rules, so the label is your job. Our [California AB 723 guide](/posts/virtual-staging-disclosure-ab-723/) covers what the label has to say.
 
 ## Pricing: the two plans worth comparing
 
 :::figure /assets/images/b8-pricing-2026-12-11.jpg
+mobile: /assets/images/b8-pricing-2026-12-11-mobile.jpg
 alt: Screenshots of both pricing pages on 11 December 2026. Collov shows Standard $27, Advanced $59, Premium $99 and Enterprise $170 a month with lower yearly prices; REimagineHome shows Essential $19, Pro $36, Advanced $59 and Agency $119 a month.
-**Both pricing pages on 11 December 2026, monthly billing.**
+**Both pricing pages on 11 December 2026, monthly billing.** The two plans worth comparing are in the table below.
 :::
 
 | Plan | Monthly | Yearly billing | Credits a month |
@@ -160,7 +160,7 @@ alt: Screenshots of both pricing pages on 11 December 2026. Collov shows Standar
 
 The other plans, month to month: Collov Advanced $59 (150 uploads), Premium $99 (263) and Enterprise $170 (526), each cheaper billed yearly; REimagineHome Essential $19 (30 designs), Advanced $59 (400) and Agency $119 (900), with no yearly option.
 
-Collov's headline "$19/month" is the yearly price; month to month, Standard is $27. REimagineHome's page title says "$14–$99/mo", which does not match its plan cards; we used the cards. Skip REimagineHome Essential: it has no chat editing, reference photos or high-resolution output.
+Collov's headline "$19/month" is the yearly price; month to month, Standard is $27. REimagineHome's page title says "$14–$99/mo", which matches an older plan list in its own January 2026 guide, not today's cards. We used the cards, and its FAQ page agrees that paid plans "start at $36/month". Skip REimagineHome Essential: it has no chat editing, reference photos or high-resolution output.
 
 For one **six-photo listing** the cost is close. On Collov Standard, six uploads cost about **$2.70** at the monthly price, and retries are free. On REimagineHome Pro, two designs a photo is about **$2.20**, but every retry and edit is another credit, so three a photo is about $3.20. Our [staging cost calculator](/tools/staging-cost-calculator/) runs the sums for your numbers.
 
@@ -235,6 +235,7 @@ REimagineHome is the one to trust with a room whose fixtures are the point: in f
 | Collov refund: 7 days, 10 images, 2 videos, 2 panoramas | [collov.ai/refund](https://collov.ai/refund), effective 4 March 2026, read 11 Dec 2026 |
 | Collov commercial ownership and MLS disclaimer | [collov.ai/terms](https://collov.ai/terms), as reported in our [Collov AI vs Virtual Staging AI](/posts/collov-ai-vs-virtual-staging-ai/) comparison, checked 10 Dec 2026 |
 | REimagineHome plans, credits, Essential exclusions, Pro features, Real Products at 2 credits, 5 free designs, page title "$14–$99/mo" | [reimaginehome.ai/pricing](https://www.reimaginehome.ai/pricing), read 11 Dec 2026 |
+| REimagineHome paid plans "start at $36/month"; the older $14 to $99 plan list | [reimaginehome.ai/faqs](https://www.reimaginehome.ai/faqs) and its [January 2026 guide](https://www.reimaginehome.ai/blogs/reimaginehome-ai-guide-1767783273), read 11 Dec 2026 |
 | REimagineHome refund: 7 days, fewer than 10 credits, cancel | [reimaginehome.ai/refund-policy](https://www.reimaginehome.ai/refund-policy), last updated 17 July 2026 |
 | REimagineHome output rights, training on uploads, MLS and disclosure duty | [reimaginehome.ai/terms-of-use](https://www.reimaginehome.ai/terms-of-use), last updated 17 July 2026, read 11 Dec 2026 |
 | REimagineHome designs, prompts, timings, reasoning notes | Our test, 11 Dec 2026, no account |
