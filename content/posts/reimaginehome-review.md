@@ -241,7 +241,7 @@ REimagineHome is the tool we would test first on any listing where the room has 
 
 Buy Pro at $36, not Essential at $19: the cheaper plan is a different, older tool, and the free test will not tell you how it behaves. Get the refund rule and commercial use confirmed in writing before the first paid listing, and label every render.
 
-**About the author.** Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He judges every tool on this site by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
+**About the author.** Mike Hwang spent two and a half years in Canada installing kitchens, custom furniture and built-in closets with a renovation team. He judges every tool on this site by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
 ## Sources
 

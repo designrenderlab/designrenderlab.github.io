@@ -22,7 +22,7 @@ Every review on this site is judged against that standard, with each claim check
 
 ## Who writes this
 
-DesignRenderLab is written by **Mike Hwang**. He spent six years in Canada, the last two and a half of them on interior and renovation crews fitting kitchens, custom cabinetry and built-ins: reading the drawing, measuring the room that was actually there, and finding out which of the two the client notices first. He holds a diploma from BCIT.
+DesignRenderLab is written by **Mike Hwang**. He spent two and a half years in Canada installing kitchens, custom furniture and built-in closets with a renovation team: reading the drawing, measuring the room that was actually there, and finding out which of the two the client notices first. He holds a diploma from BCIT.
 
 That is where the standard on this site comes from. A base cabinet is 24" deep and 36" high with the counter on. A door swing eats 32 inches of clear floor. No AI renderer knows your cabinet line, your ceiling height, or the bulkhead nobody drew. Every review here sets a vendor's published prices, credit rules, licence terms and marketing claims against that reality, because a picture nobody can build is not a picture a designer can sell.
 

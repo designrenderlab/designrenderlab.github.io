@@ -1126,8 +1126,8 @@ def build_home(posts: list[dict]) -> str:
   <div class="wrap author-band">
     <div class="author-band-text">
       <p class="kicker">Who writes this</p>
-      <h2 class="section-title">Six years in Canada, fitting the rooms these tools render.</h2>
-      <p>{esc(AUTHOR)} spent six years in Canada, the last two and a half of them on renovation crews fitting kitchens, custom cabinetry and built-ins, and holds a diploma from BCIT. Every price, licence term and claim on this site is set against what those rooms actually demand — the wall that is really there, the door swing, the 24-inch base cabinet, and the gap between a drawing and a finished room. Every review is written from the side of the transaction that has to build the picture.</p>
+      <h2 class="section-title">Two and a half years installing the rooms these tools render.</h2>
+      <p>{esc(AUTHOR)} spent two and a half years in Canada installing kitchens, custom furniture and built-in closets with a renovation team, and holds a diploma from BCIT. Every price, licence term and claim on this site is set against what those rooms actually demand — the wall that is really there, the door swing, the 24-inch base cabinet, and the gap between a drawing and a finished room. Every review is written from the side of the transaction that has to build the picture.</p>
       <a class="btn btn-ghost" href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a>
     </div>
     <div class="author-band-card">
@@ -1433,7 +1433,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
           <span class="avatar avatar-lg" aria-hidden="true">MH</span>
           <div>
             <p class="author-name">Written by {esc(AUTHOR)}</p>
-            <p class="author-bio">{esc(AUTHOR)} spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He reads each vendor's own pricing page and terms, tests what the free plans allow on real photos, says so where a test was not possible, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
+            <p class="author-bio">{esc(AUTHOR)} spent two and a half years in Canada installing kitchens, custom furniture and built-in closets with a renovation team. He reads each vendor's own pricing page and terms, tests what the free plans allow on real photos, says so where a test was not possible, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
           </div>
         </div>
         {end_html}

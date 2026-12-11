@@ -262,7 +262,7 @@ The prices are clear and the per-photo value is good: $0.65 on Professional, sev
 
 Buy it if your volume is steady and known: **Standard at $19 a month billed yearly** for a solo agent, **Professional at $39** for a small team, and yearly only after three months of uploads prove the number. If your volume is seasonal, pay month to month. And treat the render as a sales tool: the image wins the listing appointment, but the tape measure decides whether the island fits.
 
-**About the author.** Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He checks each vendor's published prices and terms against real drawing and interior fit-out standards — kitchens, millwork and built-ins included — and judges every tool here by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
+**About the author.** Mike Hwang spent two and a half years in Canada installing kitchens, custom furniture and built-in closets with a renovation team. He checks each vendor's published prices and terms against real drawing and interior fit-out standards — kitchens, millwork and built-ins included — and judges every tool here by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
 ## Sources
 

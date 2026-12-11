@@ -292,7 +292,7 @@ The caveats are specific: the trial cannot show you a kitchen, the detector defa
 Weighing Collov against REimagineHome for a kitchen? We put the same photo through both free tiers in [REimagineHome vs Collov AI](/posts/reimaginehome-vs-collov-ai/).
 :::
 
-**About the author.** Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He checks each vendor's published prices and terms against real drawing and interior fit-out standards — kitchens, millwork and built-ins included — and judges every tool here by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
+**About the author.** Mike Hwang spent two and a half years in Canada installing kitchens, custom furniture and built-in closets with a renovation team. He checks each vendor's published prices and terms against real drawing and interior fit-out standards — kitchens, millwork and built-ins included — and judges every tool here by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
 ## Sources
 
