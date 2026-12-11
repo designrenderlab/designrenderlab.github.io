@@ -130,7 +130,7 @@ That reflection sits in the window Collov later changed. With the switch on, Col
 
 :::figure /assets/images/b4-free-trial-walls-r2.jpg
 alt: Two screens from 9 December 2026. Virtual Staging AI's guest library shows All photos 0 and a Choose plan button, with no upload control. HomeDesignsAI shows the uploaded living room next to a blurred result marked One step away, Pick a plan to reveal it.
-mobile: /assets/images/b4-free-trial-walls-r4-mobile.jpg
+mobile: /assets/images/best-ai-virtual-staging-software-free-trial-walls-r8-mobile.jpg
 **Where two free tiers stopped, 9 December.** Virtual Staging AI's guest library had no upload control; HomeDesignsAI blurred the render behind "Pick a plan to reveal it".
 :::
 

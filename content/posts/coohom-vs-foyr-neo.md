@@ -211,7 +211,7 @@ On Capterra, both list email, chat and a "24/7 (Live rep)" channel, plus live on
 
 **What Coohom reviewers say.** The reviews we read, from mid-2024, praise rendering ("pretty unbeatable and quite fast") and the library. They complain about price ("Too pricy compared to competitors") and the learning load ("many features all need to be learnt").
 
-**What Foyr Neo reviewers say.** They split on learning ("easy to learn the controls" against "I spent hours on the tutorials") and on support ("Someone is always available" against "Customer service is nonexistent"). These quotes and Foyr's customer-service score come from a copy of its review page dated 20 November 2026.
+**What Foyr Neo reviewers say.** They split on learning ("easy to learn the controls" against "I spent hours on the tutorials") and on support ("Someone is always available" against "Customer service is nonexistent"). These quotes and Foyr's ease-of-use and customer-service scores come from a copy of its review page dated 20 November 2026.
 
 ## Pros and cons
 
@@ -304,7 +304,7 @@ Neither sells what the firm needs most: **a checked drawing**. That stays with t
 | Foyr refunds, cancellation, IP | [foyr.com/terms-conditions](https://foyr.com/terms-conditions/) §7, §10 |
 | Support channels, training, deployment, Foyr Neo overall rating | [Capterra: Coohom vs Foyr Neo](https://www.capterra.ca/compare/192882/204757/coohom/vs/foyr-neo), read 11 Dec 2026 |
 | Coohom ratings and review quotes | [Capterra: Coohom reviews](https://www.capterra.com/p/192882/Coohom/reviews/), copy dated 6 Dec 2026 (the Capterra compare page, read 11 Dec 2026, also gives 78) |
-| Foyr Neo customer-service score and review quotes | [Capterra: Foyr Neo reviews](https://www.capterra.com/p/204757/Foyr-Neo/reviews/), copy dated 20 Nov 2026 |
+| Foyr Neo ease-of-use and customer-service scores and review quotes | [Capterra: Foyr Neo reviews](https://www.capterra.com/p/204757/Foyr-Neo/reviews/), copy dated 20 Nov 2026 |
 | SketchUp Pro price and LayOut; SketchUp and Foyr Neo Capterra ratings | [sketchup.trimble.com/plans-and-pricing](https://sketchup.trimble.com/plans-and-pricing) and [Capterra: Foyr Neo alternatives](https://www.capterra.com/p/204757/Foyr-Neo/alternatives/), read 11 Dec 2026 |
 | Chief Architect Premier price | [chiefarchitect.com/software-subscription](https://www.chiefarchitect.com/software-subscription/), read 11 Dec 2026 |
 :::

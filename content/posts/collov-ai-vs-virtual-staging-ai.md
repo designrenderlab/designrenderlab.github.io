@@ -132,8 +132,8 @@ Only Enterprise sells extra photos: an "Optional Add-On" at **$0.24 per photo** 
 
 :::figure /assets/images/b1-collov-plans-monthly-2026-12-11-r4.jpg
 alt: Collov's pricing page with the Monthly tab selected: Standard $27, Advanced $59, Premium $99 and Enterprise $170 a month for 60, 150, 263 and 526 photo credits, each card adding "Just $19/mo", "$49", "$79" or "$127" "with yearly billing".
-mobile: /assets/images/b1-collov-plans-monthly-2026-12-11-r4-mobile.jpg
-**Collov's plan cards, Monthly tab, 11 December 2026,** with the yearly price on each card.
+mobile: /assets/images/collov-ai-vs-virtual-staging-ai-plans-monthly-phone2x-r8.jpg
+**Collov's plan cards, Monthly tab, 11 December 2026,** with the yearly price on each card. (On phones: the four card tops stacked, feature lists left out.)
 :::
 
 ### What 6, 20, 60 and 150 photos a month cost
