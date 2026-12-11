@@ -2818,9 +2818,19 @@ td a {
   }
 }
 
-/* Hero about 450px tall on wide screens, so the answer starts nearer the fold */
-@media (min-width: 1000px) {
-  .article-hero { max-width: 800px; margin-bottom: 30px; }
+/* Wide screens: line the breadcrumb, title, jump chips and hero up with the
+   article grid (236px contents column + 60px gap + 720px text = 1016px).
+   The hero stays uncropped (16:9; many heroes are labelled before/after
+   evidence) but is 640px wide, so it is 360px tall and the answer starts sooner. */
+@media (min-width: 1081px) {
+  .article > .wrap > .breadcrumb,
+  .article-head,
+  .article > .wrap > .jump,
+  .article-hero {
+    margin-left: max(0px, calc((100% - 1016px) / 2));
+  }
+  .article > .wrap > .jump { max-width: 1016px; }
+  .article-hero { max-width: 640px; margin-bottom: 34px; }
 }
 
 /* Keep text that follows a button row from touching the buttons */

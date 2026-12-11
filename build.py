@@ -1445,7 +1445,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
     {jump_html}
 
     <figure class="article-hero">
-      {picture(rel(depth, 'assets/images/' + thumb), post.get('thumb_alt', 'Interior render used as the illustration for this comparison'), HERO_ATTRS, "(max-width: 760px) 92vw, 960px")}
+      {picture(rel(depth, 'assets/images/' + thumb), post.get('thumb_alt', 'Interior render used as the illustration for this comparison'), HERO_ATTRS, "(max-width: 760px) 92vw, 640px")}
       <figcaption>{esc(post.get('thumb_caption', 'Illustration: a rendered living room and kitchen of the kind these tools are asked to stage.'))}</figcaption>
     </figure>
 
