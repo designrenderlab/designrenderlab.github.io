@@ -2776,3 +2776,62 @@ td a {
   white-space: nowrap;
   font-weight: 600;
 }
+
+/* ---------- round-2 review fixes (Dec 2026) ---------- */
+.nowrap { white-space: nowrap; }
+
+/* Small UI captures keep their own size on desktop instead of being upscaled */
+.article-figure.fig-native img { width: auto; max-width: 100%; margin: 0 auto; }
+.article-figure.fig-narrow img { max-width: 440px; margin: 0 auto; }
+.article-figure.fig-medium img { max-width: 600px; margin: 0 auto; }
+@media (max-width: 640px) {
+  .article-figure.fig-narrow img,
+  .article-figure.fig-medium img { max-width: 100%; }
+}
+
+/* Collapsible block (:::details) used for long source lists */
+.box-details { padding: 0; }
+.box-details > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.box-details > summary::-webkit-details-marker { display: none; }
+.box-details > summary::after { content: "+"; margin-left: auto; font-weight: 500; color: var(--faint); }
+.box-details[open] > summary::after { content: "\2212"; }
+.box-details > :not(summary) { margin-left: 18px; margin-right: 18px; }
+.box-details[open] { padding-bottom: 12px; }
+
+/* Bigger tap targets on touch screens (44px) */
+.jump a { min-height: 36px; padding: 7px 14px; }
+@media (pointer: coarse), (max-width: 640px) {
+  .jump a { min-height: 44px; padding: 10px 16px; font-size: 14px; }
+  .figure-full {
+    display: inline-block;
+    padding: 12px 4px;
+    margin: -12px 0;
+  }
+}
+
+/* Wide screens: line the breadcrumb, title, jump chips and hero up with the
+   article grid (236px contents column + 60px gap + 720px text = 1016px).
+   The hero stays uncropped (16:9; many heroes are labelled before/after
+   evidence) but is 640px wide, so it is 360px tall and the answer starts sooner. */
+@media (min-width: 1081px) {
+  .article > .wrap > .breadcrumb,
+  .article-head,
+  .article > .wrap > .jump,
+  .article-hero {
+    margin-left: max(0px, calc((100% - 1016px) / 2));
+  }
+  .article > .wrap > .jump { max-width: 1016px; }
+  .article-hero { max-width: 640px; margin-bottom: 34px; }
+}
+
+/* Keep text that follows a button row from touching the buttons */
+.cta-row { margin-bottom: 26px; }

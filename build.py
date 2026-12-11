@@ -299,7 +299,7 @@ def modified_date(post: dict) -> str:
     return max(str(post["publish_date"]), str(post.get("last_checked", post["publish_date"])))
 
 
-def picture(href: str, alt: str, extra: str = "") -> str:
+def picture(href: str, alt: str, extra: str = "", sizes: str = "(max-width: 760px) 92vw, 720px") -> str:
     """<img> with its real width/height, wrapped in <picture> with a WebP
     <source> when one exists. extra is raw attributes, e.g. ' loading="lazy"'."""
     size = image_size(image_name(href))
@@ -308,6 +308,13 @@ def picture(href: str, alt: str, extra: str = "") -> str:
     webp = webp_href(href)
     if not webp:
         return img
+    webp800 = webp_href(href, "-800")
+    if webp800 and size and size[0] > 1000:
+        # Phones and the 720px article column take the 800px twin; wide or
+        # dense screens take the full file.
+        srcset = f"{attr(webp800)} 800w, {attr(webp)} {size[0]}w"
+        return (f'<picture><source type="image/webp" srcset="{srcset}" '
+                f'sizes="{sizes}">{img}</picture>')
     return f'<picture><source type="image/webp" srcset="{attr(webp)}">{img}</picture>'
 
 
@@ -490,7 +497,7 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
                 src = label.strip()
                 opts = {}
                 body_lines = inner_md.split("\n")
-                while body_lines and re.match(r"^(alt|mobile):\s", body_lines[0]):
+                while body_lines and re.match(r"^(alt|mobile|size):\s", body_lines[0]):
                     k, v = body_lines.pop(0).split(":", 1)
                     opts[k] = v.strip()
                 inner_md = "\n".join(body_lines).strip()
@@ -517,11 +524,23 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
                         img_html = "<picture>" + phone + img_html[len("<picture>"):]
                     else:
                         img_html = "<picture>" + phone + img_html + "</picture>"
+                fig_cls = "article-figure"
+                d_size = image_size(image_name(raw_href))
+                if opts.get("size") in ("narrow", "medium"):
+                    # UI captures that read better below the full column width on desktop
+                    fig_cls += f" fig-{opts['size']}"
+                elif d_size and d_size[0] < 720:
+                    # never stretch a small capture past its own pixels
+                    fig_cls += " fig-native"
                 out.append(
-                    f'<figure class="article-figure"><a class="figure-zoom" href="{href}" target="_blank" '
+                    f'<figure class="{fig_cls}"><a class="figure-zoom" href="{href}" target="_blank" '
                     f'rel="noopener" title="Open the screenshot at full size">'
                     f'{img_html}</a>{cap_html}</figure>'
                 )
+            elif cls == "details":
+                # :::details <summary text>  /  markdown  /  :::  (closed by default; no script needed)
+                inner = render_md(inner_md, depth, [])
+                out.append(f'<details class="box box-details"><summary>{inline(label or "Show more", depth)}</summary>{inner}</details>')
             else:
                 inner = render_md(inner_md, depth, [])
                 lab = f'<p class="box-label">{esc(label)}</p>' if label else ""
@@ -598,6 +617,7 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
 
 
 def reading_time(md: str) -> int:
+    md = re.sub(r"^(alt|mobile):\s.*$", "", md, flags=re.M)  # figure options are not read
     words = len(re.findall(r"[A-Za-z0-9$'’]+", plain(re.sub(r"\|", " ", md))))
     return max(1, round(words / 230))
 
@@ -1118,8 +1138,8 @@ def build_home(posts: list[dict]) -> str:
   <div class="wrap author-band">
     <div class="author-band-text">
       <p class="kicker">Who writes this</p>
-      <h2 class="section-title">Six years in Canada, fitting the rooms these tools render.</h2>
-      <p>{esc(AUTHOR)} spent six years in Canada, the last two and a half of them on renovation crews fitting kitchens, custom cabinetry and built-ins, and holds a diploma from BCIT. Every price, licence term and claim on this site is set against what those rooms actually demand — the wall that is really there, the door swing, the 24-inch base cabinet, and the gap between a drawing and a finished room. Every review is written from the side of the transaction that has to build the picture.</p>
+      <h2 class="section-title">Six years in Canada, two and a half of them building these rooms.</h2>
+      <p>{esc(AUTHOR)} spent six years in Canada, two and a half of them installing kitchens, custom furniture and built-in closets with renovation crews, and holds a diploma from BCIT. Every price, licence term and claim on this site is set against what those rooms actually demand — the wall that is really there, the door swing, the 24-inch base cabinet, and the gap between a drawing and a finished room. Every review is written from the side of the transaction that has to build the picture.</p>
       <a class="btn btn-ghost" href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a>
     </div>
     <div class="author-band-card">
@@ -1233,6 +1253,9 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
     toc: list = []
     body_html = render_md(post["body"], depth, toc)
     rt = reading_time(post["body"])
+    disclosure_href = attr(rel(depth, "affiliate-disclosure.html"))
+    chip_html = (f'<a class="disclosure-chip" href="{disclosure_href}">Affiliate links</a>'
+                 if any(k in str(post) for k in AFFILIATE_PARAMS + tuple(AFFILIATE_LINK_PREFIXES)) else "")
     # Show "Updated" unless the page was last checked before it went live.
     updated_html = ""
     if str(post.get("last_checked", post["publish_date"])) >= str(post["publish_date"]):
@@ -1269,6 +1292,24 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
             if level == 2 and any(n in low for n in needles) and all(hid != h for _, h, _ in found):
                 found.append((label, hid, text))
                 break
+    # A post can point a chip at a different heading: front matter
+    # "jump_pricing: five-seats-priced-four-ways" (label lower-cased).
+    toc_ids = {h: t for _, h, t in toc}
+    for idx, (label, hid, text) in enumerate(found):
+        want = str(post.get("jump_" + label.lower().replace(" ", "_"), "")).strip()
+        if want in toc_ids:
+            found[idx] = (label, want, toc_ids[want])
+    # Or replace the chips entirely: front matter
+    # "jump: Short answer=the-short-answer; Five-step routine=the-five-step-routine"
+    if post.get("jump"):
+        custom = []
+        for part in str(post["jump"]).split(";"):
+            if "=" in part:
+                lab, want = (x.strip() for x in part.split("=", 1))
+                if want in toc_ids:
+                    custom.append((lab, want, toc_ids[want]))
+        if len(custom) >= 3:
+            found = custom
     if len(found) >= 3:
         jump_html = (
             '<nav class="jump" aria-label="Jump to a section">\n'
@@ -1279,11 +1320,16 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
 
     # Related posts are generated from the posts that actually exist on this
     # build, so a link here can never point at a page that was never written.
+    related_title = "Related reading" if post.get("category") == "Guides" else "More tests"
     others = [p for p in (others or []) if p.get("slug") != slug]
+    # Closest first: posts that share the most tags, then the newest.
+    mine = {str(t).lower() for t in post.get("tags", [])}
+    others = sorted(others, key=lambda p: (-len(mine & {str(t).lower() for t in p.get("tags", [])}),
+                                           "" if not p.get("publish_date") else -int(str(p["publish_date"]).replace("-", ""))))
     related = others[:3]
     related_html = (
-        '<nav class="related" aria-label="More tests">\n'
-        '  <h2 class="related-title">More tests</h2>\n  <ul class="related-list">\n'
+        f'<nav class="related" aria-label="{related_title}">\n'
+        f'  <h2 class="related-title">{related_title}</h2>\n  <ul class="related-list">\n'
         + "".join(
             f'    <li><a href="{attr(rel(depth, "posts/" + p["slug"] + "/"))}">{esc(p["title"])}</a>'
             f'<span class="related-meta">{esc(p.get("category", "Test"))} · prices checked {esc(prices_label(p))}</span></li>\n'
@@ -1333,8 +1379,8 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
             "@type": "BreadcrumbList",
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
-                {"@type": "ListItem", "position": 2, "name": "Tests", "item": f"{SITE_URL}/posts/"},
-                {"@type": "ListItem", "position": 3, "name": post["title"]},
+                {"@type": "ListItem", "position": 2, "name": "Articles" if post.get("category") == "Guides" else "Tests", "item": f"{SITE_URL}/posts/"},
+                {"@type": "ListItem", "position": 3, "name": post.get("category", "Test")},
             ],
         }
     )
@@ -1374,13 +1420,13 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
   <div class="wrap">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="{attr(rel(depth, 'index.html'))}">Home</a><span aria-hidden="true">/</span>
-      <a href="{attr(rel(depth, 'posts/index.html'))}">Tests</a><span aria-hidden="true">/</span>
+      <a href="{attr(rel(depth, 'posts/index.html'))}">{"Articles" if post.get("category") == "Guides" else "Tests"}</a><span aria-hidden="true">/</span>
       <span class="breadcrumb-current">{esc(post.get('category', 'Comparison'))}</span>
     </nav>
 
     <header class="article-head">
       <p class="kicker">{esc(post.get('category', 'Comparison'))}</p>
-      <h1 class="article-title">{esc(post['title'])}</h1>
+      <h1 class="article-title">{re.sub(r"(\d{4}[–-]\d{2,4})", r'<span class="nowrap">\1</span>', esc(post['title']))}</h1>
       <p class="article-standfirst">{esc(post.get('excerpt', ''))}</p>
       <div class="article-meta">
         <span class="avatar" aria-hidden="true">MH</span>
@@ -1389,17 +1435,17 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         <time datetime="{post['publish_date']}">Published {fmt_date(post['publish_date'])}</time>
 {updated_html}
         <span class="meta-dot" aria-hidden="true">·</span>
-        <span class="meta-check">Prices checked {prices_label(post)}</span>
+        <span class="meta-check">{esc(post.get("check_label", "Prices checked"))} {prices_label(post)}</span>
         <span class="meta-dot" aria-hidden="true">·</span>
         <span>{rt} min read</span>
-        <a class="disclosure-chip" href="{attr(rel(depth, 'affiliate-disclosure.html'))}">Affiliate links</a>
+        {chip_html}
       </div>
     </header>
 
     {jump_html}
 
     <figure class="article-hero">
-      {picture(rel(depth, 'assets/images/' + thumb), post.get('thumb_alt', 'Interior render used as the illustration for this comparison'), HERO_ATTRS)}
+      {picture(rel(depth, 'assets/images/' + thumb), post.get('thumb_alt', 'Interior render used as the illustration for this comparison'), HERO_ATTRS, "(max-width: 760px) 92vw, (max-width: 1080px) calc(100vw - 48px), 640px")}
       <figcaption>{esc(post.get('thumb_caption', 'Illustration: a rendered living room and kitchen of the kind these tools are asked to stage.'))}</figcaption>
     </figure>
 
@@ -1418,7 +1464,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
           <span class="avatar avatar-lg" aria-hidden="true">MH</span>
           <div>
             <p class="author-name">Written by {esc(AUTHOR)}</p>
-            <p class="author-bio">{esc(AUTHOR)} spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He reads each vendor's own pricing page and terms, runs both tools on the same photo, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
+            <p class="author-bio">{esc(AUTHOR)} spent six years in Canada, two and a half of them installing kitchens, custom furniture and built-in closets with renovation crews. He reads each vendor's own pricing page and terms, says in each post which free plans he ran and which he did not, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
           </div>
         </div>
         {end_html}
