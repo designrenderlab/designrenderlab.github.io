@@ -646,6 +646,8 @@ def head(
     used for og:title and twitter:title."""
     a = lambda p: attr(rel(depth, p))
     image = og_image if og_image.startswith("http") else f"{SITE_URL}/assets/images/{og_image}"
+    og_size = None if og_image.startswith("http") else image_size(og_image)
+    og_w, og_h = og_size or (1200, 630)
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="{attr(CSP)}">
@@ -671,8 +673,8 @@ def head(
 <meta property="og:description" content="{attr(description)}">
 <meta property="og:url" content="{attr(canonical)}">
 <meta property="og:image" content="{attr(image)}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="{og_w}">
+<meta property="og:image:height" content="{og_h}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{attr(title)}">
 <meta name="twitter:description" content="{attr(description)}">
@@ -884,8 +886,23 @@ def load_posts() -> list[dict]:
             print(f"  scheduled, not built yet: {meta['slug']} goes live {release.isoformat()}")
             continue
         posts.append(meta)
+    live = {p["slug"] for p in posts}
+    for p in posts:
+        p["body"] = resolve_live_blocks(p["body"], live)
     posts.sort(key=lambda p: p.get("publish_date", ""), reverse=True)
     return posts
+
+
+LIVE_BLOCK = re.compile(r"^:::live[ \t]+([\w-]+)[ \t]*\n(.*?)^:::[ \t]*$\n?", re.M | re.S)
+
+
+def resolve_live_blocks(body: str, live: set) -> str:
+    """`:::live <slug>` ... `:::` keeps its lines only once that post is on the site.
+
+    Lets an older post carry a link to a scheduled one: the link appears with the
+    build that releases the target (the release cron rebuilds every page), never before.
+    """
+    return LIVE_BLOCK.sub(lambda m: m.group(2) if m.group(1) in live else "", body)
 
 
 def check_upcoming(posts: list[dict]) -> None:

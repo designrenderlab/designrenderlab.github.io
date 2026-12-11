@@ -279,6 +279,10 @@ The caveats are specific rather than fatal. The trial cannot show you a kitchen.
 
 Buy it if your work is listing staging at volume and you will check every render before it leaves your desk: **Standard at $19**, monthly first, yearly once volume is proven. Move to **Advanced at $49** the first month you need a material change or a twilight exterior, and stop there unless you are selling video.
 
+:::live reimaginehome-vs-collov-ai
+Weighing Collov against REimagineHome for a kitchen? We put the same photo through both free tiers in [REimagineHome vs Collov AI](/posts/reimaginehome-vs-collov-ai/).
+:::
+
 **About the author.** Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He checks each vendor's published prices and terms against real drawing and interior fit-out standards — kitchens, millwork and built-ins included — and judges every tool here by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
 ## Sources
