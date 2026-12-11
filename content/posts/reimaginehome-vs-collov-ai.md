@@ -23,7 +23,7 @@ end_cta2_label: "Collov AI pricing →"
 end_cta2_url: https://collov.ai/pricing?via=min-soo
 ---
 
-*How we tested: on **11 December 2026** both tools got the same 790-pixel copy of one kitchen photo, REimagineHome on its free tier with no account and Collov in a new free account. Collov's first run, on 7 December from the 1,024-pixel original, is shown too. Prices, refunds and terms were read on both vendors' pages on 11 December 2026, in USD.*
+*How we tested: on **11 December 2026** both tools got the same 790-pixel copy of one kitchen photo, REimagineHome on its free tier with no account and Collov in a new free account. Prices, refunds and terms come from both vendors' own pages on the same day, in USD.*
 
 *Affiliate note: Collov links on this page are affiliate links and may earn us a commission at no extra cost to you. REimagineHome's links are plain. Neither decides the recommendation.*
 
@@ -63,7 +63,7 @@ Collov's refund policy counts generated images, and one upload makes four, so **
 
 The photo is a CC0 picture of an empty condo great room: a window wall on the left and, on the right, wood cabinets, a frosted-glass upper door, an over-range microwave, a range, a dishwasher, a backsplash with a darker tile band, and a stainless fridge with a water and ice dispenser.
 
-- **Collov:** room type Living Room, style Scandinavian, "Remove all items" switched off. Kitchen is locked on the free tier. On 7 December the trial returned four renders in about ten seconds; on 11 December the free account's one upload returned four in under a minute.
+- **Collov:** room type Living Room, style Scandinavian, "Remove all items" switched off. Kitchen is locked on the free tier. On 7 December the trial, given the 1,024-pixel original, returned four renders in about ten seconds; on 11 December the free account's one upload returned four in under a minute.
 - **REimagineHome, 11 December:** we typed *"Stage this empty room as a living room in a Scandinavian style"*, the same brief in words. Each design took 30 to 40 seconds.
 
 :::figure /assets/images/b8-kitchen-run-2026-12-11.jpg
@@ -78,13 +78,14 @@ mobile: /assets/images/b8-collov-rerun-2026-12-11-mobile.jpg
 **Collov's four renders from one free upload, 11 December 2026.** The same 790-pixel photo and brief as REimagineHome. Watermarks are Collov's own free-plan marks.
 :::
 
-| Fixed element | Collov, 7 Dec, render shown | Collov, 11 Dec, four renders | REimagineHome, four designs |
+| Fixed element | Collov, 7 Dec (render shown) | Collov, 11 Dec (4 renders) | REimagineHome (4 designs) |
 |---|---|---|---|
-| Cabinets, frosted door, microwave, range | kept; upper doors re-split. **Another render that day removed the kitchen** | kept in 3; **render 1 removed the kitchen** | **kept in 4** |
-| Dishwasher | **redrawn** | kept in 2; **a washing machine** in render 3 | **kept in 4** |
-| Fridge water and ice dispenser | **a framed picture** | kept in 2; a mirror-like panel in render 3 | **kept in 4** |
-| Faucet and dark tile band | **a different faucet and tile** | kept in render 2 only; **a kettle where the faucet was** in 3 and 4 | **kept in 4** |
-| Added unasked | stools against the cabinets, wall art | a TV wall in render 1; a pendant lamp in render 3 | a plant, canisters and a cutting board on the counter |
+| Cabinets, microwave, range | kept; doors re-split | kept in 3; **render 1 removed the kitchen** | **kept in 4** |
+| Dishwasher | **redrawn** | kept in 2; **a washing machine** in 3 | **kept in 4** |
+| Fridge dispenser | **a framed picture** | kept in 2; a mirror panel in 3 | **kept in 4** |
+| Faucet and tile band | **both changed** | kept in render 2 only; **a kettle** at the tap in 3 and 4 | **kept in 4** |
+
+Another 7 December render, not shown, also replaced the kitchen with a TV wall. Both tools added things nobody asked for: Collov stools, wall art and a pendant lamp; REimagineHome a plant, canisters and a cutting board on the counter.
 
 :::figure /assets/images/b8-kitchen-closeup-2026-12-11.jpg
 mobile: /assets/images/b8-kitchen-closeup-2026-12-11-mobile.jpg
@@ -92,7 +93,7 @@ alt: Close-up crops of the fridge door and the sink area from the original photo
 **Close up.** In each row: the original, Collov's 7 December render, REimagineHome's first design. Top: the fridge door. Bottom: the sink, faucet and tile band.
 :::
 
-REimagineHome is not untouched: it added counter props we did not ask for, and its images are redrawn, not the original pixels. But you could lift its additions off the counter, while Collov changed things an installer put there. Collov's render 2 is usable if you check all four and pick it; four renders per credit means four drafts to check, not four finished photos.
+REimagineHome is not untouched: its images are redrawn, not the original pixels. But you could lift its props off the counter, while Collov changed things an installer put there. Collov's render 2 is usable if you check all four and pick it; four renders per credit means four drafts to check, not four finished photos.
 
 ## Was it luck? Four designs and a second room
 
@@ -155,13 +156,9 @@ alt: Screenshots of both pricing pages on 11 December 2026. Collov shows Standar
 | Plan | Monthly | Yearly billing | Credits a month |
 |---|---|---|---|
 | Collov **Standard** | **$27** | $19/mo, billed $228 | 60 uploads |
-| Collov Advanced | $59 | $49/mo, billed $588 | 150 uploads |
-| Collov Premium | $99 | $79/mo, billed $948 | 263 uploads |
-| Collov Enterprise | $170 | $127/mo, billed $1,524 | 526 uploads |
-| REimagineHome Essential | $19 | not offered | 30 designs |
 | REimagineHome **Pro** | **$36** | not offered | 200 designs |
-| REimagineHome Advanced | $59 | not offered | 400 designs |
-| REimagineHome Agency | $119 | not offered | 900 designs |
+
+The other plans, month to month: Collov Advanced $59 (150 uploads), Premium $99 (263) and Enterprise $170 (526), each cheaper billed yearly; REimagineHome Essential $19 (30 designs), Advanced $59 (400) and Agency $119 (900), with no yearly option.
 
 Collov's headline "$19/month" is the yearly price; month to month, Standard is $27. REimagineHome's page title says "$14–$99/mo", which does not match its plan cards; we used the cards. Skip REimagineHome Essential: it has no chat editing, reference photos or high-resolution output.
 
@@ -189,7 +186,7 @@ For one **six-photo listing** the cost is close. On Collov Standard, six uploads
 
 ## What we could not verify
 
-- **Why Collov's free allowance differed.** Without an account on 7 December Collov gave five uploads; a free account opened on 11 December showed one. We do not know whether that account's allowance was reduced by the uploads the same browser had already used.
+- **Why Collov's free allowance differed.** Without an account on 7 December Collov gave five uploads; a free account opened on 11 December showed one. That account's history also listed the four uploads this browser had made without an account, which suggests they were counted, but Collov does not say so.
 - **Delivered files.** All renders here are captures from each tool's viewer, not downloads. REimagineHome needs an account to download; on 9 December its download was a 1,537 × 1,023 PNG.
 - **Paid plans and Collov's Kitchen room type.** We tested neither paid plan, so we do not know whether Collov's locked Kitchen setting keeps appliances better than Living Room did.
 - **Sample size.** Five REimagineHome designs and three Collov runs are a test, not a study.
