@@ -59,7 +59,7 @@ Both are browser apps that take a photo of a room and return it furnished. They 
 | What one credit buys | One upload: **4 renders**, plus re-styling of that photo at no extra credit | **One design** (two with real products) |
 | Price per credit, cheapest useful plan | $0.45 monthly, $0.32 yearly | $0.19 on Pro (as the page lists it) |
 | Edit one object by asking | AI Chat Edit from Advanced, **$59** ($49 yearly) | Included on Pro, the "conversational design flow" |
-| Free tier | 5 uploads, no account, no card, watermark | 5 designs, no account, no card, watermark |
+| Free tier | 5 uploads, no card, watermark; no account on 7 Dec | 5 designs, no account, no card, watermark |
 | Download free results | Yes, watermarked JPG | Needs a free account |
 | Kitchen in the free tier | **Locked** as a room type | Ask for it in words; nothing locked |
 | Refund | 7 days, fewer than 10 photos uploaded | 7 days, fewer than 10 credits, subscription cancelled |
