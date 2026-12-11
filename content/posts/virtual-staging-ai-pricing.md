@@ -34,8 +34,8 @@ price_high: 139
 :::answer
 - **Cheapest entry:** Basic, **$16 a month billed yearly ($192 a year)** or **$25 month to month**, for 6 photos a month.
 - **Best value for a working agent:** Standard, **$19 a month billed yearly ($228)** or **$35 month to month**, for 20 photos: $0.95 a photo on yearly.
-- **Best value at volume:** Professional, **$39 billed yearly ($468)** or $79 month to month, for 60 photos. Enterprise is **$79 yearly ($948)** or $139 month to month, for 150.
-- **Yearly pays off only if you would stay 6 to 8 months:** month 6 on Professional, 7 on Standard and Enterprise, 8 on Basic. It is a 12-month commitment.
+- **Best value at volume:** Professional, **$39 billed yearly ($468)** or $79 month to month, for 60 photos. Enterprise is **$79 a month billed yearly ($948)** or $139 month to month, for 150.
+- **Yearly is cheaper if you stay at least 6 to 8 months,** depending on the plan: 6 on Professional, 7 on Standard and Enterprise, 8 on Basic. It is a 12-month commitment.
 - **Per-photo prices are best cases.** Use half your photos and each one costs double. Unused photos do not roll over.
 - **The refund window is short:** seven days and under ten uploads (cost 4 below).
 :::
@@ -47,31 +47,24 @@ price_high: 139
 
 ## The four plans and the cost per photo
 
-The pricing page has a Monthly / Yearly toggle with an "up to 50% off" badge on Yearly. Each card shows the month-to-month price, its per-photo figure, and "Just $19/mo with yearly billing"; the yearly view adds the invoice ("Billed as $228 yearly").
+The pricing page has a Monthly / Yearly toggle with an "up to 50% off" badge on Yearly; the yearly view shows the invoice ("Billed as $228 yearly").
 
-| Plan | Photos a month | Month to month | Billed yearly, per month | Per year |
+| Plan | Photos a month | Month to month | Billed yearly | Per photo, yearly, half used |
 |---|---|---|---|---|
-| Basic | 6 | $25 | $16 | $192 |
-| Standard | 20 | $35 | $19 | $228 |
-| Professional | 60 | $79 | $39 | $468 |
-| Enterprise | 150 | $139 | $79 | $948 |
+| Basic | 6 | $25 ($4.17 a photo) | $16 a month, $192 a year ($2.67 a photo) | $5.33 |
+| Standard | 20 | $35 ($1.75 a photo) | $19 a month, $228 a year ($0.95 a photo) | $1.90 |
+| Professional | 60 | $79 ($1.32 a photo) | $39 a month, $468 a year ($0.65 a photo) | $1.30 |
+| Enterprise | 150 | $139 ($0.93 a photo) | $79 a month, $948 a year ($0.53 a photo) | $1.05 |
 
 :::figure /assets/images/b2-vsai-prices-monthly-2026-12-11-r3.png
 alt: Virtual Staging AI pricing page with the Monthly toggle selected and "up to 50% off" beside Yearly. Basic: 6 photos a month, $25 per month, $4.17 a photo, "Just $16/mo with yearly billing". Standard: 20 photos, $35, $1.75 a photo, $19 with yearly billing. Professional: 60 photos, $79, $1.32 a photo, $39 with yearly billing. Enterprise: 150 photos, $139, $0.93 a photo, $79 with yearly billing.
 mobile: /assets/images/b2-vsai-prices-monthly-2026-12-11-r3-mobile.jpg
-**The pricing page with Monthly selected, 11 December 2026.** Each card's price block, cut from one screenshot and set two to a row (one per row on phones); the figures are unchanged.
+**The pricing page with Monthly selected, 11 December 2026,** the source of the month-to-month column. Each card's price block, cut from one screenshot and set two to a row (one per row on phones); the figures are unchanged.
 :::
 
-| Plan | Per photo, month to month | Per photo, yearly | Per photo, yearly, half used |
-|---|---|---|---|
-| Basic | $4.17 | $2.67 | $5.33 |
-| Standard | $1.75 | $0.95 | $1.90 |
-| Professional | $1.32 | $0.65 | $1.30 |
-| Enterprise | $0.93 | $0.53 | $1.05 |
+The page's per-photo figures assume you use every photo; the last column is what each photo costs if you use half. Every plan lists unlimited renders and downloads, all room types and styles, furniture removal, no watermark and a "Free image editing trial included". **Image storage forever** starts at Standard, a success manager at Professional, **API access** at Enterprise.
 
-The page's per-photo figures assume you use every photo. Every plan lists unlimited renders and downloads, all room types and styles, furniture removal, no watermark and a "Free image editing trial included". **Image storage forever** starts at Standard, a success manager at Professional, **API access** at Enterprise.
-
-**Above 150 photos there is no published price.** The Enterprise slider showed no steps or prices. Get the price in writing, including whether it replaces your plan or is added to it.
+**Above 150 photos there is no published price.** The Enterprise card has a "Slide for more photos" control, but with the slider at its start the page shows no larger volume or price. Get the price in writing, including whether it replaces your plan or is added to it.
 
 ### What a listing costs in uploads
 
@@ -82,7 +75,9 @@ Plans count uploaded photos. A second camera angle of the same room is a second 
 | One room, one angle | 1 | $0.95 | $0.65 |
 | One room, four angles | 4 | $3.80 | $2.60 |
 | Three-bed house, six photos | 6 | $5.70 | $3.90 |
-| Six rooms, four angles each | 24 | Over the 20-photo limit | $15.60 |
+| Six rooms, four angles each | 24 | Over the 20-photo limit (see below) | $15.60 |
+
+**What a month over your limit costs is not on the cards.** The pricing FAQ asks "What happens if I need to stage more photos in a certain month?" and "Can I switch between different plans anytime?"; the answers open only in a browser, which we did not use, so ask support before a busy month.
 
 The common mistake is buying too big: Professional used for 20 photos a month costs **$1.95 a photo**, about double Standard's $0.95. **Buy the smallest plan that covers your busiest month.** [Our staging cost calculator](/tools/staging-cost-calculator/) does this for any volume from 1 to 10,000 photos.
 
@@ -115,7 +110,7 @@ mobile: /assets/images/b2-vsai-before-after-2026-12-04-mobile.jpg
 
 :::figure /assets/images/b2-vsai-three-outputs-2026-12-04-r2.jpg
 alt: Top row, three outputs from one upload in Modern style: output 1 with a navy sofa, ottoman and two grey armchairs; output 2 with a navy sofa, one navy armchair and a silver table; output 3 with a grey sofa and a wooden coffee table. Bottom row, close-ups of the window wall: the original with a white radiator cover between open shelves; output 1, with the shelves, sill and the cover behind two armchairs; output 2, with the shelves, sill and the cover behind one navy armchair.
-mobile: /assets/images/b2-vsai-three-outputs-2026-12-04-r2-mobile.jpg
+mobile: /assets/images/b2-vsai-three-outputs-2026-12-04-r4-mobile.jpg
 **One upload, three outputs.** Bottom row: the original window wall and the same wall in outputs 1 and 2, with the shelves, sill and radiator cover in place.
 :::
 
@@ -143,18 +138,18 @@ On 9 December 2026 the guest library we reached from the homepage showed 0 photo
 
 The terms (last modified 13 November 2024) rule out a refund "for any unused time on your subscription" unless applicable law requires one (section 8.5).
 
-:::figure /assets/images/b2-vsai-faq-yearly-2026-12-04-r3.png
+:::figure /assets/images/b2-vsai-faq-yearly-2026-12-04-r3-mobile.jpg
 alt: Virtual Staging AI FAQ entry "Can I cancel my account after 2 months if I sign up for the yearly plan?" with the answer "No, when you sign up for a yearly plan, you are committing to the full year. This is also why we offer the annual plan at a discounted rate."
-mobile: /assets/images/b2-vsai-faq-yearly-2026-12-04-r3-mobile.jpg
-**Captured 4 December 2026.** The latest copy of the FAQ we could load, dated 26 October 2026, lists the questions without the answers.
+size: narrow
+**Captured 4 December 2026,** lines rewrapped and darkened for reading. The FAQ page we read on 11 December lists the same question; its answers open only in a browser.
 :::
 
 **2. Unused photos expire every month.** The same FAQ, captured 4 December: "No, unused credits do not roll over". The answer to "When do my credits renew?" was not in any copy we could read; ask support.
 
-:::figure /assets/images/b2-vsai-faq-rollover-2026-12-04-r3.png
+:::figure /assets/images/b2-vsai-faq-rollover-2026-12-04-r3-mobile.jpg
 alt: Virtual Staging AI FAQ entry "Do the photo upload credits roll over to subsequent months/years if I haven't used them up in a given month/year?" with the answer beginning "No, unused credits do not roll over."
-mobile: /assets/images/b2-vsai-faq-rollover-2026-12-04-r3-mobile.jpg
-**"No, unused credits do not roll over."** Captured 4 December 2026.
+size: narrow
+**"No, unused credits do not roll over."** Captured 4 December 2026, lines rewrapped and darkened.
 :::
 
 **3. Day-to-dusk has its own price list.** The staging cards list only a "Free image editing trial included". The Day To Dusk page, not linked from the pricing page, sells it on four plans of its own (11 December 2026):
@@ -166,14 +161,14 @@ mobile: /assets/images/b2-vsai-faq-rollover-2026-12-04-r3-mobile.jpg
 | Professional | 200 | $39 | $29 | $348 |
 | Enterprise | 500 | $69 | $49 | $588 |
 
-Its headline, "Starting at only $7 a month you can turn 25 images", matches none of them. On 10 December 2026 we asked the vendor which is current and whether the trial covers day-to-dusk; we will date the answer here. Standard staging plus Day To Dusk Basic is **$336 a year** billed yearly, or $51 a month month to month.
+Its "Low Price" paragraph says "Starting at only $7 a month you can turn 25 images from day to dusk", which matches none of them. On 10 December 2026 we asked the vendor which is current and whether the trial covers day-to-dusk; we will date the answer here. Standard staging plus Day To Dusk Basic is **$336 a year** billed yearly, or $51 a month month to month.
 
 **4. The refund is seven days and ten uploads, whichever ends first.** Section 8.2 allows a refund request "within seven (7) calendar days of your Subscription start date", but not "if you use the Services to input ten (10) or more User Content requests (e.g., image uploads)". It also excludes using the refund right "more than once during the Refund Period (e.g., if you convert Subscription from monthly plan to yearly plan)". After that, "Fees paid are non-refundable" (8.1).
 
-:::figure /assets/images/b2-vsai-terms-2026-12-04-r2.png
+:::figure /assets/images/b2-vsai-terms-2026-12-04-r4.png
 alt: Section 8.2 of the Virtual Staging AI terms, Limited Refund Right: a refund may be requested within seven calendar days of the subscription start date; no refund after ten or more User Content requests such as image uploads, or if the right is invoked more than once, for example by converting a monthly plan to a yearly plan; after the refund period all fees are non-refundable.
-mobile: /assets/images/b2-vsai-terms-2026-12-04-r2-mobile.jpg
-**Section 8.2, the limited refund,** captured 4 December 2026; the wording was the same when we read the terms on 11 December. On phones the lines are split in two so the text stays readable.
+mobile: /assets/images/b2-vsai-terms-2026-12-04-r4-mobile.jpg
+**Section 8.2, the limited refund,** captured 4 December 2026 and darkened for reading; the wording was the same when we read the terms on 11 December.
 :::
 
 **5. Tax is on top, and a reseller bills you.** "Fees are stated exclusive of any taxes" (8.1), and the merchant of record is "currently Paddle.com Market Ltd" (8.3), which adds your sales tax or VAT.
@@ -206,11 +201,13 @@ Read on each vendor's own page. Units differ, so the table says what one buys.
 | **BoxBrownie** (human editors) | Per image | 1 staged image, under 48 hours | $30 per image |
 | Physical staging company | Per home, NAR 2025 median | Real furniture at the showing | $1,500 per home |
 
-REimagineHome's plan cards, read in a browser on 11 December 2026, show Essential $19 for 30 credits, Pro $36 for 200, Advanced $59 for 400 and Agency $119 for 900 a month; the page title still says "$14–$99/mo". Collov's pricing page lists multi-angle sets at "3 Photo Credit / Image" from the $49 Advanced plan, but its multi-angle page (copy dated 25 November 2026) says "Starting from 20 photo credits / image" with a 3-image minimum order, so ask Collov which applies. Virtual Staging AI's API lists a `multi-view-staging` type that no plan page prices. BoxBrownie quotes "US$30 per image" from its editors.
+REimagineHome's plan cards, read in a browser on 11 December 2026, show Essential $19 for 30 credits, Pro $36 for 200, Advanced $59 for 400 and Agency $119 for 900 a month; the page title still says "$14–$99/mo". Collov's pricing page lists AI multi-angle staging at "3 Photo Credit / Image" from the $49 Advanced plan and human-assisted multi-angle staging at "20 Photo Credits / Image" on Premium and Enterprise; its multi-angle page, which describes the human-assisted service, says "Starting from 20 photo credits / image" with a 3-image minimum order. Virtual Staging AI's API lists a `multi-view-staging` type that no plan page prices. BoxBrownie quotes "US$30 per image" from its editors.
 
 [Our Collov AI vs Virtual Staging AI comparison](/posts/collov-ai-vs-virtual-staging-ai/) runs both on the same room, and [our six-tool roundup](/posts/best-ai-virtual-staging-software/) covers the rest.
 
 ## Ownership, labels and your clients' photos
+
+**Zillow owns the company.** Zillow Group announced on 8 October 2024 that it "has acquired Virtual Staging AI (VSAI)". On 10 September 2025 it added a Virtual Staging button to select room photos on Zillow Showcase listings, calling it "the first major integration of technology from Virtual Staging AI". The plans on this page are still sold on Virtual Staging AI's own site, which did not mention Zillow when we read it on 11 December 2026.
 
 **You own the output, with conditions.** Section 4.3 of the terms says "you may use the Output for any lawful purpose", provided you do not "misrepresent that Output was human-generated" or use it to train models. If the vendor forms the view that your use "may infringe the rights of any third party", it may, by notice, limit your use of the output or require you to stop using it.
 
@@ -241,7 +238,7 @@ From $0.53 (Enterprise) to $2.67 (Basic) billed yearly, or $0.93 to $4.17 month 
 
 ### How much is Virtual Staging AI month to month?
 
-$25 (Basic, 6 photos) to $139 (Enterprise, 150 photos) a month, against $16 to $79 a month billed yearly. Yearly is cheaper only if you would stay 6 to 8 months; see the break-even table above.
+$25 (Basic, 6 photos) to $139 (Enterprise, 150 photos) a month, against $16 to $79 a month billed yearly. Yearly is cheaper if you stay at least 6 to 8 months, depending on the plan; see the break-even table above.
 
 ### Do unused credits roll over?
 
@@ -262,7 +259,7 @@ It worked for us on 4 December 2026; see the note in the test section for what w
 
 ## The verdict
 
-The per-photo value is good on yearly billing: $0.65 on Professional, with three renders from our one upload, far below Apply Design at $7 to $15 or BoxBrownie at $30 an image. Our one run took about forty seconds, and its outputs kept the room's fixed parts as far as our screenshots show. The catch is the commitment: a year you cannot unwind, photos that expire, and day-to-dusk on a separate bill.
+The per-photo value is good on yearly billing: $0.65 on Professional, with three renders from our one upload, far below Apply Design at $7 to $15 or BoxBrownie at $30 an image. The catch is the commitment: a year you cannot unwind, photos that expire, and day-to-dusk on a separate bill.
 
 Buy **Standard at $19 a month billed yearly** for a solo agent or **Professional at $39** for a small team, but start month to month ($35 or $79) and move to yearly only after three months of uploads prove the number; yearly pays off from month 7 on Standard and month 6 on Professional. If your volume is seasonal, stay month to month. Use the render to market the room, and take sizes from the drawings.
 
@@ -270,13 +267,14 @@ Buy **Standard at $19 a month billed yearly** for a solo agent or **Professional
 
 :::details Sources and read dates
 - [Virtual Staging AI prices](https://www.virtualstagingai.app/prices): yearly view read 11 Dec 2026; Monthly toggle read in a browser 11 Dec 2026.
-- [Virtual Staging AI FAQ](https://www.virtualstagingai.app/faq): copy dated 26 Oct 2026; answers from our 4 Dec screenshots.
+- [Virtual Staging AI FAQ](https://www.virtualstagingai.app/faq): questions read 11 Dec 2026; answers from our 4 Dec screenshots.
 - [Day To Dusk](https://www.virtualstagingai.app/day-to-dusk): read 11 Dec 2026, both toggle views.
 - [Terms of service](https://www.virtualstagingai.app/terms-of-service), sections 3.2, 4.3 and 8.1–8.5, last modified 13 Nov 2024: read 11 Dec 2026. The [refunds page](https://www.virtualstagingai.app/refunds) points to section 8.2.
 - [Homepage](https://www.virtualstagingai.app/): read 11 Dec 2026.
 - [Affiliate page](https://www.virtualstagingai.app/affiliate) and [sign-up page](https://vsaiaffiliate.getrewardful.com/signup): read 11 Dec 2026.
 - [API docs](https://docs.virtualstagingai.app/v2-api/endpoints): copy dated 20 Nov 2026.
-- [Collov pricing](https://collov.ai/pricing): read 11 Dec 2026; [multi-angle page](https://collov.ai/multi-angle-staging): copy dated 25 Nov 2026.
+- [Collov pricing](https://collov.ai/pricing) and [multi-angle page](https://collov.ai/multi-angle-staging): read 11 Dec 2026.
+- Zillow: [acquisition announcement](https://www.zillow.com/news/zillow-group-acquires-ai-company-offering-virtual-staging/), 8 Oct 2024 (copy dated 9 Nov 2026); [Showcase Virtual Staging release](https://zillow.mediaroom.com/2025-09-10-Zillow-brings-AI-powered-Virtual-Staging-to-Showcase-listings), 10 Sep 2025 (copy dated 11 Dec 2026).
 - [REimagineHome pricing](https://www.reimaginehome.ai/pricing): plan cards read in a browser 11 Dec 2026.
 - [Apply Design pricing](https://applydesign.io/pricing): read 11 Dec 2026.
 - [BoxBrownie virtual staging](https://www.boxbrownie.com/virtual-staging): copy dated 11 Dec 2026.
@@ -288,4 +286,4 @@ Buy **Standard at $19 a month billed yearly** for a solo agent or **Professional
 
 *Prices and plans change without notice. If this page and the vendor's site differ, trust the vendor's site and [tell us](/contact.html).*
 
-*The thumbnail and test images are screenshots of Virtual Staging AI's free demo, run by us on 4 December 2026 with the vendor's example photo, and carry the demo's watermark. Mouse pointers were removed from the terms, demo and both FAQ captures; where a pointer covered text (one letter in the terms capture, the space and first letter of "why" in the yearly FAQ capture), it was copied from the same line. The phone versions of the FAQ captures rewrap the lines and darken the text; the monthly price figure rearranges the card blocks of one screenshot. Nothing else in them was changed.*
+*Test images are screenshots of the vendor's free demo, run by us on 4 December 2026 with its example photo; we removed mouse pointers (copying two covered letters from the same line), rewrapped or darkened the FAQ and terms captures for reading, and rearranged the price figure's card blocks, and changed nothing else.*

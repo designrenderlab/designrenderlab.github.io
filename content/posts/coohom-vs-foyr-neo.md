@@ -12,7 +12,7 @@ tags: [coohom vs foyr neo, coohom pricing, foyr neo pricing, interior design sof
 thumb: b7-thumb.jpg
 thumb_alt: "A design studio desk with two monitors: one showing an empty 3D room, the other a line-drawn floor plan, with a rolled plan on the desk."
 thumb_caption: "Illustration, not a screenshot from either tool: the two things a design-build firm buys at once, a picture for the client and a drawing for the crew."
-excerpt: "One tool sells unlimited 4K renders and construction-drawing downloads per seat; the other sells five users on one subscription. For five people, billed yearly, that is $3,495 against $1,236, and the cheaper one cannot hand a drawing set to the site. We ran Foyr's trial; Coohom is compared from its own pages."
+excerpt: "Coohom sells drawing downloads per seat; Foyr Neo sells five users on one plan. For five people billed yearly: $3,495 against $1,236. We ran Foyr's trial; Coohom is compared from its own pages."
 jump_pricing: five-seats-priced-four-ways
 end_kicker: Before you buy seats
 end_title: "Price the seat, then the drawing"
@@ -23,26 +23,24 @@ end_cta2_label: "Coohom pricing →"
 end_cta2_url: https://www.coohom.com/pricing
 ---
 
-*How we checked: plans, prices, refund terms, licences and support come from Coohom's and Foyr's own pages, read on 11 December 2026 in USD. Foyr's 14-day trial was run the same day. **We did not test Coohom for this article**, although its free Basic plan needs no card; everything about it comes from its own pages. Where a vendor page contradicts itself, both numbers are given.*
-
-*Affiliate note: we are in Foyr's affiliate programme, so a Foyr link here may earn us a commission at no extra cost to you. Coohom's links are plain. Neither decides the recommendation.*
-
-A design-build firm buys design software for two things: a picture that closes the client meeting, and a drawing the crew can build from. Coohom sells most of its useful features **per seat**; Foyr Neo sells **five users on one subscription**. On a five-person team that choice is worth more than $2,000 a year.
-
 ## The short answer
 
 :::answer
 - **Five people, billed yearly:** Foyr Neo **Premium** is $103 a month for five users (**$1,236** a year). Coohom **Elite** is $58 a seat a month, $699 a seat a year: **$3,495** for five.
 - **Drawings are the real split.** Coohom **downloads construction drawings and exports CAD only from Elite**. Foyr exports floor plans from **Standard** and **true-to-scale elevations on Premium**, and lists no construction drawing set.
 - **Renders:** Coohom Pro and Elite advertise **unlimited 4K**. Foyr's credits depend on where you read (cards: 30 / 180 / unlimited; table: 30 / 90 / 210), and 4K spends **3 credits**.
-- **Our Foyr run:** two AI designs from a listing photo in about **45 seconds**; a 4K render of an empty, unframed room in about **90 seconds**.
+- **What we tested:** Foyr's trial only: two AI designs from a listing photo in about **45 seconds**, and a 4K render of an empty room in about **90 seconds**.
 - **Buy** Foyr Premium for the team, plus **one** Coohom Elite seat if drawings or CAD files go to site: **$1,935 a year**, billed yearly.
 :::
+
+*Affiliate note: we are in Foyr's affiliate programme, so a Foyr link here may earn us a commission at no extra cost to you. Coohom's links are plain. Neither decides the recommendation.*
 
 :::cta
 [Try Foyr Neo free (14 days) →](https://foyr.com/partners?id=MinSooHwang3S2SOOLY)
 [Coohom pricing →](https://www.coohom.com/pricing)
 :::
+
+*How we checked: plans, prices, refund terms, licences and support come from Coohom's and Foyr's own pages, read on 11 December 2026 in USD. Foyr's 14-day trial was run the same day. **We did not test Coohom**, although its free Basic plan needs no card. Where a vendor page contradicts itself, both numbers are given.*
 
 ## The two tools at a glance
 
@@ -53,7 +51,7 @@ A design-build firm buys design software for two things: a picture that closes t
 | Feature | Coohom | Foyr Neo |
 |---|---|---|
 | Paid plans, billed yearly | Pro $25/mo ($300/yr), 1 user; Elite $58/seat/mo ($699/seat/yr) | Basic $33/mo, 1 user; Standard $67/mo, 2 users; Premium $103/mo, 5 users |
-| Month to month | Pro $29; Elite struck at $69 on the US yearly card | $39, $89, $159 |
+| Month to month | Pro $29, Elite $99 a seat (our capture from Korea); the US yearly cards strike $29 and $69 | $39, $89, $159 |
 | Free plan or trial | Free Basic plan, no card; Pro and Elite trial length unclear (below) | 14-day trial, no card |
 | Render allowance | Unlimited 4K on Pro and Elite | Metered credits, published two ways (see Renders); 4K costs 3 |
 | Highest resolution | Elite card: "8K to 32K" | Premium: "12K Rendering" |
@@ -142,7 +140,7 @@ mobile: /assets/images/b7-foyr-ai-options-2026-12-11-mobile.jpg
 
 Foyr's reply was honest about the limit: "These are visual scale studies, so the proposed dimensions should be checked in the 3D editor before presenting them as exact."
 
-**The room and the render.** A room in the 2D planner took three clicks: pick Room, click two corners. Ours measured **13 ft 0 in × 19 ft 10 in (257.8 sq ft)**, and the 3D view opened with a wood floor and painted walls. We placed the camera and chose 4K.
+**The room and the render.** A room in the 2D planner took three clicks: pick Room, click two corners. Ours measured **13 ft 0 in × 19 ft 10 in (257.8 sq ft)**, and the 3D view opened with a wood floor and painted walls. We chose 4K without moving the camera inside the room.
 
 :::figure /assets/images/b7-foyr-render-settings-2026-12-11.jpg
 alt: Foyr Neo's Render Settings dialog with 4K selected among HD, 2K, 4K and 12K. Credits required per render 3, available credits 12. Checks say materials and lighting were set automatically, with a camera position warning that the ceiling or floor is not visible in the current view.
@@ -152,13 +150,13 @@ mobile: /assets/images/b7-foyr-render-settings-2026-12-11-mobile.jpg
 
 The dialog shows **12 credits available**, three fewer than the trial started with. We did not log what spent those three, so check the counter yourself before and after framing a shot.
 
-The file came back in about **90 seconds**, unwatermarked, as a 4000 × 1794 px download. It also came back as a box: the camera sat outside the room shell.
+The file came back in about **90 seconds**, unwatermarked, as a 4000 × 1794 px download. It also came back as a box seen from above, because the camera was still outside the room shell.
 
 :::figure /assets/images/b7-foyr-4k-render-2026-12-11.jpg
 size: medium
 mobile: /assets/images/b7-foyr-4k-render-2026-12-11-mobile-r3.jpg
 alt: Foyr Neo's 4K render seen from above: an empty rectangular room with cream walls and a light wood floor, light falling across part of the floor, on a grey background.
-**The actual output**, 11 December 2026, shown as an uncropped 1600 × 717 px copy: not a render failure, but a camera position never set.
+**The actual output**, 11 December 2026, shown as an uncropped 1600 × 717 px copy: not a render failure, but a camera left outside the room.
 :::
 
 One bare-shell run says nothing about how fast or how good a furnished render is.
@@ -210,7 +208,9 @@ On Capterra, both list email, chat and a "24/7 (Live rep)" channel, plus live on
 | Ease of use | 4.6 | 4.3 |
 | Customer service | 4.3 | 4.2 |
 
-**What reviewers say.** The Coohom reviews we read, from mid-2024, praise rendering ("pretty unbeatable and quite fast") and the library, and complain about price ("Too pricy compared to competitors") and the learning load ("many features all need to be learnt"). Foyr Neo's reviews split on both learning ("easy to learn the controls" against "I spent hours on the tutorials") and support ("Someone is always available" against "Customer service is nonexistent"). Foyr's customer-service score and quotes come from a copy of its review page dated 20 November 2026.
+**What Coohom reviewers say.** The reviews we read, from mid-2024, praise rendering ("pretty unbeatable and quite fast") and the library. They complain about price ("Too pricy compared to competitors") and the learning load ("many features all need to be learnt").
+
+**What Foyr Neo reviewers say.** They split on learning ("easy to learn the controls" against "I spent hours on the tutorials") and on support ("Someone is always available" against "Customer service is nonexistent"). These quotes and Foyr's customer-service score come from a copy of its review page dated 20 November 2026.
 
 ## Pros and cons
 

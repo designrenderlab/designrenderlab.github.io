@@ -44,7 +44,8 @@ Every staging tool on this site turns an empty room into a furnished one in seco
 
 The statute binds "A real estate broker or salesperson, or person acting on their behalf", and defines an altered image as one "created by or at the direction of" either. The DRE's own bill summary says the same: the duty applies to "a real estate licensee, or person acting on their behalf". If an agent hires you to stage or retouch listing photos, the duty reaches the images you deliver. Hand them over already labelled, with the originals.
 
-- **Sales now, rentals from 2027.** §10140.8 covers "an advertisement or other promotional material for the sale of real property". **AB 2025** (Chapter 572, Statutes of 2026, approved 27 September 2026) adds Civil Code §1940.11, a matching label-and-original rule for ads "for rental of real property". It binds whoever posts the ad, landlord or agent, and also covers images "fully generated through artificial intelligence" (these need the label, but not a link to an original, since none exists); a licensee who breaks it "shall be deemed to have violated that person's licensing law". The bill sets no start date, so the constitutional default applies: 1 January after a 90-day wait, which is **1 January 2027**. It also takes ads "for a leasehold exceeding one year's duration" out of §10140.8.
+- **Sales now, rentals from 2027.** §10140.8 covers "an advertisement or other promotional material for the sale of real property". **AB 2025** (Chapter 572, Statutes of 2026, approved 27 September 2026) adds Civil Code §1940.11, a matching label-and-original rule for ads "for rental of real property". The bill sets no start date, so the constitutional default applies: 1 January after a 90-day wait, which is **1 January 2027**.
+- **What AB 2025 adds.** It binds whoever posts the rental ad, landlord or agent. It also covers images "fully generated through artificial intelligence"; these need the label, but not a link to an original, since none exists. A licensee who breaks it "shall be deemed to have violated that person's licensing law". And it takes ads "for a leasehold exceeding one year's duration" out of §10140.8.
 - **Ads, not concepts.** A designer's concept shown to a client is not an ad for a sale or a rental, though the tools' [own terms](#what-each-tool-gives-you-for-step-4) still forbid passing a render off as a photograph.
 
 ## What counts as "digitally altered"
@@ -141,7 +142,7 @@ Check Virtual Staging AI's "small" corner label against "reasonably conspicuous"
 ## What happens if you get it wrong
 
 - **The regulator.** §10140.8 sets no fine of its own, but it sits in the Real Estate Law. The Department of Real Estate (DRE) can cite licensees, with fines of up to **$2,500 per citation**. A licence can be suspended or revoked for having "willfully disregarded or violated" that law (§10177(d)), and a willful violation is a misdemeanor under §10185: a fine of up to **$10,000**, up to six months in county jail, or both.
-- **The MLS.** CRMLS has no fine yet; its FAQ says the Rules Committee "will revisit the matter of fines in 2026", and that a user who gets it wrong "will be contacted by CRMLS Compliance to correct the issue".
+- **The MLS.** CRMLS's guidance, updated 1 December 2026, says a user who gets it wrong "will be contacted by CRMLS Compliance to correct the issue", and that a violation "will result in a warning at first and then, if not corrected in a timely manner, a $250 fine". Its February FAQ had said there was no fine yet; the newer page sets one.
 - **The buyer.** Inman's January 2026 guide argues that "civil liability poses the greater risk": a buyer who relied on an altered photo "has a misrepresentation claim", and California's consumer and false advertising laws "add exposure to fraud and unfair competition claims". The original and the label are your evidence that nothing was hidden.
 
 ## What the law does not settle
@@ -157,7 +158,8 @@ Check Virtual Staging AI's "small" corner label against "reasonably conspicuous"
 AB 723 binds only California listings. Elsewhere, similar duties come from other bodies:
 
 - **REALTORS® anywhere in the US.** Article 12 of NAR's Code of Ethics (2026 edition) says members "shall present a true picture in their advertising, marketing, and other representations", and Standard of Practice 12-10 extends that to "images" and bars "use of misleading images". It asks for no label in so many words.
-- **Other MLSs.** Rules differ. NorthstarMLS (Minnesota) published proposed guidelines in July 2026: label staged photos in the caption, on the photo or in the remarks, include an unaltered "Before" image of each staged room, and stage "only to add or remove personal property such as furniture and décor". Read your own MLS's rules before you stage.
+- **Other MLSs.** Rules differ. NorthstarMLS (Minnesota) published proposed guidelines in July 2026. The disclosure "must appear" in the photo caption or file name "visible in the listing viewer", or on the altered photo; a best-practice clause also lists remarks, but the "must" clause does not. Each staged room should have an unaltered "Before" image, and "Virtual staging is permitted only to add or remove personal property such as furniture and décor". Read your own MLS's rules before you stage.
+- **New York.** The Department of State's trend alert of 13 November 2025 warns that AI tools "may produce misleading or exaggerated representation of properties" and cites the existing rule that ads "must include an honest and accurate depiction of the property". It adds no label rule.
 - **Canada.** Each province's regulator sets its own rules. In British Columbia, BCFSA's AI guideline (February 2024) says "it may be okay to use an AI tool to virtually stage a house" but tells licensees to "label photos or videos that have been altered and enhanced". In Ontario, RECO's AI guidance (updated October 2026) says to "clearly label any digitally altered images" and to make sure staging or AI edits "accurately reflect permanent features". Elsewhere, check your provincial regulator and your board.
 
 ## FAQ
@@ -165,7 +167,7 @@ AB 723 binds only California listings. Elsewhere, similar duties come from other
 :::faq
 ### Does AB 723 apply outside California?
 
-No. Elsewhere, NAR's Code of Ethics bars misleading images, and some MLSs and Canadian regulators ask for labels. See [outside California](#outside-california).
+No. Elsewhere, NAR's Code of Ethics bars misleading images, and some MLSs and Canadian regulators ask for labels, as the [outside California](#outside-california) section shows.
 
 ### Is a watermark from the staging tool enough?
 
@@ -173,15 +175,15 @@ Only if it is readable and you also give the link to the original. The law asks 
 
 ### Does decluttering need a label?
 
-Sources disagree. The statute's definition includes removing elements, so we label it. See the [table](#what-counts-as-digitally-altered).
+Sources disagree. The statute's definition includes removing elements, so we label it, as the [what-counts table](#what-counts-as-digitally-altered) shows.
 
 ### Does it apply to rental listings?
 
-Not yet. AB 2025 adds a matching rule for rental ads from 1 January 2027. See [who has to comply](#who-has-to-comply-and-for-which-ads).
+Not yet. AB 2025 adds a matching rule for rental ads from 1 January 2027, set out under [who has to comply](#who-has-to-comply-and-for-which-ads).
 
 ### Is there a fine?
 
-Not in §10140.8 itself, but DRE citations, licence discipline and a misdemeanor charge are all possible, and CRMLS may add fines. See [what happens if you get it wrong](#what-happens-if-you-get-it-wrong). This is not legal advice.
+Not in §10140.8 itself, but DRE citations, licence discipline and a misdemeanor charge are all possible. CRMLS gives a warning first, then a $250 fine "if not corrected in a timely manner". The [penalties section](#what-happens-if-you-get-it-wrong) has the detail. This is not legal advice.
 :::
 
 ## The verdict
@@ -202,8 +204,8 @@ AB 723 does not ban virtual staging. It bans an altered listing photo that a buy
 | §10177(d) licence discipline | [B&P §10177(d) (public.law)](https://california.public.law/codes/business_and_professions_code_section_10177), stored copy 10 Dec 2026 |
 | DRE's summary of AB 723 | [DRE Updates: 2025 bill summaries](https://dre.ca.gov/Newsroom/DRE_Updates/2026_05_06_EOY_Bill_Summaries_2025.html), 6 May 2026, stored copy 8 Dec 2026 |
 | DRE citations up to $2,500 | [DRE: Citation and fine](https://www.dre.ca.gov/licensees/CiteandFine.html), stored copy 17 Sep 2026 |
-| CRMLS Rule 11.5.2 and its FAQ | [CRMLS Digitally Altered Images FAQs](https://go.crmls.org/wp-content/uploads/2026/02/2026_Digitally_Altered_Images_FAQs_v1.pdf), updated 13 Feb 2026, stored copy 11 Dec 2026 |
-| "When in doubt…" | [CRMLS knowledge base: AB 723 FAQs](https://kb.crmls.org/knowledgebase/californias-altered-image-law-ca-ab-723-faqs/), stored copy, date not shown |
+| CRMLS Rule 11.5.2 and its February FAQ | [CRMLS Digitally Altered Images FAQs](https://go.crmls.org/wp-content/uploads/2026/02/2026_Digitally_Altered_Images_FAQs_v1.pdf), updated 13 Feb 2026, stored copy 11 Dec 2026 |
+| CRMLS warning and $250 fine; "When in doubt…" | [CRMLS knowledge base: Digitally Altered Image Guidance & FAQs](https://kb.crmls.org/?p=10900), updated 1 Dec 2026, read 11 Dec 2026 |
 | SFARMLS fields; decluttering | [SFAR: Digitally Altered Images (AB-723)](https://sfar.freshdesk.com/support/solutions/articles/69000874999), last modified 10 Dec 2025, stored copy 9 Dec 2026 |
 | Sample captions; general advertising law | [San Diego REALTORS®: Are your listing photos compliant?](https://www.sdar.com/news/are-your-listing-photos-compliant.html), 1 Jan 2026, stored copy 11 Dec 2026 |
 | Civil liability, older listings, virtual tours | [Inman, 23 Jan 2026](https://www.inman.com/2026/01/23/what-you-should-know-about-californias-new-listing-photo-law/), stored copy 11 Dec 2026 |
@@ -211,6 +213,7 @@ AB 723 does not ban virtual staging. It bans an altered listing photo that a buy
 | Collov disclaimer in Standard | [collov.ai/pricing](https://collov.ai/pricing), read 11 Dec 2026 |
 | Collov terms §5 | [collov.ai/terms](https://collov.ai/terms), stored copy 6 Dec 2026 |
 | Virtual Staging AI claims, terms, API label | [virtualstagingai.app](https://www.virtualstagingai.app/), stored copy 27 Oct 2026 · [terms §4.3](https://www.virtualstagingai.app/terms-of-services), read 11 Dec 2026 · [API docs](https://docs.virtualstagingai.app/endpoints), stored copy 11 Dec 2026 |
+| New York trend alert | [NY Department of State, 13 Nov 2025](https://dos.ny.gov/news/new-york-department-state-issues-new-trend-alert-warning-homebuyers-ai-generated-home-listings), stored copy 10 Dec 2026 |
 | NAR Article 12 and SoP 12-10 | [NAR Code of Ethics, Article 12](https://www.nar.realtor/about-nar/governing-documents/code-of-ethics/the-code-of-ethics-article-12), 2026 edition, stored copy 11 Dec 2026 |
 | NorthstarMLS proposed guidelines | [NorthstarMLS: virtual staging and AI-enhanced photos](https://northstarmls.com/insights/guidelines-for-virtual-staging-and-ai-enhanced-listing-photos/), 10 Jul 2026, read 11 Dec 2026 |
 | BCFSA (British Columbia) | [BCFSA Artificial Intelligence Guideline](https://www.bcfsa.ca/industry-resources/real-estate-professional-resources/knowledge-base/guidelines/artificial-intelligence-guideline), 22 Feb 2024, read 11 Dec 2026 |

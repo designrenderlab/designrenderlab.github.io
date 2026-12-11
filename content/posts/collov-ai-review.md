@@ -73,25 +73,25 @@ Four plans, a yearly/monthly toggle, and photo credits that reset each month.
 | Premium | **$79/mo** ($948) | $99 | 263 |
 | Enterprise | **$127/mo** ($1,524) | $170 | 526 |
 
-:::figure /assets/images/b3-collov-pricing-std-adv-2026-12-07-r2.jpg
-alt: Collov AI pricing, yearly view, Standard and Advanced cards. Standard, $19 a month for 60 photo credits, lists unlimited regeneration, no watermark, all room types and styles, a commercial photo licence, a one-click virtual staging disclaimer and a furniture removal tool. Advanced, $49 for 150, adds AI multi-angle staging, 3D virtual staging, AI Chat Edit and AI photo editing.
-mobile: /assets/images/b3-collov-pricing-std-adv-2026-12-07-r3-mobile.jpg
-size: medium
-**Yearly view, 7 December 2026: the Standard and Advanced cards.** Standard lists the one-click virtual staging disclaimer and a furniture removal tool; Advanced adds multi-angle, 3D staging, Chat Edit and photo editing. Our capture ends at the heading of Advanced's photo-editing list, so the bullets quoted below come from the live page's text. [Open the live pricing page ↗](https://collov.ai/pricing?via=min-soo)
+Per credit, billed yearly: Standard **$0.32**, Advanced $0.33, Premium $0.30, Enterprise $0.24. Month to month: $0.45, $0.39, $0.38 and $0.32. Standard is the cheapest plan to buy, not the cheapest credit.
+
+:::figure /assets/images/b3-collov-pricing-monthly-2026-12-11-r4.png
+alt: Collov AI pricing with the Monthly tab selected: Standard $27 a month for 60 photo credits, "Just $19/mo with yearly billing"; Advanced $59 for 150, "Just $49/mo"; Premium $99 for 263, "Just $79/mo"; Enterprise $170 for 526, "Just $127/mo".
+mobile: /assets/images/b3-collov-pricing-monthly-2026-12-11-r4-mobile.png
+**Monthly view, 11 December 2026.** The tops of the four cards, cut from one capture and set two by two (one per row on a phone). Under each monthly price, a line gives the yearly-billing price.
 :::
 
-:::figure /assets/images/b3-collov-pricing-monthly-2026-12-11-r3.jpg
-alt: Collov AI pricing, monthly view, four cards in a grid: Standard $27 ("Just $19/mo with yearly billing"), Advanced $59 ($49), Premium $99 ($79) and Enterprise $170 ($127) a month.
-**Monthly view, 11 December 2026,** the four cards rearranged two by two at their original size. Under each monthly price, a line gives the yearly-billing price, for example "Just $19/mo with yearly billing".
-:::
-
-Billed yearly, a Standard credit costs **$0.32**; month to month it is $0.45. On the other plans it falls to $0.33 (Advanced), $0.30 (Premium) and $0.24 (Enterprise).
-
-The toggle says "25% OFF". Worked out from the cards, the yearly saving is about 30% on Standard and 17% on Advanced. **To test on real work, buy one month at $27, not a year.**
+The toggle says "25% OFF". Worked out from the cards, the yearly saving is about 30% on Standard and 17% on Advanced. **To test on real work, buy one month at $27, not a year.** On 11 December a site banner also read "25% off! Unlock Black Friday! Use: BFCM26", with no end date or list of plans; we did not try the code.
 
 **Standard also gets trials of the bigger plans' tools.** The comparison grid on the pricing page gives it five watermarked tries each of multi-angle, 3D staging, AI Chat Edit and AI photo editing, and one watermarked try each of the virtual tour, 360° and 3D tour. We did not use them.
 
-**Furniture removal is on Standard.** Its card lists a "Furniture removal tool" for emptying a furnished room before staging. Advanced's photo editing goes further: "Add, edit, or remove furnitures" item by item, plus a "Material overlay" for walls, floors, cabinets and countertops. Our test rooms were already empty, so we tried neither.
+**Furniture removal is on Standard.** Its card lists a "Furniture removal tool" for emptying a furnished room before staging. Advanced's photo editing goes further: "Add, edit, or remove furnitures" item by item, then further down the list "Material overlay" and "Twilight (day to dusk)". Our test rooms were already empty, so we tried neither.
+
+:::figure /assets/images/b3-collov-pricing-yearly-2026-12-11-r4.png
+alt: Collov AI pricing with the Yearly tab (25% off) selected. Standard, $19 a month for 60 photo credits, lists unlimited regeneration, no watermark, all room types and styles, a commercial photo licence, a one-click virtual staging disclaimer, a furniture removal tool, a 10-second turnaround and high-resolution downloads. Advanced, $49 for 150, adds multi-angle staging, 3D staging, AI Chat Edit and AI photo editing, whose list starts with "Add, edit, or remove furnitures" and "Enhance photo quality".
+mobile: /assets/images/b3-collov-pricing-yearly-2026-12-11-r4-mobile.png
+**Yearly view, 11 December 2026: the Standard and Advanced cards.** Standard's full list, and the first two items of Advanced's photo-editing list. The capture ends there; "Material overlay" and "Twilight (day to dusk)" are quoted from the page's text. [Open the live pricing page ↗](https://collov.ai/pricing?via=min-soo)
+:::
 
 ## What one credit buys
 
@@ -105,7 +105,7 @@ Section 8 says the product interface controls if the two conflict. §8.1 adds th
 
 Re-runs are where the pricing page contradicts itself. The Standard card says "Unlimited regeneration", and the FAQ answer promising "unlimited versions (4 renders per version)" per photo sits under the question "What does 10 regenerations mean?". Until Collov settles it, assume re-runs may stop at ten per photo.
 
-Our counter agreed. The trial showed **5 photo credits**, and our first look at the room had already spent one:
+Our credit counter matched §8.1: the second style cost nothing. The trial showed **5 photo credits**, and our first look at the room had already spent one:
 
 - before the first upload: 4
 - after the first generation: 3
@@ -212,7 +212,8 @@ REimagineHome kept that window as a hallway; [our six-tool comparison](/posts/be
 Priced against Standard's 60 credits:
 
 1. **A solo agent with up to six listings a month:** six photos per listing is 36 credits, leaving 24 for retakes and extra angles. A full-time agent at about ten such listings uses all 60.
-2. **A stager doing ten rooms:** ten credits, with room to re-run each one in other styles (free in our test, within the page's possible ten-re-run cap).3. **A photographer staging a month of shoots:** fifteen properties at four photos each is exactly 60.
+2. **A stager doing ten rooms:** ten credits, with room to re-run each one in other styles (free in our test, within the page's possible ten-re-run cap).
+3. **A photographer staging a month of shoots:** fifteen properties at four photos each is exactly 60.
 4. **A designer showing one client several directions:** one photo, four renders per style.
 
 To price your own month on Collov and Virtual Staging AI side by side, use [our staging cost calculator](/tools/staging-cost-calculator/).
@@ -227,11 +228,11 @@ To price your own month on Collov and Virtual Staging AI side by side, use [our 
 | 360° panorama, 3D tour | Premium · $79 / $99 | 20 per generation |
 | Human-assisted multi-angle | Premium · $79 / $99 | from 20 per image, 3 images minimum |
 | API access | Enterprise · $127 / $170 | none listed |
-| Photos beyond the plan | Enterprise · $127 / $170 | add-on, $0.24 per photo |
+| Photos beyond the plan | Enterprise · $127 / $170 | add-on, $0.24 per photo yearly, $0.32 monthly |
 
 **Multi-angle is two products.** AI multi-angle is automatic: 3 credits an image, so 9 for three angles. The human-assisted service is listed as "Starting from" "20 photo credits / image", needs at least three images and arrives by email "within 3 business days". A three-angle set therefore costs at least 60 credits.
 
-**Video is counted two ways.** The pricing grid says "5 Credits / Image (20 images max)", so a 20-image video could cost 100 credits, more than Standard's whole month; the terms say "40 credits per generated video". Ask support which applies before upgrading for video. **There is no extra-photo pack below Enterprise:** for a busy month, move up a tier for that month.
+**Video is counted two ways.** The pricing grid says "5 Credits / Image (20 images max)", so a 20-image video could cost 100 credits, more than Standard's whole month; the terms say "40 credits per generated video". Ask support which applies before upgrading for video. **There is no extra-photo pack below Enterprise:** the FAQ says "You can temporarily upgrade your plan for that month and downgrade it afterward."
 
 ## Cancelling and refunds
 
@@ -315,12 +316,12 @@ Weighing Collov against REimagineHome for a kitchen? We put the same photo throu
 ## Sources
 
 :::details Show the 14 sources behind this review
-Vendor pages read on 11 December 2026 unless a date is given. Three sources are older or are our own captures: the terms of service (a stored copy dated 6 December 2026), the monthly prices (our 11 December capture) and the pricing FAQ's refund answer (our 7 December capture). The kitchen test ran on 7 December 2026 (guest free trial, no account), with a repeat on 11 December (new free account); the second room ran on 9 December.
+Vendor pages read on 11 December 2026 unless a date is given. Three sources are older or are our own captures: the terms of service (a stored copy dated 6 December 2026), the monthly prices and the monthly add-on price (our 11 December capture) and the pricing FAQ's refund answer (our 7 December capture). The kitchen test ran on 7 December 2026 (guest free trial, no account), with a repeat on 11 December (new free account); the second room ran on 9 December.
 
 | Claim | Source |
 |---|---|
 | Yearly prices, credits, features, credit costs, trials, add-on, FAQ | [collov.ai/pricing](https://collov.ai/pricing?via=min-soo) |
-| Monthly prices | Our capture, monthly view, 11 Dec 2026 |
+| Monthly prices, monthly add-on price, BFCM26 banner | Our capture of the pricing page, 11 Dec 2026 |
 | Credit rules, no rollover, auto-renewal, §4, §5, §10 | [collov.ai/terms](https://collov.ai/terms), stored copy dated 6 Dec 2026 ("Last Updated: Apr 13") |
 | Refund limits and exclusions | [collov.ai/refund](https://collov.ai/refund), effective 4 March 2026 |
 | FAQ refund answer | Our capture, 7 Dec 2026 |

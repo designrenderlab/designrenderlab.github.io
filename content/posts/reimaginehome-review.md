@@ -11,7 +11,7 @@ tags: [reimaginehome review, reimaginehome pricing, ai virtual staging, virtual 
 thumb: b6-reimagine-thumb-r3.jpg
 thumb_alt: "Before and after: an empty living room with a hallway window and a brick fireplace with fairy lights, and REimagineHome's free staged design of the same room with a sofa, rug, coffee table and armchair added and the window, reflection and fireplace unchanged."
 thumb_caption: "Before: the empty living room we uploaded. After: REimagineHome's first free design, 9 December 2026, a watermarked free output. Both are cropped to the window and the fireplace."
-excerpt: "Five free designs need no account and no card, and the vendor says they run on the Pro engine. Across six designs on two real rooms it kept the window, the fireplace and, checked against the original photo, every kitchen appliance. The catch is the unit: one credit buys one design, and the $19 plan is an older tool."
+excerpt: "Five free designs need no account and no card, and the vendor says they run on the Pro engine. In six designs on two real rooms it changed the furniture and left the room itself alone. The catch is the unit: one credit buys one design, and the $19 plan is an older tool."
 end_kicker: Before you subscribe
 end_title: "Spend the free designs on your hardest room"
 end_body: "Use them on the room with the window view, the fireplace or the built-ins you cannot afford to have redrawn. Read the Design reasoning panel, compare the render with the original at 100%, and keep any paid test under the refund limit of 10 credits."
@@ -26,21 +26,19 @@ price_high: 119
 jump: Short answer=the-short-answer; Test=our-test-one-real-listing-photo-one-plain-prompt; Pricing=pricing-what-a-design-really-costs; FAQ=faq; Verdict=the-verdict
 ---
 
-*How we checked: plan names, credits, features, the FAQ and the refund policy were re-read on REimagineHome's own pages on **11 December 2026**; the terms of use were only available as a copy stored on 30 November 2026. A text read of the pricing page returns no dollar figures, so the prices come from our screen capture of the page the same day, shown below; a second read of the live plan cards in a browser that evening showed the same prices. The free tests ran on 9 and 11 December 2026, with no account. All prices are in USD.*
+*How we checked: plans, credits, features, the FAQ, the refund policy and the terms were re-read on REimagineHome's own pages on **11 December 2026**. A text read of the pricing page returns no dollar figures, so the prices come from our capture of the page that day (shown below), matched by a browser read of the live cards that evening. The free tests ran on 9 and 11 December 2026, with no account. Prices in USD.*
 
 **No affiliate link on this page.** We are not in REimagineHome's affiliate program, so nothing here earns us a commission. The links go straight to the vendor.
 
-REimagineHome is a browser app from Styldod, Inc. that takes a room photo and returns it staged, redesigned or edited. We gave it a real listing photo and a one-line prompt. It furnished the room and left the room alone, so we ran it again, and on a kitchen, to see whether that was luck.
+REimagineHome is a browser app from Styldod, Inc. that returns a room photo staged, redesigned or edited. Given a real listing photo and a one-line prompt, it furnished the room and left the room alone, so we ran it again, and on a kitchen, to see whether that was luck.
 
 ## The short answer
 
 :::answer
 - **Free test:** five designs, no account, no card. The vendor says they use the same AI as Pro; we did not test Pro to compare. Free designs show a watermark in the viewer.
-- **It kept the room:** across six designs on two rooms it held the window and the view behind it, the fireplace, and every cabinet and appliance in the kitchen photo. Collov AI, given the same living-room file, turned the hallway into a street.
-- **Plans, month to month only:** Essential **$19** (30 credits), Pro **$36** (200), Advanced **$59** (400), Agency **$119** (900).
+- **It kept the room:** in six designs on two empty rooms it held the window and the view behind it, the fireplace, and every cabinet and appliance in the kitchen photo.
+- **Plans, month to month only:** Essential **$19** (30 credits), Pro **$36** (200), Advanced **$59** (400), Agency **$119** (900). One credit is one design, so $0.63 to $0.13 each.
 - **Buy Pro, not Essential:** Essential runs older tools; [see why](#what-the-free-tier-gives-you-and-where-it-stops).
-- **Per credit (one credit is one design):** $0.63 on Essential and $0.13 on Agency. Collov's cheapest and dearest monthly plans work out to $0.45 and $0.32.
-- **Per render, Collov is cheaper:** each Collov credit returns four renders, so $0.11 to $0.08 a render.
 - **Refunds:** 7 days and fewer than 10 credits, by the policy; the FAQ disagrees. See [refunds](#refunds-and-cancelling).
 :::
 
@@ -57,8 +55,8 @@ The "Start 5 free designs" button opened the app directly, with **5/5 free desig
 
 :::figure /assets/images/b4-collov-vs-reimagine-r3.jpg
 alt: The same empty living room three times: the original; Collov AI's free render, where the interior window now shows a lawn, a house and parked cars; and REimagineHome's free design, where the window still shows the lit hallway and the fireplace is unchanged.
-mobile: /assets/images/b6-test-run-2026-12-09-mobile.jpg
-**The upload, Collov AI's free render and REimagineHome's first free design, 9 December 2026.** Both kept the walls and floor. Only REimagineHome kept what was behind the glass.
+mobile: /assets/images/b6-test-run-r4-mobile.jpg
+**The upload, Collov AI's free render and REimagineHome's first free design, 9 December 2026.** Both kept the walls and floor. Collov returns four renders per upload and we kept only this one, so the other three are not shown; in this one the hallway window became a street. REimagineHome kept what was behind the glass.
 :::
 
 What came back:
@@ -70,8 +68,8 @@ What came back:
 
 :::figure /assets/images/b4-window-collov-vs-reimagine-r3.jpg
 alt: The interior window enlarged from each version. In the original it shows a lit hallway with the photographer reflected in the glass. In Collov AI's render it shows a lawn, a house across a street and two cars. In REimagineHome's design it shows the same hallway and the same reflection.
-mobile: /assets/images/b6-window-r3-mobile.jpg
-**The window, close up.** Original: a lit hallway with the photographer in the glass. Collov: a street, a lawn and two cars. REimagineHome: the same hallway, the same reflection.
+mobile: /assets/images/b6-window-r4-mobile.jpg
+**The window, close up.** Original: a lit hallway with the photographer in the glass. Collov, the one render we kept: a street, a lawn and two cars. REimagineHome: the same hallway and reflection.
 :::
 
 The useful surprise is the **Design reasoning** panel, which lists what the engine decided before it drew. It said it was "Preserving the warm walls and existing window" and "Keeping the brick fireplace and hearth clear", and the render did what the panel said. We have the wording from our 9 December session but no image of the panel to show.
@@ -82,8 +80,8 @@ On 11 December, in a new session with no account, we used five more free designs
 
 :::figure /assets/images/b8-living-rerun-2026-12-11.jpg
 alt: The original living room and two REimagineHome stagings of it two days apart: different sofa, rug, table and art; the same window, reflection, fireplace, fairy lights and orange wall.
-mobile: /assets/images/b8-living-rerun-2026-12-11-mobile.jpg
-**The same living room, two REimagineHome runs two days apart.** New furniture each time; the window, the reflection, the fireplace, the fairy lights and the orange wall are kept both times.
+mobile: /assets/images/b6r-living-rerun-r4-mobile.jpg
+**The same living room, two REimagineHome runs two days apart.** New furniture each time; the room itself is unchanged both times.
 :::
 
 The kitchen input was a 790 × 479 copy of a public-domain (CC0) photo of an empty condo great room: a window wall, wood cabinets with a frosted-glass upper door, a microwave over the range, a dishwasher and a stainless fridge with a water dispenser. We typed each request in the chat, with no style picker, reference or mask:
@@ -95,13 +93,11 @@ The kitchen input was a 790 × 479 copy of a public-domain (CC0) photo of an emp
 
 :::figure /assets/images/b8-reimagine-kitchen-r2.jpg
 alt: The original kitchen photo beside a checklist of its fixed parts, and four REimagineHome designs of it: a Scandinavian living area, the same with a smaller dark green loveseat, a second run with different furniture, and a round dining table with four chairs. Cabinets, frosted-glass door, microwave, range, dishwasher, fridge dispenser and window wall match the original in all four.
-mobile: /assets/images/b8-reimagine-kitchen-r2-mobile.jpg
+mobile: /assets/images/b6r-reimagine-kitchen-r4-mobile.jpg
 **The kitchen photo we uploaded and REimagineHome's four free designs, 11 December 2026.** The furniture changes; the cabinets, appliances and window wall match the original in all four. The designs are shown as our viewer captures framed them, about 8% shorter than the original photo, so a thin strip of each design's edge is not shown.
 :::
 
-The engine added things nobody asked for, a plant, canisters and a cutting board on the counter, which you would accept as props or remove.
-
-Design 2 tested the selling point of the chat. Only the sofa changed; the rug, table, chair and plants stayed where they were. That is one credit for a client who says "the same, but a smaller sofa".
+Design 2 tested the selling point of the chat: only the sofa changed; the rug, table, chair and plants stayed put. That is one credit for a client who says "the same, but a smaller sofa". Unasked, the engine also added a plant, canisters and a cutting board to the counter.
 
 :::live reimaginehome-vs-collov-ai
 Collov's four renders of the same kitchen photo are in [REimagineHome vs Collov AI](/posts/reimaginehome-vs-collov-ai/).
@@ -117,10 +113,11 @@ Six designs on two empty rooms is a test, not a study. The free designs ran out 
 | To start | No account, no card | Account and card | Account and card |
 | Watermark | Yes; download needs a free account | None | None |
 | Engine | Same as Pro (vendor) | "Legacy tools" | Pro system |
-| Chat and one-object edits | Yes, tested | No | Yes |
+| Chat (agentic) | Yes, tested | No ("No Conversational Agentic Experience") | Yes |
+| One-object edits | Yes, tested | Not stated; card says "light edits using legacy tools" | Yes ("Incremental editing") |
 | Reference photos, high resolution, batch | Not tested | No | Yes |
 
-**Essential is not the free engine with the watermark removed.** The pricing page calls it "Basic staging + light edits using legacy tools" and lists "No Conversational Agentic Experience", "No Reference Photo for Image Generation" and "No Next-Gen AI or High Resolution Quality". The free tier is "Same AI in free trial as Pro", and the FAQ says plans "start at $36/month for the full agentic experience". So by the vendor's own account the free test shows you Pro, and $19 does not buy it.
+**Essential is not the free engine with the watermark removed.** The pricing page says "Same AI in free trial as Pro", lists Essential with "No Next-Gen AI or High Resolution Quality" and "No Reference Photo for Image Generation", and the FAQ says plans "start at $36/month for the full agentic experience". By the vendor's own account, the free test shows you Pro and $19 does not buy it.
 
 The free files are not ready to send. The design screen said "Not saved yet. Sign up free to keep them", and the download button read "Sign up to download". The vendor does not say whether a free account's download keeps the watermark, and we did not make an account.
 
@@ -128,8 +125,8 @@ The free files are not ready to send. The design screen said "Not saved yet. Sig
 
 :::figure /assets/images/b8-pricing-2026-12-11.jpg
 alt: Pricing pages on 11 December 2026. Collov AI monthly: Standard $27, Advanced $59, Premium $99, Enterprise $170, each with a lower yearly price. REimagineHome: Essential $19 for 30 credits, Pro $36 for 200, Advanced $59 for 400, Agency $119 for 900, at $0.63, $0.19, $0.14 and $0.13 a credit.
-mobile: /assets/images/b8-pricing-2026-12-11-mobile.jpg
-**REimagineHome's plan cards (bottom) and Collov's (top), 11 December 2026.** REimagineHome bills month to month only. Printed per credit, Essential to Agency: $0.63, $0.19, $0.14 and $0.13. Collov's monthly cards, Standard to Enterprise: 60, 150, 263 and 526 photo credits.
+mobile: /assets/images/b6r-pricing-r4-mobile.jpg
+**REimagineHome's plan cards and Collov's monthly cards, 11 December 2026.** REimagineHome bills month to month only. Printed per credit, Essential to Agency: $0.63, $0.19, $0.14 and $0.13. Collov's monthly cards, Standard to Enterprise: 60, 150, 263 and 526 photo credits.
 :::
 
 REimagineHome charges **one credit per design**, and **two** when you ask it to find real products and place them in the room. "Conversation & idea exploration" costs nothing.
@@ -141,26 +138,28 @@ REimagineHome charges **one credit per design**, and **two** when you ask it to 
 | Advanced | $59 | 400 | $0.15 | $0.89 |
 | Agency | $119 | 900 | $0.13 | $0.79 |
 
-Our per-design figures are price divided by credits. The cards disagree in two places: $36 ÷ 200 is exactly $0.18, so Pro's printed $0.19 does not match its own price, and Advanced's $0.14 is $0.1475 cut off rather than rounded. The page's own title still says "$14–$99/mo", which matches no plan card; we went by the cards.
+Our per-design figures are price divided by credits, which puts Pro at $0.18 and Advanced at $0.15 against the cards' printed $0.19 and $0.14; the page title's "$14–$99/mo" matches no plan card, so we went by the cards.
 
 Against two tools we have tested, on their own pricing pages:
 
-- **Collov AI Standard:** 60 photo credits, each upload returning four renders. It is **$19 a month billed yearly ($228)** or **$27 month to month**, so a six-photo listing costs $1.90 or $2.70. At the top, Enterprise is $170 a month for 526 credits.
+- **Collov AI Standard:** 60 photo credits, each upload returning four renders. It is **$19 a month billed yearly ($228)** or **$27 month to month**, so a six-photo listing costs $1.90 or $2.70. Month to month that is $0.45 a credit, or about $0.11 a render.
 - **Virtual Staging AI Professional:** 60 photos with "Unlimited renders and downloads", **$39 a month billed yearly ($468)**, so $3.90 a listing.
 
 Month to month, REimagineHome Pro is the cheapest per listing of the three, as long as one design per photo is enough. That is the weak point: the one Trustpilot review we could read (3 stars, June 2026) says "you need to try over and over (use a lot of credits) to make it 50% similar to what you have in mind." If a room needs three tries, multiply by three. Our [staging cost calculator](/tools/staging-cost-calculator/) runs the sums for your volume.
 
-**Rollover, and free credits for CRMLS members.** The pricing page says only that "Credits aren't time-based or session-based". The California Regional MLS knowledge base (updated 1 December 2026) says "CRMLS users receive 30 photo generation credits per month at no cost" and that "unused credits cannot be carried over to next month". Plan on no rollover for a paid plan too unless REimagineHome tells you otherwise in writing, and if you are a member, check in your account which engine your free credits run on.
+**Rollover, and free credits for CRMLS members.** The pricing page says only that "Credits aren't time-based or session-based". The California Regional MLS knowledge base (updated 1 December 2026) says "CRMLS users receive 30 photo generation credits per month at no cost" and that "unused credits cannot be carried over to next month". Assume no rollover on a paid plan either unless REimagineHome says otherwise in writing.
 
 ## Beyond empty-room staging
 
 The rest comes from REimagineHome's own pages on 11 December and is **not tested by us**:
 
 - **Exterior and landscaping:** Essential includes "Basic landscaping and exterior edits"; the FAQ says you can "landscape outdoor areas, and even change textures or render structures like patios and pergolas". The menu also lists sky replacement, day to dusk, lawn replacement and pools.
-- **Furnished rooms:** "Empty Your Space", object removal, furniture swaps, "Restyle Surfaces" and "Repaint Wall" are listed by name only.
+- **Furnished rooms:** the FAQ says you can "redesign furnished ones, remove or swap furniture", and the menu lists "Empty Your Space", "Restyle Surfaces" and "Repaint Wall".
 - **Real products:** Pro adds "Real Products Discovery + Visualization – for Home Improvement". The home page says you "check out on the retailer's own site and pay them directly", at 2 credits a design.
 - **Listing batches:** Pro adds "Listing Batch Processing – for Real Estate"; the home page says "Up to 50 photos in one pass".
 - **Not offered:** no listing video, 360° panorama or 3D tour appears in the product list.
+
+**For homeowners and interior designers,** this is the side our test did not cover. The FAQ says you "just tell the design companion what to add, remove, or replace". If your room is furnished, spend the free designs on it, not on an empty room, and compare the result with your photo.
 
 ## Refunds and cancelling
 
@@ -176,14 +175,14 @@ The Refund Policy (last updated 17 July 2026) is strict:
 
 ## Rights, training and labeling
 
-The FAQ answers "Can I use REimagineHome designs for MLS listings or marketing?" with "Yes. All outputs are royalty-free for your commercial use." The terms of use (last updated 17 July 2026; we read a copy stored on 30 November 2026) are narrower: outputs may be used "for personal or commercial purposes permitted by your plan and applicable law", and "Similar or identical outputs may be generated for other users". Neither page says what the free tier permits.
+The FAQ answers "Can I use REimagineHome designs for MLS listings or marketing?" with "Yes. All outputs are royalty-free for your commercial use." The terms of use (last updated 17 July 2026) are narrower: outputs may be used "for personal or commercial purposes permitted by your plan and applicable law", and "Similar or identical outputs may be generated for other users". Neither page says what the free tier permits.
 
 The terms also license Styldod to use your uploads "to train, fine-tune, and evaluate AI models", "subject to the training choices described in our Privacy Policy". And labeling is your job: virtually staged images "may require clear disclosure", and "You must review Outputs before publication and add required disclosures".
 
 ## Pros and cons
 
 **Pros**
-- Kept the window view, fireplace, cabinets and appliances in all six designs we ran, across two rooms.
+- Left the walls, fixtures and appliances alone in all six designs we ran.
 - Edits one object for one credit without redrawing the rest.
 - A free test, and a Design reasoning panel that says what it will keep.
 - On Pro, about $1 for a six-photo listing, month to month.
@@ -201,6 +200,7 @@ The terms also license Styldod to use your uploads "to train, fine-tune, and eva
 | Testing whether AI staging works for your listings | **Nothing yet** | Five free designs first |
 | A CRMLS member | **Use your 30 free monthly credits first** | No cost, per CRMLS |
 | A stager or agent whose rooms have views, fireplaces or built-ins | **Pro, $36 a month** | The plan the free test stands for, $1.08 a six-photo listing |
+| A homeowner or designer redesigning a furnished room | **Free designs first, then Pro** | Pro has the chat, edits and real products; furnished rooms untested by us |
 | A team or brokerage staging 50+ listings a month | **Advanced or Agency** | $0.13 to $0.15 a design |
 | Someone who wants several options per photo | **Collov AI** | Four renders per credit ([our review](/posts/collov-ai-review/)) |
 
@@ -211,19 +211,19 @@ Alternatives worth a look: [Collov AI](/posts/collov-ai-review/) for volume and 
 :::faq
 ### Is REimagineHome free?
 
-Yes, for five designs. CRMLS members get 30 free credits a month. Plans start at $19 a month ([pricing](#pricing-what-a-design-really-costs)).
+Yes, for five designs with no account. CRMLS members get 30 free credits a month through their MLS. Paid plans start at $19 a month; see [what a design really costs](#pricing-what-a-design-really-costs).
 
 ### How does it compare with Collov AI?
 
-On our living-room file it kept the window view that Collov redrew. Collov gives four renders a credit; REimagineHome Pro is cheaper per listing if one design per photo is enough ([pricing](#pricing-what-a-design-really-costs)).
+Collov returns four renders for each photo credit and offers yearly billing; REimagineHome returns one design per credit, month to month. Collov is cheaper per image, REimagineHome Pro per listing if one design per photo is enough.
 
 ### Can I get a refund?
 
-The policy allows one within 7 days if you used fewer than 10 credits and cancel; the FAQ page says otherwise ([refunds](#refunds-and-cancelling)).
+By the refund policy, only within 7 days of your first payment, with fewer than 10 credits used and the plan cancelled. The FAQ page says no refunds mid-cycle, so ask support in writing before you pay.
 
 ### Can I use the images on a real estate listing?
 
-Yes, within what your plan permits, and the disclosure is your job. In California, AB 723 requires a broker or agent advertising a property for sale with an altered image to say so on or next to the image and give access to the original through a link, URL or QR code ([our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/)). Elsewhere, check your MLS and local rules; labeling every staged image is the safe default.
+Yes, within what your plan permits, and the disclosure is your job. In California, AB 723 requires a broker or agent advertising a property for sale with an altered image to say so on or next to the image and give access to the original through a link, URL or QR code; see [our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/). Elsewhere, check your MLS and local rules; labeling every staged image is the safe default.
 :::
 
 ## The verdict
@@ -239,12 +239,12 @@ If the free designs hold your hardest room the way they held ours, Pro at $36 is
 |---|---|
 | Plan names, credits, Essential exclusions, Pro features, 1 or 2 credits a design, free conversation, 5 free designs, monthly billing, page title "$14–$99/mo" | [reimaginehome.ai/pricing](https://www.reimaginehome.ai/pricing), read 11 Dec 2026 |
 | Plan prices $19 / $36 / $59 / $119 and per-credit figures | Our capture of the pricing page, 11 Dec 2026 (shown above), and a browser read of the live cards that evening |
-| Commercial use, refund answer, exterior and patio rendering, "start at $36/month" | [reimaginehome.ai/faqs](https://www.reimaginehome.ai/faqs), read 11 Dec 2026 |
+| Commercial use, refund answer, furnished rooms, adding or swapping furniture, exterior and patio rendering, "start at $36/month" | [reimaginehome.ai/faqs](https://www.reimaginehome.ai/faqs), read 11 Dec 2026 |
 | Product list, retailer checkout, "Up to 50 photos in one pass" | [reimaginehome.ai](https://www.reimaginehome.ai/), copy stored 11 Dec 2026 |
 | Refund: 7 days, fewer than 10 credits, cancel; EEA/UK 14 days | [reimaginehome.ai/refund-policy](https://www.reimaginehome.ai/refund-policy), last updated 17 July 2026, read 11 Dec 2026 |
-| Use of outputs, similar outputs, training on uploads, disclosure duty, Styldod, Inc. | [reimaginehome.ai/terms-of-use](https://www.reimaginehome.ai/terms-of-use), last updated 17 July 2026, copy stored 30 Nov 2026 |
+| Use of outputs, similar outputs, training on uploads, disclosure duty, Styldod, Inc. | [reimaginehome.ai/terms-of-use](https://www.reimaginehome.ai/terms-of-use), last updated 17 July 2026, read 11 Dec 2026 |
 | CRMLS: 30 free credits a month, no carry-over | [kb.crmls.org, REimagineHome FAQs](https://kb.crmls.org/knowledgebase/reimaginehome-faqs), updated 1 Dec 2026, copy stored 10 Dec 2026 |
-| Collov $27 and $170 monthly; Standard $19 billed yearly ($228); 60 and 526 photo credits; four renders an upload | [collov.ai/pricing](https://collov.ai/pricing), read and captured 11 Dec 2026 |
+| Collov Standard $27 monthly or $19 billed yearly ($228); 60 photo credits; "4 renders per version" | [collov.ai/pricing](https://collov.ai/pricing), read and captured 11 Dec 2026 |
 | Virtual Staging AI Professional $39 billed yearly ($468), 60 photos | [virtualstagingai.app/prices](https://www.virtualstagingai.app/prices), read 11 Dec 2026 |
 | California disclosure rule | [AB 723, Business and Professions Code 10140.8](https://legiscan.com/CA/text/AB723/), chaptered text, copy stored 10 Dec 2026 |
 | Trustpilot: one review, 3 stars, June 2026 | [trustpilot.com](https://www.trustpilot.com/review/www.reimaginehome.ai), copy stored 27 Oct 2026 |

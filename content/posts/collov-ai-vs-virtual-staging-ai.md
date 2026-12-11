@@ -61,7 +61,7 @@ We show one output from each; the other two Virtual Staging AI outputs and three
 
 | | Virtual Staging AI | Collov AI |
 |---|---|---|
-| Outputs per upload | **3** | **4**, for one trial credit |
+| Outputs per upload | **3** | **4** |
 | File you can keep | none: no download button | watermarked JPG, 1,264 × 843 |
 | Time to first result | about 40 seconds | about 35 seconds |
 | Window mullions and blind box | as photographed | kept, view redrawn slightly softer |
@@ -75,7 +75,7 @@ mobile: /assets/images/b1-fixed-elements-2026-12-04-mobile.jpg
 **The window bay at 3× zoom:** original; Virtual Staging AI, which looks like the original; Collov AI, same geometry, a softer view and shelves filled with frames, vases and a plant.
 :::
 
-**Virtual Staging AI varies from run to run.** A second run that day returned three new layouts, one with armchairs hard against the sill ([all three in our pricing guide](/posts/virtual-staging-ai-pricing/)). We saw no fixed element change at that size, but check every output on both tools.
+**Both vary from run to run.** A second Virtual Staging AI run that day returned three new layouts, one with armchairs hard against the sill ([all three in our pricing guide](/posts/virtual-staging-ai-pricing/)); we saw no fixed element change at that size. Collov's four renders of one upload can differ more: on an empty kitchen photo on 11 December, only one of four kept the kitchen as built ([all four in our six-tool comparison](/posts/best-ai-virtual-staging-software/)). Check every output on both tools.
 
 **Collov's default would have removed the radiator cover.** Its upload step shaded the cover and shelves, asked "Furnitures detected! Do you want to empty your room?", and had **Remove all items** switched on.
 
@@ -86,7 +86,7 @@ size: medium
 **Collov's upload step, 4 December 2026.** We switched removal off before generating.
 :::
 
-**Limits:** one room, the vendor's own photo, free plans; Virtual Staging AI ran twice that day and Collov once. We did not test a kitchen, finish editing, multi-angle, removal in a furnished room or a paid file, so what follows on those comes from the vendors' pages.
+**Limits:** one room, the vendor's own photo, free plans; on this photo Virtual Staging AI ran twice and Collov once. We did not test finish editing, multi-angle, removal in a furnished room or a paid file, so what follows on those comes from the vendors' pages.
 
 ## Collov AI vs Virtual Staging AI at a glance
 
@@ -104,29 +104,29 @@ size: medium
 
 ### Collov AI
 
-| Plan | Billed yearly | Month to month | Photos a month | Per photo, yearly |
-|---|---|---|---|---|
-| Standard | $19/mo ($228 a year) | $27/mo | 60 | **$0.32** |
-| Advanced | $49/mo ($588) | $59/mo | 150 | $0.33 |
-| Premium | $79/mo ($948) | $99/mo | 263 | $0.30 |
-| Enterprise | $127/mo ($1,524) | $170/mo | 526 | $0.24 |
+| | Billed yearly | Month to month | Per photo, yearly |
+|---|---|---|---|
+| Standard, 60 photos | $19/mo ($228 a year) | $27/mo | **$0.32** |
+| Advanced, 150 photos | $49/mo ($588) | $59/mo | $0.33 |
+| Premium, 263 photos | $79/mo ($948) | $99/mo | $0.30 |
+| Enterprise, 526 photos | $127/mo ($1,524) | $170/mo | $0.24 |
 
-Only Enterprise sells extra photos, an "Optional Add-On" at **$0.24 per photo**, so outgrowing Standard means moving up a plan. "Photo usage resets each month."
+Only Enterprise sells extra photos: an "Optional Add-On" at **$0.24 per photo** billed yearly, $0.32 month to month (our capture of 11 December). On the other plans, Collov's FAQ says you "can temporarily upgrade your plan for that month and downgrade it afterward". "Photo usage resets each month."
 
-:::figure /assets/images/b1-collov-plans-2026-12-11.jpg
-alt: Collov's Monthly tab: $27, $59, $99 and $170 a month for 60, 150, 263 and 526 credits, each card noting the yearly-billing price.
-mobile: /assets/images/b1-collov-plans-2026-12-11-r3-mobile.jpg
+:::figure /assets/images/b1-collov-plans-monthly-2026-12-11-r4.jpg
+alt: Collov's pricing page with the Monthly tab selected: Standard $27, Advanced $59, Premium $99 and Enterprise $170 a month for 60, 150, 263 and 526 photo credits, each card adding "Just $19/mo", "$49", "$79" or "$127" "with yearly billing".
+mobile: /assets/images/b1-collov-plans-monthly-2026-12-11-r4-mobile.jpg
 **Collov's plan cards, Monthly tab, 11 December 2026,** with the yearly price on each card.
 :::
 
 ### Virtual Staging AI
 
-| Plan | Billed yearly | Month to month | Photos a month | Per photo, yearly |
-|---|---|---|---|---|
-| Basic | $16/mo ($192 a year) | $25/mo | 6 | $2.67 |
-| Standard | $19/mo ($228) | $35/mo | 20 | $0.95 |
-| Professional | $39/mo ($468) | $79/mo | 60 | $0.65 |
-| Enterprise | $79/mo ($948) | $139/mo | 150 | $0.53 |
+| | Billed yearly | Month to month | Per photo, yearly |
+|---|---|---|---|
+| Basic, 6 photos | $16/mo ($192 a year) | $25/mo | $2.67 |
+| Standard, 20 photos | $19/mo ($228) | $35/mo | $0.95 |
+| Professional, 60 photos | $39/mo ($468) | $79/mo | $0.65 |
+| Enterprise, 150 photos | $79/mo ($948) | $139/mo | $0.53 |
 
 Yearly billing is "up to 50% off".
 
@@ -138,22 +138,22 @@ mobile: /assets/images/b1-vsai-plans-monthly-2026-12-11-r3-mobile.jpg
 
 ### What 6, 20, 60 and 150 photos a month cost
 
-Cheapest plan that covers the month, price per month:
+Cheapest plan that covers the month, then its price a month billed yearly / month to month (lower price in bold):
 
-| Photos a month | Collov, yearly | Virtual Staging AI, yearly | Collov, monthly | Virtual Staging AI, monthly |
-|---|---|---|---|---|
-| 6 | Standard, $19 | **Basic, $16** | Standard, $27 | **Basic, $25** |
-| 20 | Standard, $19 | Standard, $19 | **Standard, $27** | Standard, $35 |
-| 60 | **Standard, $19** | Professional, $39 | **Standard, $27** | Professional, $79 |
-| 150 | **Advanced, $49** | Enterprise, $79 | **Advanced, $59** | Enterprise, $139 |
+| | Collov AI | Virtual Staging AI |
+|---|---|---|
+| 6 photos | Standard, $19 / $27 | Basic, **$16** / **$25** |
+| 20 photos | Standard, $19 / **$27** | Standard, $19 / $35 |
+| 60 photos | Standard, **$19** / **$27** | Professional, $39 / $79 |
+| 150 photos | Advanced, **$49** / **$59** | Enterprise, $79 / $139 |
 
 Billed yearly, Virtual Staging AI saves $36 a year at six photos, the two tie from 7 to 20, and Collov saves $240 a year at 60 and $360 at 150. Month to month, Virtual Staging AI saves $2 a month at six photos; from 7 up Collov is cheaper, by $8 a month at 20, $52 at 60 and $80 at 150. [The staging cost calculator](/tools/staging-cost-calculator/) runs other volumes.
 
 ### What one credit buys
 
-Collov's own pages disagree. Its pricing page lists "Unlimited regeneration" on Standard. Its FAQ says each photo can "generate unlimited versions (4 renders per version)".
+Collov's pricing page and FAQ promise unlimited re-renders; its terms count credits. The Standard card lists "Unlimited regeneration". The FAQ says each uploaded photo can "generate unlimited versions (4 renders per version)", under the heading "What does 10 regenerations mean?".
 
-Its terms say otherwise: "One successfully generated image = one credit", and for staging "1 credit per successfully generated 4 images". In our trial, one four-image generation used one trial credit. We did not test what a paid re-style costs, so the per-photo prices above assume one credit per photo.
+The terms set the meter. "One successfully generated image = one credit", and for staging, "1 credit per successfully generated 4 images". Regenerating the same image "does not deduct additional credits unless otherwise specified in the product interface". We did not record the trial's credit counter, so the per-photo prices above simply assume one credit per photo.
 
 Virtual Staging AI's cards say "Unlimited renders and downloads".
 
@@ -181,12 +181,12 @@ Collov sells twilight, season, weather, pool and lawn edits from Advanced. Virtu
 
 ### Multi-angle
 
-- **Collov:** AI multi-angle from Advanced at 3 credits per image; human-assisted from Premium at **20 credits per image, minimum three, delivered by email within 3 business days**. Five human-assisted angles cost 100 credits, more than a third of Premium's 263.
-- **Virtual Staging AI:** not on its plan or home pages, but its API lists a `multi-view-staging` type, and a [practitioner comparison of the two](https://www.wegetaroundnetwork.com/topic/21311/virtual-staging-comparo-virtual-staging-ai-vs-collovai/) (6 November 2025, 23 photos) found "different views of a room staged with the same furniture" on its lowest-priced plan, where Collov needed a costlier one. We could not check this in the app.
+- **Collov:** AI multi-angle from Advanced at 3 credits per image; human-assisted from Premium at **20 credits per image, minimum three, delivered by email within 3 business days**. Five human-assisted angles cost 100 credits, more than a third of Premium's 263. Standard's column lists AI multi-angle as "5 Free Trial(with watermark)"; we have not tried it.
+- **Virtual Staging AI:** not on its plan or home pages, but its API docs list a `multi-view-staging` type. A [practitioner comparison of the two](https://www.wegetaroundnetwork.com/topic/21311/virtual-staging-comparo-virtual-staging-ai-vs-collovai/) (6 November 2025, 23 photos) found "different views of a room staged with the same furniture" on Virtual Staging AI's lowest-priced plan. Collov needed a costlier one. We could not check this in the app.
 
 ### Styles, room types, files and occupied rooms
 
-- **Styles and rooms:** Collov's Standard card says "Access to all room types & styles"; Virtual Staging AI's cards say "All room types and styles for standard staging" and its home page "50+ design styles", though its API names eight styles and seven room types, bathroom excluded.
+- **Styles and rooms:** Collov's Standard card says "Access to all room types & styles". Virtual Staging AI's cards say "All room types and styles for standard staging", and its home page claims "50+ design styles". Its API docs, though, name eight styles and seven room types, with bathroom excluded.
 - **Files:** neither plan page states a pixel size. Collov lists "High-resolution downloads"; Virtual Staging AI's API docs give at least 1,536 px, or 3,072 px for larger inputs.
 - **Occupied rooms:** both sell furniture removal. We did not test it in a furnished room; Collov's detector is shown under Our test.
 
@@ -194,11 +194,13 @@ Collov sells twilight, season, weather, pool and lawn edits from Advanced. Virtu
 
 **You own the output on both.** Collov lists a "Commercial photo license" and its terms leave you ownership of outputs. Virtual Staging AI's terms let you "use the Output for any lawful purpose" if you do not "misrepresent that Output was human-generated".
 
-**Disclosure is on you.** Collov's outputs are "not guaranteed to comply with MLS, advertising, or regulatory standards", despite its one-click disclaimer; Virtual Staging AI claims "Fully MLS compliant". California's **AB 723** requires a statement on or next to each altered listing image, with a link or QR code to the original; see [our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/).
+**Disclosure is on you.** Collov offers a one-click disclaimer, but its terms say outputs are "not guaranteed to comply with MLS, advertising, or regulatory standards". Virtual Staging AI's home page claims "Fully MLS compliant".
+
+In California, **AB 723** requires a statement on or next to each altered listing image. It must also give a link, URL or QR code to the original. Details are in [our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/).
 
 **Refunds.** Collov's refund policy (effective 4 March 2026) has three cases:
 
-- **First purchase:** within seven calendar days, with 10 images or fewer used. A "generation" is "any AI-produced output", so one four-render upload may count as four.
+- **First purchase:** within seven calendar days, with 10 images or fewer used. A "generation" is "any AI-produced output", so one four-render upload may count as four. The pricing FAQ words it differently: "full refunds within 7 days if fewer than 10 photos have been uploaded".
 - **Upgrade:** the price difference, within three days.
 - **Renewal:** a monthly renewal can be refunded if it has not been used. An annual plan can get "the unused remaining months", "pro-rated".
 
@@ -244,11 +246,11 @@ Yes, commercially: you own the output on both. In California, AB 723 also requir
 
 ### Which is better for kitchens and cabinets?
 
-Collov, on features: material overlay starts on Advanced, and Virtual Staging AI's plan pages list no finish editing. We rendered no kitchen on either.
+Collov, on features: material overlay starts on Advanced, and Virtual Staging AI's plan pages list no finish editing. We tested finish editing on neither. See Kitchens, baths and finishes.
 
 ### Do unused credits roll over?
 
-No, on either. Collov's pricing page says "Photo usage resets each month"; Virtual Staging AI's FAQ said "No, unused credits do not roll over" when we captured it on 4 December 2026.
+No, on either. Collov's FAQ says "Unused uploads do not carry over to the next month" (our capture of 11 December 2026). Virtual Staging AI's FAQ said "No, unused credits do not roll over" when we captured it on 4 December.
 :::
 
 ## The verdict
@@ -265,11 +267,11 @@ The render sells; the tape measure decides.
 ## Sources
 
 :::details Every source and the date we read it
-- Collov: [pricing](https://collov.ai/pricing?via=min-soo) and [multi-angle](https://collov.ai/multi-angle-staging) pages, read 11 Dec 2026, Monthly tab from our capture that day; [terms](https://collov.ai/terms), copy of 6 Dec; [refund policy](https://collov.ai/refund), effective 4 Mar 2026, read 11 Dec.
-- Virtual Staging AI: [prices](https://www.virtualstagingai.app/prices?via=min-soo), [terms of service](https://www.virtualstagingai.app/terms-of-service) and [API docs](https://docs.virtualstagingai.app/v2-api/endpoints), read 11 Dec 2026, Monthly tab from our capture that day; [day-to-dusk page](https://www.virtualstagingai.app/day-to-dusk), our capture of 11 Dec; [home page](https://www.virtualstagingai.app/?via=min-soo), copy of 27 Oct 2026; [FAQ](https://www.virtualstagingai.app/faq), our captures of 4 Dec, shown in our [pricing guide](/posts/virtual-staging-ai-pricing/); guest library on 9 Dec, captured in our [six-tool comparison](/posts/best-ai-virtual-staging-software/).
+- Collov: [pricing](https://collov.ai/pricing?via=min-soo) and [multi-angle](https://collov.ai/multi-angle-staging) pages, read 11 Dec 2026; Monthly tab, add-on prices and FAQ answers from our capture that day; [terms](https://collov.ai/terms), copy of 6 Dec; [refund policy](https://collov.ai/refund), effective 4 Mar 2026, read 11 Dec.
+- Virtual Staging AI: [prices](https://www.virtualstagingai.app/prices?via=min-soo), [terms of service](https://www.virtualstagingai.app/terms-of-service), read 11 Dec 2026, Monthly tab from our capture that day; [API docs](https://docs.virtualstagingai.app/v2-api/endpoints), copy of 20 Nov 2026; [day-to-dusk page](https://www.virtualstagingai.app/day-to-dusk), our capture of 11 Dec; [home page](https://www.virtualstagingai.app/?via=min-soo), copy of 27 Oct 2026; [FAQ](https://www.virtualstagingai.app/faq), our captures of 4 Dec, shown in our [pricing guide](/posts/virtual-staging-ai-pricing/); guest library on 9 Dec, captured in our [six-tool comparison](/posts/best-ai-virtual-staging-software/).
 - Reviews: Trustpilot for [Virtual Staging AI](https://www.trustpilot.com/review/virtualstagingai.app) and [Collov AI](https://www.trustpilot.com/review/collov.ai), copies of 1 Nov and 31 Oct 2026; [G2](https://www.g2.com/products/virtual-staging-ai-virtualstagingai/reviews), copy of 7 Dec.
 - Practitioner comparison: [We Get Around Network forum](https://www.wegetaroundnetwork.com/topic/21311/virtual-staging-comparo-virtual-staging-ai-vs-collovai/), posted 6 Nov 2025, read 11 Dec 2026 from an undated copy.
-- California AB 723 (Ch. 497, Stats. 2025), Business and Professions Code §10140.8: [chaptered text](https://legiscan.com/CA/text/AB723/), read 11 Dec 2026.
+- California AB 723 (Ch. 497, Stats. 2025), Business and Professions Code §10140.8: [chaptered text](https://legiscan.com/CA/text/AB723/), copy of 10 Dec 2026.
 :::
 
 *Our test outputs are watermarked free-tier renders, shown as delivered. Prices change without notice; if a vendor's site differs from this page, trust the vendor and [tell us](/contact.html).*
