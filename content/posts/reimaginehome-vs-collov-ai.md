@@ -78,9 +78,9 @@ mobile: /assets/images/b8-collov-rerun-2026-12-11-mobile.jpg
 **Collov's four renders from one free upload, 11 December 2026.** The same 790-pixel photo and brief as REimagineHome. Watermarks are Collov's own free-plan marks.
 :::
 
-| Fixed element | Collov, 7 Dec | Collov, 11 Dec, four renders | REimagineHome, four designs |
+| Fixed element | Collov, 7 Dec, render shown | Collov, 11 Dec, four renders | REimagineHome, four designs |
 |---|---|---|---|
-| Cabinets, frosted door, microwave, range | kept; upper doors re-split | kept in 3; **render 1 removed the kitchen** | **kept in 4** |
+| Cabinets, frosted door, microwave, range | kept; upper doors re-split. **Another render that day removed the kitchen** | kept in 3; **render 1 removed the kitchen** | **kept in 4** |
 | Dishwasher | **redrawn** | kept in 2; **a washing machine** in render 3 | **kept in 4** |
 | Fridge water and ice dispenser | **a framed picture** | kept in 2; a mirror-like panel in render 3 | **kept in 4** |
 | Faucet and dark tile band | **a different faucet and tile** | kept in render 2 only; **a kettle where the faucet was** in 3 and 4 | **kept in 4** |
@@ -154,13 +154,13 @@ alt: Screenshots of both pricing pages on 11 December 2026. Collov shows Standar
 | Plan | Monthly | Yearly billing | Credits a month |
 |---|---|---|---|
 | Collov **Standard** | **$27** | $19/mo, billed $228 | 60 uploads |
-| Collov Advanced | $59 | $49/mo, billed $588 | 150 |
-| Collov Premium | $99 | $79/mo, billed $948 | 263 |
-| Collov Enterprise | $170 | $127/mo, billed $1,524 | 526 |
+| Collov Advanced | $59 | $49/mo, billed $588 | 150 uploads |
+| Collov Premium | $99 | $79/mo, billed $948 | 263 uploads |
+| Collov Enterprise | $170 | $127/mo, billed $1,524 | 526 uploads |
 | REimagineHome Essential | $19 | not offered | 30 designs |
 | REimagineHome **Pro** | **$36** | not offered | 200 designs |
-| REimagineHome Advanced | $59 | not offered | 400 |
-| REimagineHome Agency | $119 | not offered | 900 |
+| REimagineHome Advanced | $59 | not offered | 400 designs |
+| REimagineHome Agency | $119 | not offered | 900 designs |
 
 Collov's headline "$19/month" is the yearly price; month to month, Standard is $27. REimagineHome's page title says "$14–$99/mo", which does not match its plan cards; we used the cards. Skip REimagineHome Essential: it has no chat editing, reference photos or high-resolution output.
 
