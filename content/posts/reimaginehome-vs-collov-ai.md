@@ -160,7 +160,7 @@ alt: Screenshots of both pricing pages on 11 December 2026. Collov shows Standar
 
 The other plans, month to month: Collov Advanced $59 (150 uploads), Premium $99 (263) and Enterprise $170 (526), each cheaper billed yearly; REimagineHome Essential $19 (30 designs), Advanced $59 (400) and Agency $119 (900), with no yearly option.
 
-Collov's headline "$19/month" is the yearly price; month to month, Standard is $27. REimagineHome's page title says "$14–$99/mo", which matches an older plan list in its own January 2026 guide, not today's cards. We used the cards, and its FAQ page agrees that paid plans "start at $36/month". Skip REimagineHome Essential: it has no chat editing, reference photos or high-resolution output.
+Collov's headline "$19/month" is the yearly price; month to month, Standard is $27. REimagineHome's page title says "$14–$99/mo", which matches an older plan list in its own January 2026 guide, not today's cards. We used the cards. Its FAQ says plans "start at $36/month for the full agentic experience", which is Pro; the $19 Essential plan has no chat editing, reference photos or high-resolution output, so skip it.
 
 For one **six-photo listing** the cost is close. On Collov Standard, six uploads cost about **$2.70** at the monthly price, and retries are free. On REimagineHome Pro, two designs a photo is about **$2.20**, but every retry and edit is another credit, so three a photo is about $3.20. Our [staging cost calculator](/tools/staging-cost-calculator/) runs the sums for your numbers.
 
@@ -235,7 +235,7 @@ REimagineHome is the one to trust with a room whose fixtures are the point: in f
 | Collov refund: 7 days, 10 images, 2 videos, 2 panoramas | [collov.ai/refund](https://collov.ai/refund), effective 4 March 2026, read 11 Dec 2026 |
 | Collov commercial ownership and MLS disclaimer | [collov.ai/terms](https://collov.ai/terms), as reported in our [Collov AI vs Virtual Staging AI](/posts/collov-ai-vs-virtual-staging-ai/) comparison, checked 10 Dec 2026 |
 | REimagineHome plans, credits, Essential exclusions, Pro features, Real Products at 2 credits, 5 free designs, page title "$14–$99/mo" | [reimaginehome.ai/pricing](https://www.reimaginehome.ai/pricing), read 11 Dec 2026 |
-| REimagineHome paid plans "start at $36/month"; the older $14 to $99 plan list | [reimaginehome.ai/faqs](https://www.reimaginehome.ai/faqs) and its [January 2026 guide](https://www.reimaginehome.ai/blogs/reimaginehome-ai-guide-1767783273), read 11 Dec 2026 |
+| REimagineHome plans "start at $36/month for the full agentic experience" (Pro; Essential is $19); the older $14 to $99 plan list | [reimaginehome.ai/faqs](https://www.reimaginehome.ai/faqs) and its [January 2026 guide](https://www.reimaginehome.ai/blogs/reimaginehome-ai-guide-1767783273), read 11 Dec 2026 |
 | REimagineHome refund: 7 days, fewer than 10 credits, cancel | [reimaginehome.ai/refund-policy](https://www.reimaginehome.ai/refund-policy), last updated 17 July 2026 |
 | REimagineHome output rights, training on uploads, MLS and disclosure duty | [reimaginehome.ai/terms-of-use](https://www.reimaginehome.ai/terms-of-use), last updated 17 July 2026, read 11 Dec 2026 |
 | REimagineHome designs, prompts, timings, reasoning notes | Our test, 11 Dec 2026, no account |
