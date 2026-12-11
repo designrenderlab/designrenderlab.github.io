@@ -1464,7 +1464,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
           <span class="avatar avatar-lg" aria-hidden="true">MH</span>
           <div>
             <p class="author-name">Written by {esc(AUTHOR)}</p>
-            <p class="author-bio">{esc(AUTHOR)} spent six years in Canada, two and a half of them installing kitchens, custom furniture and built-in closets with renovation crews. He reads each vendor's own pricing page and terms, runs the free plans where they allow a test, says plainly what each post did not test, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
+            <p class="author-bio">{esc(AUTHOR)} spent six years in Canada, two and a half of them installing kitchens, custom furniture and built-in closets with renovation crews. He reads each vendor's own pricing page and terms, says in each post which free plans he ran and which he did not, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
           </div>
         </div>
         {end_html}

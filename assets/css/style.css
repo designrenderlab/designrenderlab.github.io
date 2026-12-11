@@ -2812,10 +2812,9 @@ td a {
 @media (pointer: coarse), (max-width: 640px) {
   .jump a { min-height: 44px; padding: 10px 16px; font-size: 14px; }
   .figure-full {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    padding: 0 4px;
+    display: inline-block;
+    padding: 12px 4px;
+    margin: -12px 0;
   }
 }
 
