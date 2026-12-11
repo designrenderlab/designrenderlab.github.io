@@ -497,7 +497,7 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
                 src = label.strip()
                 opts = {}
                 body_lines = inner_md.split("\n")
-                while body_lines and re.match(r"^(alt|mobile):\s", body_lines[0]):
+                while body_lines and re.match(r"^(alt|mobile|size):\s", body_lines[0]):
                     k, v = body_lines.pop(0).split(":", 1)
                     opts[k] = v.strip()
                 inner_md = "\n".join(body_lines).strip()
@@ -524,11 +524,23 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
                         img_html = "<picture>" + phone + img_html[len("<picture>"):]
                     else:
                         img_html = "<picture>" + phone + img_html + "</picture>"
+                fig_cls = "article-figure"
+                d_size = image_size(image_name(raw_href))
+                if opts.get("size") in ("narrow", "medium"):
+                    # UI captures that read better below the full column width on desktop
+                    fig_cls += f" fig-{opts['size']}"
+                elif d_size and d_size[0] < 720:
+                    # never stretch a small capture past its own pixels
+                    fig_cls += " fig-native"
                 out.append(
-                    f'<figure class="article-figure"><a class="figure-zoom" href="{href}" target="_blank" '
+                    f'<figure class="{fig_cls}"><a class="figure-zoom" href="{href}" target="_blank" '
                     f'rel="noopener" title="Open the screenshot at full size">'
                     f'{img_html}</a>{cap_html}</figure>'
                 )
+            elif cls == "details":
+                # :::details <summary text>  /  markdown  /  :::  (closed by default; no script needed)
+                inner = render_md(inner_md, depth, [])
+                out.append(f'<details class="box box-details"><summary>{inline(label or "Show more", depth)}</summary>{inner}</details>')
             else:
                 inner = render_md(inner_md, depth, [])
                 lab = f'<p class="box-label">{esc(label)}</p>' if label else ""
@@ -1280,6 +1292,13 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
             if level == 2 and any(n in low for n in needles) and all(hid != h for _, h, _ in found):
                 found.append((label, hid, text))
                 break
+    # A post can point a chip at a different heading: front matter
+    # "jump_pricing: five-seats-priced-four-ways" (label lower-cased).
+    toc_ids = {h: t for _, h, t in toc}
+    for idx, (label, hid, text) in enumerate(found):
+        want = str(post.get("jump_" + label.lower().replace(" ", "_"), "")).strip()
+        if want in toc_ids:
+            found[idx] = (label, want, toc_ids[want])
     if len(found) >= 3:
         jump_html = (
             '<nav class="jump" aria-label="Jump to a section">\n'
@@ -1395,7 +1414,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
 
     <header class="article-head">
       <p class="kicker">{esc(post.get('category', 'Comparison'))}</p>
-      <h1 class="article-title">{esc(post['title'])}</h1>
+      <h1 class="article-title">{re.sub(r"(\d{4}[–-]\d{2,4})", r'<span class="nowrap">\1</span>', esc(post['title']))}</h1>
       <p class="article-standfirst">{esc(post.get('excerpt', ''))}</p>
       <div class="article-meta">
         <span class="avatar" aria-hidden="true">MH</span>
