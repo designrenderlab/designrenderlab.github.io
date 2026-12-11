@@ -2726,3 +2726,8 @@ td a {
     min-height: 24px;
   }
 }
+
+.figure-full {
+  white-space: nowrap;
+  font-weight: 600;
+}

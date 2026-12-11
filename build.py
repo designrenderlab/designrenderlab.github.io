@@ -293,6 +293,12 @@ def webp_href(href: str, suffix: str = "") -> str:
     return href[: href.rindex(name)] + webp
 
 
+def modified_date(post: dict) -> str:
+    """The later of publish_date and last_checked (a page checked before it
+    went live was not updated after it)."""
+    return max(str(post["publish_date"]), str(post.get("last_checked", post["publish_date"])))
+
+
 def picture(href: str, alt: str, extra: str = "") -> str:
     """<img> with its real width/height, wrapped in <picture> with a WebP
     <source> when one exists. extra is raw attributes, e.g. ' loading="lazy"'."""
@@ -476,14 +482,38 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
                 out.append(f'<div class="cta-row">{btns}</div>')
             elif cls == "figure":
                 # :::figure <image path>  /  caption markdown  /  :::
+                # Optional leading lines: "alt: <text>" (descriptive alt text) and
+                # "mobile: <image path>" (a one-column version served to phones).
                 src = label.strip()
+                opts = {}
+                body_lines = inner_md.split("\n")
+                while body_lines and re.match(r"^(alt|mobile):\s", body_lines[0]):
+                    k, v = body_lines.pop(0).split(":", 1)
+                    opts[k] = v.strip()
+                inner_md = "\n".join(body_lines).strip()
                 caption = inline(inner_md, depth) if inner_md else ""
                 first_sentence = re.split(r"(?<=[.!?])\s", plain(inner_md))[0] if inner_md else ""
-                alt_text = re.sub(r"\s+", " ", re.sub(r"[*\u2014\u2013]", " ", first_sentence))[:120].strip() or "Illustration"
-                cap_html = f"<figcaption>{caption}</figcaption>" if caption else ""
+                alt_text = opts.get("alt") or re.sub(r"\s+", " ", re.sub(r"[*\u2014\u2013]", " ", first_sentence))[:120].strip() or "Illustration"
                 raw_href = fix_href(src, depth)
                 href = attr(raw_href)
+                if opts.get("mobile"):
+                    caption += (f' <a class="figure-full" href="{href}" target="_blank" rel="noopener">'
+                                f'Open full size \u2197</a>')
+                cap_html = f"<figcaption>{caption}</figcaption>" if caption else ""
                 img_html = picture(raw_href, alt_text, LAZY)
+                if opts.get("mobile"):
+                    m_href = fix_href(opts["mobile"], depth)
+                    m_webp = webp_href(m_href)
+                    m_size = image_size(image_name(m_href))
+                    m_dims = f' width="{m_size[0]}" height="{m_size[1]}"' if m_size else ""
+                    phone = ""
+                    if m_webp:
+                        phone += f'<source media="(max-width: 640px)" type="image/webp" srcset="{attr(m_webp)}"{m_dims}>'
+                    phone += f'<source media="(max-width: 640px)" srcset="{attr(m_href)}"{m_dims}>'
+                    if img_html.startswith("<picture>"):
+                        img_html = "<picture>" + phone + img_html[len("<picture>"):]
+                    else:
+                        img_html = "<picture>" + phone + img_html + "</picture>"
                 out.append(
                     f'<figure class="article-figure"><a class="figure-zoom" href="{href}" target="_blank" '
                     f'rel="noopener" title="Open the screenshot at full size">'
@@ -918,7 +948,7 @@ def card(post: dict, depth: int, big: bool = False) -> str:
     <p class="card-kicker">{esc(post.get('category', 'Test'))} <span>·</span> {post['read']} min read</p>
     <{hx} class="card-title"><a href="{attr(rel(depth, f"posts/{post['slug']}/"))}">{esc(post['title'])}</a></{hx}>
     <p class="card-desc">{esc(post.get('excerpt', post.get('meta_description', '')))}</p>
-    <p class="card-meta">Updated {fmt_date(post.get('last_checked', post['publish_date']))} <span>·</span> Prices checked {prices_label(post)}</p>
+    <p class="card-meta">Updated {fmt_date(modified_date(post))} <span>·</span> Prices checked {prices_label(post)}</p>
   </div>
 </article>"""
 
@@ -1115,7 +1145,7 @@ def build_posts_index(posts: list[dict]) -> str:
     <p class="card-kicker">{esc(p.get('category', 'Test'))} <span>·</span> {p['read']} min read</p>
     <h2 class="archive-title"><a href="{attr(p['slug'] + '/')}">{esc(p['title'])}</a></h2>
     <p class="card-desc">{esc(p.get('excerpt', ''))}</p>
-    <p class="card-meta">Published {fmt_date(p['publish_date'])} · Updated {fmt_date(p.get('last_checked', p['publish_date']))} · Prices checked {prices_label(p)}</p>
+    <p class="card-meta">Published {fmt_date(p['publish_date'])} · Updated {fmt_date(modified_date(p))} · Prices checked {prices_label(p)}</p>
   </div>
 </li>"""
         for p in posts
@@ -1183,6 +1213,11 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
     toc: list = []
     body_html = render_md(post["body"], depth, toc)
     rt = reading_time(post["body"])
+    # Show "Updated" unless the page was last checked before it went live.
+    updated_html = ""
+    if str(post.get("last_checked", post["publish_date"])) >= str(post["publish_date"]):
+        updated_html = (f'        <span class="meta-dot" aria-hidden="true">·</span>\n'
+                        f'        <time datetime="{modified_date(post)}">Updated {fmt_date(modified_date(post))}</time>')
     faq = extract_faq(post["body"])
     thumb = post.get("thumb", DEFAULT_OG)
 
@@ -1246,7 +1281,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
             "headline": post["title"],
             "description": post.get("meta_description", ""),
             "datePublished": post["publish_date"],
-            "dateModified": post.get("last_checked", post["publish_date"]),
+            "dateModified": modified_date(post),
             "author": {"@type": "Person", "name": AUTHOR, "url": f"{SITE_URL}/about.html"},
             "publisher": {
                 "@type": "Organization",
@@ -1332,8 +1367,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         <span class="meta-author">By {esc(AUTHOR)}</span>
         <span class="meta-dot" aria-hidden="true">·</span>
         <time datetime="{post['publish_date']}">Published {fmt_date(post['publish_date'])}</time>
-        <span class="meta-dot" aria-hidden="true">·</span>
-        <time datetime="{post.get('last_checked', post['publish_date'])}">Updated {fmt_date(post.get('last_checked', post['publish_date']))}</time>
+{updated_html}
         <span class="meta-dot" aria-hidden="true">·</span>
         <span class="meta-check">Prices checked {prices_label(post)}</span>
         <span class="meta-dot" aria-hidden="true">·</span>
@@ -1386,7 +1420,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         body_class="is-article",
         extra_head=(
             f'<meta property="article:published_time" content="{attr(post["publish_date"])}">\n'
-            f'<meta property="article:modified_time" content="{attr(post.get("last_checked", post["publish_date"]))}">\n'
+            f'<meta property="article:modified_time" content="{attr(modified_date(post))}">\n'
             f'<meta property="article:author" content="{attr(SITE_URL + "/about.html")}">'
         ),
         title_tag=post.get("seo_title") or None,
@@ -1645,7 +1679,7 @@ def build_sitemap(posts: list[dict], pages: list[dict]) -> str:
     urls.append((f"{SITE_URL}/{CALCULATOR_PATH}/", CALCULATOR_CHECKED, "0.8", "monthly",
                  [f"{SITE_URL}/assets/images/{CALCULATOR_OG}"]))
     for p in posts:
-        urls.append((f"{SITE_URL}/posts/{p['slug']}/", p.get("last_checked", p["publish_date"]), "0.9", "monthly",
+        urls.append((f"{SITE_URL}/posts/{p['slug']}/", modified_date(p), "0.9", "monthly",
                      post_images(p)))
     for pg in pages:
         urls.append((f"{SITE_URL}/{pg.get('slug')}.html", pg.get("updated", BUILT.isoformat()), "0.5", "yearly", []))
