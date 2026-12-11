@@ -2102,6 +2102,11 @@ td a {
     padding: 20px 20px 16px;
   }
 
+  /* The FAQ box has no frame, so keep its text flush with the body. */
+  .box-faq {
+    padding: 0;
+  }
+
   .end-cta {
     padding: 26px 22px 24px;
   }

@@ -69,7 +69,7 @@ The photo is a CC0 picture of an empty condo great room: a window wall on the le
 :::figure /assets/images/b8-kitchen-run-2026-12-11.jpg
 alt: Three views of the same wood kitchen with a stainless fridge. The original photo; Collov AI's free render, where the fridge's water dispenser is replaced by a framed picture and a white armchair and round table are added; and REimagineHome's free design, where the dispenser, faucet, dishwasher and tile band look as photographed.
 mobile: /assets/images/b8-kitchen-run-2026-12-11-mobile.jpg
-**The kitchen run, three ways.** Left: the original. Middle: Collov's free trial, 7 December 2026. Right: REimagineHome's first free design, 11 December 2026. Both renders are watermarked free outputs.
+**The kitchen run, three ways:** the original, Collov's free trial on 7 December 2026, and REimagineHome's first free design on 11 December 2026. Both renders are watermarked free outputs.
 :::
 
 :::figure /assets/images/b8-collov-rerun-2026-12-11.jpg
@@ -87,6 +87,7 @@ mobile: /assets/images/b8-collov-rerun-2026-12-11-mobile.jpg
 | Added unasked | stools against the cabinets, wall art | a TV wall in render 1; a pendant lamp in render 3 | a plant, canisters and a cutting board on the counter |
 
 :::figure /assets/images/b8-kitchen-closeup-2026-12-11.jpg
+mobile: /assets/images/b8-kitchen-closeup-2026-12-11-mobile.jpg
 alt: Close-up crops of the fridge door and the sink area from the original photo, Collov's 7 December render and REimagineHome's design. In Collov's crop the dispenser is a framed picture and the faucet is a different model; REimagineHome's crops match the original.
 **Close up.** In each row: the original, Collov's 7 December render, REimagineHome's first design. Top: the fridge door. Bottom: the sink, faucet and tile band.
 :::
@@ -122,7 +123,7 @@ Design 2 tested REimagineHome's main selling point: *"Replace the sofa with a sm
 :::figure /assets/images/b8-reimagine-edit-2026-12-11.jpg
 alt: Two crops of the staged living area. In the first, a light sofa with a throw; in the second, a smaller dark green loveseat in the same place, with the rug, coffee table, woven chair and plants unchanged.
 mobile: /assets/images/b8-reimagine-edit-2026-12-11-mobile.jpg
-**One sentence, one credit.** Left: design 1. Right: design 2. The sofa became a green loveseat; the rug, table, chair and plants stayed where they were.
+**One sentence, one credit.** From design 1 to design 2 the sofa became a green loveseat; the rug, table, chair and plants stayed where they were.
 :::
 
 Only the sofa changed: one credit for a client who says "the same, but a smaller sofa". On Collov Standard you re-run the photo and get four new rooms, any of which may move something else; its AI Chat Edit starts on Advanced.
