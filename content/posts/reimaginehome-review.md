@@ -171,6 +171,10 @@ REimagineHome is the tool we would test first on any listing where the room has 
 
 Buy Pro at $36, not Essential at $19. The cheaper plan is a different, older tool, and the free test will not tell you how it behaves. Get the licence terms in writing before the first client listing, and label every render.
 
+:::live reimaginehome-vs-collov-ai
+Choosing between REimagineHome and Collov? We put the same kitchen photo through both free tiers in [REimagineHome vs Collov AI](/posts/reimaginehome-vs-collov-ai/).
+:::
+
 **About the author.** Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He judges every tool on this site by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
 ## Sources

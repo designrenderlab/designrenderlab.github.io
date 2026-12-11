@@ -234,7 +234,7 @@ Collov. Listing video starts on Premium, and 360° panoramas and 3D tours cost 2
 
 ## The verdict
 
-REimagineHome is the one to trust with a room whose fixtures are the point: it changed what it was asked to change and nothing else, five designs out of five. Collov is the better-equipped listing tool and the better buy for staging empty rooms by the dozen, as long as someone checks every render against the photo.
+REimagineHome is the one to trust with a room whose fixtures are the point: in five designs out of five it kept every cabinet, appliance and fixture, and the only things it added unasked were small props on the counter. Collov is the better-equipped listing tool and the better buy for staging empty rooms by the dozen, as long as someone checks every render against the photo.
 
 **About the author.** Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He checks each vendor's published prices and terms against real drawing and interior fit-out standards, and judges every tool here by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
