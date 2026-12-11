@@ -299,7 +299,7 @@ def modified_date(post: dict) -> str:
     return max(str(post["publish_date"]), str(post.get("last_checked", post["publish_date"])))
 
 
-def picture(href: str, alt: str, extra: str = "") -> str:
+def picture(href: str, alt: str, extra: str = "", sizes: str = "(max-width: 760px) 92vw, 720px") -> str:
     """<img> with its real width/height, wrapped in <picture> with a WebP
     <source> when one exists. extra is raw attributes, e.g. ' loading="lazy"'."""
     size = image_size(image_name(href))
@@ -314,7 +314,7 @@ def picture(href: str, alt: str, extra: str = "") -> str:
         # dense screens take the full file.
         srcset = f"{attr(webp800)} 800w, {attr(webp)} {size[0]}w"
         return (f'<picture><source type="image/webp" srcset="{srcset}" '
-                f'sizes="(max-width: 760px) 92vw, 720px">{img}</picture>')
+                f'sizes="{sizes}">{img}</picture>')
     return f'<picture><source type="image/webp" srcset="{attr(webp)}">{img}</picture>'
 
 
@@ -1299,6 +1299,17 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         want = str(post.get("jump_" + label.lower().replace(" ", "_"), "")).strip()
         if want in toc_ids:
             found[idx] = (label, want, toc_ids[want])
+    # Or replace the chips entirely: front matter
+    # "jump: Short answer=the-short-answer; Five-step routine=the-five-step-routine"
+    if post.get("jump"):
+        custom = []
+        for part in str(post["jump"]).split(";"):
+            if "=" in part:
+                lab, want = (x.strip() for x in part.split("=", 1))
+                if want in toc_ids:
+                    custom.append((lab, want, toc_ids[want]))
+        if len(custom) >= 3:
+            found = custom
     if len(found) >= 3:
         jump_html = (
             '<nav class="jump" aria-label="Jump to a section">\n'
@@ -1309,6 +1320,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
 
     # Related posts are generated from the posts that actually exist on this
     # build, so a link here can never point at a page that was never written.
+    related_title = "Related reading" if post.get("category") == "Guides" else "More tests"
     others = [p for p in (others or []) if p.get("slug") != slug]
     # Closest first: posts that share the most tags, then the newest.
     mine = {str(t).lower() for t in post.get("tags", [])}
@@ -1316,8 +1328,8 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
                                            "" if not p.get("publish_date") else -int(str(p["publish_date"]).replace("-", ""))))
     related = others[:3]
     related_html = (
-        '<nav class="related" aria-label="More tests">\n'
-        '  <h2 class="related-title">More tests</h2>\n  <ul class="related-list">\n'
+        f'<nav class="related" aria-label="{related_title}">\n'
+        f'  <h2 class="related-title">{related_title}</h2>\n  <ul class="related-list">\n'
         + "".join(
             f'    <li><a href="{attr(rel(depth, "posts/" + p["slug"] + "/"))}">{esc(p["title"])}</a>'
             f'<span class="related-meta">{esc(p.get("category", "Test"))} · prices checked {esc(prices_label(p))}</span></li>\n'
@@ -1367,7 +1379,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
             "@type": "BreadcrumbList",
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
-                {"@type": "ListItem", "position": 2, "name": "Tests", "item": f"{SITE_URL}/posts/"},
+                {"@type": "ListItem", "position": 2, "name": "Articles" if post.get("category") == "Guides" else "Tests", "item": f"{SITE_URL}/posts/"},
                 {"@type": "ListItem", "position": 3, "name": post.get("category", "Test")},
             ],
         }
@@ -1408,7 +1420,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
   <div class="wrap">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="{attr(rel(depth, 'index.html'))}">Home</a><span aria-hidden="true">/</span>
-      <a href="{attr(rel(depth, 'posts/index.html'))}">Tests</a><span aria-hidden="true">/</span>
+      <a href="{attr(rel(depth, 'posts/index.html'))}">{"Articles" if post.get("category") == "Guides" else "Tests"}</a><span aria-hidden="true">/</span>
       <span class="breadcrumb-current">{esc(post.get('category', 'Comparison'))}</span>
     </nav>
 
@@ -1433,7 +1445,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
     {jump_html}
 
     <figure class="article-hero">
-      {picture(rel(depth, 'assets/images/' + thumb), post.get('thumb_alt', 'Interior render used as the illustration for this comparison'), HERO_ATTRS)}
+      {picture(rel(depth, 'assets/images/' + thumb), post.get('thumb_alt', 'Interior render used as the illustration for this comparison'), HERO_ATTRS, "(max-width: 760px) 92vw, 960px")}
       <figcaption>{esc(post.get('thumb_caption', 'Illustration: a rendered living room and kitchen of the kind these tools are asked to stage.'))}</figcaption>
     </figure>
 
@@ -1452,7 +1464,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
           <span class="avatar avatar-lg" aria-hidden="true">MH</span>
           <div>
             <p class="author-name">Written by {esc(AUTHOR)}</p>
-            <p class="author-bio">{esc(AUTHOR)} spent six years in Canada, two and a half of them installing kitchens, custom furniture and built-in closets with renovation crews. He reads each vendor's own pricing page and terms, tests what the free plans allow on real photos, says so where a test was not possible, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
+            <p class="author-bio">{esc(AUTHOR)} spent six years in Canada, two and a half of them installing kitchens, custom furniture and built-in closets with renovation crews. He reads each vendor's own pricing page and terms, runs the free plans where they allow a test, says plainly what each post did not test, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
           </div>
         </div>
         {end_html}

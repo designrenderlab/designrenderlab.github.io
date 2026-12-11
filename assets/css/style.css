@@ -2818,3 +2818,8 @@ td a {
     padding: 0 4px;
   }
 }
+
+/* Hero no taller than ~540px on wide screens, so the answer starts near the fold */
+@media (min-width: 1000px) {
+  .article-hero { max-width: 960px; }
+}
