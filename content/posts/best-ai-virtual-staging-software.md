@@ -237,7 +237,7 @@ Two did on 9 December: Collov's five watermarked photos, four rooms, two styles,
 
 ### Can I use the images on an MLS listing?
 
-Only with disclosure. In California it is the law: since 1 January 2026, **AB 723** requires a label on or next to every digitally altered listing photo and a link or QR code to the original ([our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/)). Elsewhere it is usually your MLS's rule. Collov and Virtual Staging AI include a commercial licence on paid tiers and a disclaimer feature; Collov's one-click disclaimer starts at Advanced. Confirm both before you pay.
+Only with disclosure. In California it is the law: since 1 January 2026, **AB 723** requires a label on or next to every digitally altered listing photo and a link or QR code to the original ([our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/)). Elsewhere it is usually your MLS's rule. Collov and Virtual Staging AI include a commercial licence on paid tiers and a disclaimer feature; Collov's one-click disclaimer comes with every paid plan, from Standard. Confirm both before you pay.
 
 ### Is yearly billing worth it?
 

@@ -4,7 +4,7 @@ seo_title: "REimagineHome review (2026–27): $19 to $119, tested"
 slug: reimaginehome-review
 meta_description: "REimagineHome's five free designs need no account. We ran a real listing photo through it: wall, window and fireplace kept. Plans, credits, refunds."
 publish_date: 2026-12-10
-last_checked: 2026-12-10
+last_checked: 2026-12-11
 category: Reviews
 tags: [reimaginehome review, reimaginehome pricing, ai virtual staging, virtual staging free trial, ai interior design]
 thumb: b6-reimagine-thumb.jpg
@@ -122,10 +122,13 @@ The Refund Policy (last updated 17 July 2026) is short and strict:
 
 Ten credits is ten designs. If you run your test on the paid plan, you will pass that limit in an afternoon. That is the practical reason to use the five free designs first: they cost nothing and do not touch the refund rule.
 
+## Rights, training and labelling
+
+REimagineHome's terms of use (last updated 17 July 2026) let you use outputs "for personal or commercial purposes permitted by your plan and applicable law", and warn that "similar or identical outputs may be generated for other users". They also let REimagineHome use your uploads to train its AI models, subject to the choices in its privacy policy. Labelling is your job: the terms say virtually staged images "may require clear disclosure" and that you must review outputs and add any required disclosures before publishing.
+
 ## What we could not verify
 
-- **Commercial use and ownership.** The pricing page asks "Are outputs safe to share with clients?" but did not show an answer when we read it. We found no published licence terms to quote. Ask in writing before you put a render on a listing.
-- **MLS compliance.** Not mentioned. The duty to label is yours anyway.
+- **Which plans allow commercial use.** The terms tie commercial use to "your plan", and the pricing page's "Are outputs safe to share with clients?" showed no answer when we read it. Confirm your plan covers client work before you put a render on a listing.
 - **Paid output quality.** We tested the free tier, which the vendor says runs the same engine as paid plans. We did not buy a plan.
 - **User reviews.** Its Trustpilot profile had a single review when last captured, too few to summarise.
 - **Price.** The plan data says $19 to $119; the page metadata says $14 to $99. The checkout price is the one to trust.
@@ -162,14 +165,14 @@ Within 7 days of your first paid purchase, if you have used fewer than 10 credit
 
 ### Can I use the images on a real estate listing?
 
-Only with a "virtually staged" label and, in California, a link to the original photo. Check REimagineHome's licence terms in writing first; we could not find them published.
+Only with a "virtually staged" label and, in California, a link to the original photo. REimagineHome's terms allow commercial use "permitted by your plan" and put the disclosure duty on you.
 :::
 
 ## The verdict
 
 REimagineHome is the tool we would test first on any listing where the room has to look like itself. Its free tier is the most honest preview in the category: no account, the paid engine, and a panel that tells you what it intends to keep.
 
-Buy Pro at $36, not Essential at $19. The cheaper plan is a different, older tool, and the free test will not tell you how it behaves. Get the licence terms in writing before the first client listing, and label every render.
+Buy Pro at $36, not Essential at $19. The cheaper plan is a different, older tool, and the free test will not tell you how it behaves. Confirm your plan covers client work before the first listing, and label every render.
 
 :::live reimaginehome-vs-collov-ai
 Choosing between REimagineHome and Collov? We put the same kitchen photo through both free tiers in [REimagineHome vs Collov AI](/posts/reimaginehome-vs-collov-ai/).
@@ -184,6 +187,7 @@ Choosing between REimagineHome and Collov? We put the same kitchen photo through
 | Plans, credits, Essential exclusions, Pro features, 1 or 2 credits per design, 5 free designs, no card | [reimaginehome.ai/pricing](https://www.reimaginehome.ai/pricing), read 9 and 10 Dec 2026 |
 | $19 / $36 / $59 / $119 plan prices; $0.18 per Pro credit in the app; "Sign up to download"; watermark | App and pricing screens, 9 Dec 2026 (our captures) |
 | Refund: 7 days, fewer than 10 credits, cancel; EEA/UK 14 days; last updated 17 July 2026 | [reimaginehome.ai/refund-policy](https://www.reimaginehome.ai/refund-policy) |
+| Commercial use, similar outputs, training on uploads, disclosure duty; last updated 17 July 2026 | [reimaginehome.ai/terms-of-use](https://www.reimaginehome.ai/terms-of-use), read 11 Dec 2026 |
 | Our test: 1,023 × 681 JPEG in, 1,537 × 1,023 PNG out, 40–60 s, Design reasoning quotes | Our captures, 9 Dec 2026 |
 | Collov AI and Virtual Staging AI per-listing costs | [Our six-tool comparison](/posts/best-ai-virtual-staging-software/) |
 
