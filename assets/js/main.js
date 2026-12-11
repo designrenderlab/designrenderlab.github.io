@@ -55,9 +55,13 @@
     if (!targets.length) return;
 
     var setActive = function () {
+      /* A section counts as current once its heading is in the top third
+         of the window, so the highlight moves when the reader reaches it,
+         not only after the heading has scrolled under the header. */
+      var line = Math.max(110, window.innerHeight * 0.33);
       var current = targets[0];
       for (var i = 0; i < targets.length; i++) {
-        if (targets[i].el.getBoundingClientRect().top - 110 <= 0) current = targets[i];
+        if (targets[i].el.getBoundingClientRect().top - line <= 0) current = targets[i];
       }
       links.forEach(function (a) {
         a.classList.remove("is-active");
