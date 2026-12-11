@@ -103,7 +103,7 @@ size: medium
 Every render from our free tests would need a label, because every one adds furniture. Some changed the property itself:
 
 - **Collov AI, 9 December:** the hallway window became a suburban street. Views through windows are named in the statute, and CRMLS bars the change even labelled. We would not use the image at all. ([The test](/posts/best-ai-virtual-staging-software/))
-- **Virtual Staging AI, 4 December:** the three outputs kept the window wall, sill, shelves and floor; only the furniture changed. Chairs hide part of the radiator cover, so check behind furniture before you call a render unaltered. ([The test](/posts/virtual-staging-ai-pricing/))
+- **Virtual Staging AI, 4 December:** the two outputs we checked at full size kept the window wall, sill, shelves and floor; the third we saw only as a thumbnail. Chairs hide part of the radiator cover, so check behind furniture before you call a render unaltered. ([The test](/posts/virtual-staging-ai-pricing/))
 - **Collov AI, 7 December, kitchen:** the default run turned the stainless dishwasher into a two-drawer unit, put a framed picture where the fridge's water and ice dispenser was, and redrew the tile band and the faucet. The two appliance changes would need a label under CRMLS, and they misstate what is installed; the faucet (a fixture) and the tile band (part of the wall) are barred without a matching remodel. ([The test](/posts/collov-ai-review/))
 - **REimagineHome, 9 December:** kept the window, fireplace and wall colour, and removed a paint can from the floor. Ordinary staging, but still a change: label it. ([The test](/posts/reimaginehome-review/))
 
@@ -129,7 +129,8 @@ No tool makes you compliant on its own; each one's terms put the duty on the use
 |---|---|---|
 | [Collov AI](https://collov.ai/pricing?via=min-soo) | "One-click virtual staging disclaimer" in **Standard** ($19 a month billed yearly), the cheapest paid plan. Not on the free trial | "Outputs are not guaranteed to comply with MLS, advertising, or regulatory standards" |
 | [Virtual Staging AI](https://www.virtualstagingai.app/prices?via=min-soo) | An API option that adds "a small "Virtually Staged" disclaimer in the lower right corner" | They ask for "HUMAN REVIEW OF THE OUTPUT", though the homepage says "Fully MLS compliant" |
-| HomeDesignsAI, Foyr Neo, REimagineHome, Coohom, Interior AI, Apply Design | None we could verify on the pages we read | Check before relying on the tool for listing work |
+| REimagineHome | None. Free outputs carry a tiled brand watermark and a "Generated using REimagineHome.ai" mark; CRMLS notes the watermark, but it does not say the image was altered | Check before relying on the tool for listing work |
+| HomeDesignsAI, Foyr Neo, Coohom, Interior AI, Apply Design | None we could verify on the pages we read | Check before relying on the tool for listing work |
 
 :::figure /assets/images/b3-collov-download-2026-12-07.jpg
 alt: Collov AI's download dialog on the free trial: a before and after kitchen preview, then Image Format JPG, Resolution Original-1080p, Watermark With Collov Watermark, and a greyed-out Virtual Staging Disclaimer row with an Upgrade button.
@@ -155,8 +156,9 @@ Check Virtual Staging AI's "small" corner label against "reasonably conspicuous"
 
 ## Outside California
 
-AB 723 binds only California listings. Elsewhere, similar duties come from other bodies:
+AB 723 binds only California listings. Wisconsin has passed a disclosure law of its own; elsewhere, similar duties come from codes of ethics, MLSs and regulators:
 
+- **Wisconsin, from 1 January 2027.** 2025 Wisconsin Act 69 (Assembly Bill 456, enacted 9 December 2025) creates s. 452.136(1m): a licensee "shall in all advertising disclose if the advertising has been altered or modified using technology, including artificial intelligence, to add, remove, or change elements of the property that creates a false or misleading impression of the property". The act's text does not mention a link to the original.
 - **REALTORS® anywhere in the US.** Article 12 of NAR's Code of Ethics (2026 edition) says members "shall present a true picture in their advertising, marketing, and other representations", and Standard of Practice 12-10 extends that to "images" and bars "use of misleading images". It asks for no label in so many words.
 - **Other MLSs.** Rules differ. NorthstarMLS (Minnesota) published proposed guidelines in July 2026. The disclosure "must appear" in the photo caption or file name "visible in the listing viewer", or on the altered photo; a best-practice clause also lists remarks, but the "must" clause does not. Each staged room should have an unaltered "Before" image, and "Virtual staging is permitted only to add or remove personal property such as furniture and décor". Read your own MLS's rules before you stage.
 - **New York.** The Department of State's trend alert of 13 November 2025 warns that AI tools "may produce misleading or exaggerated representation of properties" and cites the existing rule that ads "must include an honest and accurate depiction of the property". It adds no label rule.
@@ -167,7 +169,7 @@ AB 723 binds only California listings. Elsewhere, similar duties come from other
 :::faq
 ### Does AB 723 apply outside California?
 
-No. Elsewhere, NAR's Code of Ethics bars misleading images, and some MLSs and Canadian regulators ask for labels, as the [outside California](#outside-california) section shows.
+No. Wisconsin's own disclosure law starts on 1 January 2027; elsewhere, NAR's Code of Ethics bars misleading images, and some MLSs and Canadian regulators ask for labels, as the [outside California](#outside-california) section shows.
 
 ### Is a watermark from the staging tool enough?
 
@@ -205,7 +207,7 @@ AB 723 does not ban virtual staging. It bans an altered listing photo that a buy
 | DRE's summary of AB 723 | [DRE Updates: 2025 bill summaries](https://dre.ca.gov/Newsroom/DRE_Updates/2026_05_06_EOY_Bill_Summaries_2025.html), 6 May 2026, stored copy 8 Dec 2026 |
 | DRE citations up to $2,500 | [DRE: Citation and fine](https://www.dre.ca.gov/licensees/CiteandFine.html), stored copy 17 Sep 2026 |
 | CRMLS Rule 11.5.2 and its February FAQ | [CRMLS Digitally Altered Images FAQs](https://go.crmls.org/wp-content/uploads/2026/02/2026_Digitally_Altered_Images_FAQs_v1.pdf), updated 13 Feb 2026, stored copy 11 Dec 2026 |
-| CRMLS warning and $250 fine; "When in doubt…" | [CRMLS knowledge base: Digitally Altered Image Guidance & FAQs](https://kb.crmls.org/?p=10900), updated 1 Dec 2026, read 11 Dec 2026 |
+| CRMLS warning and $250 fine; "When in doubt…"; REimagineHome watermark | [CRMLS knowledge base: Digitally Altered Image Guidance & FAQs](https://kb.crmls.org/?p=10900), updated 1 Dec 2026, read 11 Dec 2026 |
 | SFARMLS fields; decluttering | [SFAR: Digitally Altered Images (AB-723)](https://sfar.freshdesk.com/support/solutions/articles/69000874999), last modified 10 Dec 2025, stored copy 9 Dec 2026 |
 | Sample captions; general advertising law | [San Diego REALTORS®: Are your listing photos compliant?](https://www.sdar.com/news/are-your-listing-photos-compliant.html), 1 Jan 2026, stored copy 11 Dec 2026 |
 | Civil liability, older listings, virtual tours | [Inman, 23 Jan 2026](https://www.inman.com/2026/01/23/what-you-should-know-about-californias-new-listing-photo-law/), stored copy 11 Dec 2026 |
@@ -213,6 +215,7 @@ AB 723 does not ban virtual staging. It bans an altered listing photo that a buy
 | Collov disclaimer in Standard | [collov.ai/pricing](https://collov.ai/pricing), read 11 Dec 2026 |
 | Collov terms §5 | [collov.ai/terms](https://collov.ai/terms), stored copy 6 Dec 2026 |
 | Virtual Staging AI claims, terms, API label | [virtualstagingai.app](https://www.virtualstagingai.app/), stored copy 27 Oct 2026 · [terms §4.3](https://www.virtualstagingai.app/terms-of-services), read 11 Dec 2026 · [API docs](https://docs.virtualstagingai.app/endpoints), stored copy 11 Dec 2026 |
+| Wisconsin Act 69, s. 452.136(1m), start date | [2025 Assembly Bill 456, enrolled text (Wisconsin Governor's office)](https://content.govdelivery.com/attachments/WIGOV/2025/12/08/file_attachments/3486488/ab456.pdf), read 11 Dec 2026 · act number and enactment date: [Wisconsin Real Estate Examining Board papers (DSPS)](https://dsps.wi.gov/Documents/BoardCouncils/REB/REF/January%202026%20WRA%20Memo%20and%20Materials.pdf), dated 9 Jan 2026 · official page: [Act 69 on the Wisconsin Legislature site](https://docs.legis.wisconsin.gov/2025/related/acts/69) |
 | New York trend alert | [NY Department of State, 13 Nov 2025](https://dos.ny.gov/news/new-york-department-state-issues-new-trend-alert-warning-homebuyers-ai-generated-home-listings), stored copy 10 Dec 2026 |
 | NAR Article 12 and SoP 12-10 | [NAR Code of Ethics, Article 12](https://www.nar.realtor/about-nar/governing-documents/code-of-ethics/the-code-of-ethics-article-12), 2026 edition, stored copy 11 Dec 2026 |
 | NorthstarMLS proposed guidelines | [NorthstarMLS: virtual staging and AI-enhanced photos](https://northstarmls.com/insights/guidelines-for-virtual-staging-and-ai-enhanced-listing-photos/), 10 Jul 2026, read 11 Dec 2026 |

@@ -22,21 +22,18 @@ end_cta2_label: "Price a month of staging →"
 end_cta2_url: /tools/staging-cost-calculator/
 ---
 
-*Prices in USD, before tax, from each vendor's own pages on **11 December 2026**. Interior AI's and BoxBrownie's pages were served to us as copies stored on 10 and 11 December. Virtual Staging AI's and Collov's monthly prices, and REimagineHome's plan prices, are from our captures of their pricing pages that day.*
+*Prices in USD, before tax, from each vendor's own pages on **11 December 2026**; Interior AI's and BoxBrownie's were served as copies stored on 10 and 11 December. Virtual Staging AI's and Collov's monthly prices and REimagineHome's plan prices are from our captures of their pricing pages that day.*
 
 **Affiliate disclosure:** Links to Collov AI, Virtual Staging AI and HomeDesignsAI are affiliate links: if you buy through them, we may earn a commission at no extra cost to you. Links to REimagineHome and the other tools earn nothing.
 
-We priced six AI virtual staging tools from their own pages. Only two, **REimagineHome** and **Collov AI**, gave us a render without paying, so only those two ran on our test photo. The other four are priced but **not tested**: we have no render of our photo from them.
+We priced six AI virtual staging tools. Only two, **REimagineHome** and **Collov AI**, gave us a render without paying, so only those two ran on our test photo; the other four are priced but **not tested**.
 
 ## The short answer
 
 :::answer
 - **To keep the room as photographed, REimagineHome.** It kept the window, fireplace and wall in both living-room runs, and the kitchen in all four kitchen designs. Five free designs, no account; Pro is **$36 a month**, billed monthly only.
 - **For filling empty rooms in volume, Collov AI.** Four renders per upload for **$27 a month billed monthly**, or **$19 a month billed yearly** ($228 up front). Check every render: one changed the view through a window, and three of four kitchen renders changed something built in.
-- **Virtual Staging AI:** **$25 a month** billed monthly, or **$16 a month billed yearly** ($192 up front), for 6 photos. No free upload on 9 December. Not tested.
-- **HomeDesignsAI:** staging on Expert only, by its FAQ and support team; **$37 a month** billed monthly. Not tested.
-- **Interior AI:** staging is on the Premium card, **$99 a month** billed monthly, though one line on the same page says the $49 Pro plan can stage. No free plan, no refunds. Not tested.
-- **Apply Design:** **$10.50 to $15** an image, no subscription, first image free. Not tested.
+- **Not tested:** Virtual Staging AI (**$25 a month** for 6 photos; no free upload), HomeDesignsAI (staging on Expert, **$37 a month**), Interior AI (staging on Premium, **$99 a month**; no refunds) and Apply Design (**$10.50 to $15** an image, first image free).
 :::
 
 :::cta
@@ -47,7 +44,7 @@ We priced six AI virtual staging tools from their own pages. Only two, **REimagi
 
 ## Pricing: the six tools
 
-Each row is the cheapest plan that stages a listing photo. "Billed yearly" is the monthly rate when you pay twelve months up front.
+Each row is the cheapest plan that stages. "Billed yearly" is the monthly rate when you pay twelve months up front.
 
 | Tool | Plan that stages | Billed monthly | Billed yearly | One unit at the monthly price |
 |---|---|---|---|---|
@@ -58,11 +55,11 @@ Each row is the cheapest plan that stages a listing photo. "Billed yearly" is th
 | **Interior AI** | Premium: 5,000 designs | $99 | $49 ($599 a year) | $0.02 per design |
 | **Apply Design** | Coins, no plan | No plan | No plan | $10.50–$15 per image |
 
-The last column is the monthly price divided by the plan's allowance; bigger plans cost less per unit. Three cautions:
+The last column is the monthly price divided by the allowance. Three cautions:
 
-- **REimagineHome's $19 Essential plan** (30 credits) has "No Next-Gen AI or High Resolution Quality", so Pro is the one to compare. Its card prints Pro at "$0.19" a credit; $36 ÷ 200 is $0.18.
-- **A credit is not a photo.** HomeDesignsAI says "A photo redesign is 1 credit" but not what staging uses; Interior AI does not say how designs are counted. Their $0.02 is an allowance, not a cost per photo.
-- **HomeDesignsAI's yearly price is a first-year price.** Its FAQ says the plan "renews automatically once a year at the standard price", without printing it.
+- **REimagineHome's $19 Essential plan** has "No Next-Gen AI or High Resolution Quality", so Pro is the one to compare. Its card prints "$0.19" a credit; $36 ÷ 200 is $0.18.
+- **A credit is not a photo.** HomeDesignsAI says "A photo redesign is 1 credit" but not what staging uses; Interior AI does not say how designs are counted.
+- **HomeDesignsAI's yearly price is a first-year price:** the plan "renews automatically once a year at the standard price", which is not printed.
 
 :::figure /assets/images/b8-pricing-2026-12-11.jpg
 alt: Two pricing pages captured on 11 December 2026. Collov AI with Monthly selected shows Standard $27, Advanced $59, Premium $99 and Enterprise $170 a month, each with a lower "with yearly billing" price of $19, $49, $79 and $127. REimagineHome shows Essential $19, Pro $36, Advanced $59 and Agency $119 a month for 30, 200, 400 and 900 credits.
@@ -72,44 +69,44 @@ mobile: /assets/images/b8-pricing-r4-mobile.jpg
 
 ## Features side by side
 
-What each vendor's own page says, plus what we saw on the free tiers on 9 December.
+From each vendor's page, plus the free tiers on 9 December.
 
 | Tool | Free to try | Paid plan: license and watermark | Re-running one photo |
 |---|---|---|---|
 | **REimagineHome** | 5 designs, no account; watermarked | "Watermark-free"; no license terms on its pricing page | 1 credit a design |
-| **Collov AI** | 5 uploads, no account; watermarked | "Commercial photo license", "No watermark" | "Unlimited regeneration" on the card; FAQ headed "10 regenerations" |
+| **Collov AI** | 5 uploads, no account; watermarked | "Commercial photo license", "No watermark" | "Unlimited regeneration", with limits (see Collov below) |
 | **Virtual Staging AI** | No upload control on 9 Dec | "No watermark"; terms allow "any lawful purpose" | "Unlimited renders and downloads" |
 | **HomeDesignsAI** | Upload accepted, render locked | "Commercial license, no watermark" | Not stated; a redesign is 1 credit |
 | **Interior AI** | No free plan | "Commercial use license" | Not stated |
 | **Apply Design** | "First image is free" (not used) | Not stated on its pricing page | "On-the-spot revisions" |
 
-Only Collov lists a disclosure label: Standard's "One-click virtual staging disclaimer". None of the other five pricing pages lists one.
+Only Collov's pricing page lists a disclosure label: Standard's "One-click virtual staging disclaimer".
 
 ### Styles, ease of use and extras
 
-What each vendor lists, plus the steps we went through on the two free tiers we could use:
+What each vendor lists, plus our steps on the two free tiers we used:
 
-- **REimagineHome:** you type what you want in a chat, and on Pro edits build on the last design ("Incremental editing without starting over"). Its pricing page names no style or room-type count, and Essential has "No conversational AI, references, or Real Products flow". Our steps: type a prompt, wait 40 to 60 seconds, sign up free to download. Extras: exteriors and landscaping; no video or 3D.
-- **Collov AI:** you pick a room type and a style, and one upload returns four renders. Standard lists "Access to all room types & styles" without a count; the free trial locks Kitchen (see the kitchen run below). Our steps: upload, answer the furniture detector, pick settings; four renders took about 30 seconds against a claimed "10 second turn-around". Extras: twilight from Advanced, tours and 360° from Premium.
-- **Virtual Staging AI:** every plan lists "All room types and styles for standard staging", with no count, and claims "10 seconds turnaround". Not tested.
-- **HomeDesignsAI:** Expert lists "200+ styles & spaces"; the tool menu includes Virtual Staging, Declutter and Material Swap, in three steps ("Upload Your Photo", "Customize", "Done"). It claims "a real redesign in 30 seconds". Extras: video walkthroughs, 3D floor plans, a twilight sky. Not tested.
-- **Interior AI:** its FAQ lists "30+ room types and 50+ interior styles", with a "Virtual staging (fill empty rooms)" mode and an editor to "brush away artefacts yourself". It claims "about 25 seconds" a design. Extras: walkthrough videos on Premium. Not tested.
-- **Apply Design:** one-click staging returns images "based on your design preferences" with a "15-minute turnaround"; or you stage it yourself in a "drag-and-drop editor" with "Unlimited DIY revisions" for 1 coin. Extras: 360° images for 2.5 coins. Not tested.
+- **REimagineHome:** you type what you want in a chat; on Pro, edits build on the last design ("Incremental editing without starting over"). No style or room-type count; Essential has "No conversational AI, references, or Real Products flow". Extras: exteriors and landscaping; no video or 3D.
+- **Collov AI:** pick a room type and a style; one upload returns four renders. Standard lists "Access to all room types & styles", no count; the free trial locks Kitchen. It claims a "10 second turn-around"; ours took about 30 seconds. Extras: twilight from Advanced, tours and 360° from Premium.
+- **Virtual Staging AI:** "All room types and styles for standard staging", no count; "10 seconds turnaround".
+- **HomeDesignsAI:** Expert lists "200+ styles & spaces"; the tool menu includes Virtual Staging, Declutter and Material Swap; "a real redesign in 30 seconds". Extras: video walkthroughs, 3D floor plans, a twilight sky.
+- **Interior AI:** "30+ room types and 50+ interior styles", a "Virtual staging (fill empty rooms)" mode and a brush to "brush away artefacts yourself"; "about 25 seconds" a design.
+- **Apply Design:** one-click staging with a "15-minute turnaround", or a "drag-and-drop editor" with "Unlimited DIY revisions" for 1 coin. Extras: 360° images.
 
 :::note What to check before you pay
-- **Does it keep what is built?** Windows, fireplaces, cabinets and appliances. Run your hardest room through a free tier and compare at full size.
-- **What does a usable photo cost?** Count the retries. Virtual Staging AI lists "Unlimited renders and downloads". Collov's card says "Unlimited regeneration", though its terms (§8.1) allow throttling for "Excessive regeneration". REimagineHome charges a credit a design.
-- **How tight is the refund?** Collov and REimagineHome refund within 7 days and about ten images; Interior AI not at all.
-- **Is there a license and a disclosure label?** California requires a label on altered listing photos (see the FAQ).
-- **Monthly or yearly?** Yearly is cheaper only if you stage every month.
+- **Does it keep what is built?** Run your hardest room through a free tier and compare at full size.
+- **What does a usable photo cost?** Count the retries: REimagineHome charges a credit a design; Collov and Virtual Staging AI list unlimited re-runs (Collov's limits are below).
+- **How tight is the refund?** Collov and REimagineHome: 7 days and about ten images (Collov's two counts are below); Interior AI: none. Collov's policy also refuses "Claims that AI-generated outputs are not identical to reference images", so a changed window is not grounds for a refund.
+- **License and disclosure label?** California requires a label on altered listing photos (see the FAQ).
+- **Monthly or yearly?** Yearly pays only if you stage every month.
 :::
 
 ## How we tested
 
 :::note Method
 - **Input:** one 1,023 × 681 JPEG of a vacant living room: orange wall, a pass-through window into a hallway with the photographer reflected in it, a brick fireplace with string lights.
-- **9 December 2026:** the file went to every free tier we could reach without paying. Collov and REimagineHome returned renders; Virtual Staging AI had no upload; HomeDesignsAI locked the result. Interior AI has no free plan, and we did not open an Apply Design account.
-- **Collov:** free trial, no account, "Remove all items" left on as set (screen below), which also marked the reflection in the window. Our capture does not show the room type and style selected.
+- **9 December 2026:** the file went to every free tier we could reach. Virtual Staging AI had no upload; HomeDesignsAI locked the result; Interior AI has no free plan; we did not open an Apply Design account.
+- **Collov:** free trial, no account, "Remove all items" left on as set (below). Our capture does not show the room type and style.
 - **REimagineHome:** free tier, no account, prompt *"Stage this empty living room."* Run again on 11 December in a new chat.
 - **Not tested:** any paid plan.
 :::
@@ -123,7 +120,7 @@ size: medium
 **Collov's furniture detector on an empty room, 9 December.** "Remove all items" is on by default. The pink shape in the window is the photographer's reflection, which the detector marked.
 :::
 
-That reflection sits in the window Collov later changed. With the switch on, Collov worked on an edited photo, and its render also lost the string lights; REimagineHome got the photo as it was. **So the window result below may be partly caused by our setting, not only by Collov.** A rerun with the switch off needs a fresh free trial in a browser, and we have not done it. In an empty room, turn the switch off.
+That reflection sits in the window Collov later changed. With the switch on, Collov worked on an edited photo, and its render also lost the string lights; REimagineHome got the photo as it was. **So the window result below may be partly caused by our setting, not only by Collov.** We have not rerun it with the switch off. In an empty room, turn it off.
 
 :::figure /assets/images/b4-free-trial-walls-r2.jpg
 alt: Two screens from 9 December 2026. Virtual Staging AI's guest library shows All photos 0 and a Choose plan button, with no upload control. HomeDesignsAI shows the uploaded living room next to a blurred result marked One step away, Pick a plan to reveal it.
@@ -135,23 +132,23 @@ mobile: /assets/images/b4-free-trial-walls-r4-mobile.jpg
 
 :::figure /assets/images/b4-collov-vs-reimagine-r2.jpg
 alt: Three versions of one empty living room with an orange wall, an interior window and a brick fireplace. The original photo; a Collov AI render with a grey sectional and a window that now looks out on a street and lawn; and a REimagineHome render with a cream sofa where the window still shows the hallway and the photographer's reflection.
-mobile: /assets/images/b4-collov-vs-reimagine-2026-12-09-mobile.jpg
-**The original photo, one of four renders from one Collov free upload, and one REimagineHome free design, 9 December.** Both tools kept the orange wall and the wood floor.
+mobile: /assets/images/best-ai-virtual-staging-software-compare-r5-mobile.jpg
+**The original photo, one of four renders from one Collov free upload, and one REimagineHome free design, 9 December.** Both tools kept the orange wall and the wood floor. The faint diamond grid over the REimagineHome design is its free-tier watermark.
 :::
 
-**Collov** returned four renders from one upload in about half a minute. As furniture placement the captured render works; the problem is the window, the area its detector had marked.
+**Collov**'s furniture works; the problem is the window, the area its detector had marked.
 
 :::figure /assets/images/b4-window-collov-vs-reimagine-r2.jpg
 alt: The interior window enlarged in three versions. In the original it shows a lit hallway and the photographer reflected in the glass; in Collov's render it shows a lawn, a house across a street and two cars; in REimagineHome's render it shows the same hallway and reflection as the original.
 mobile: /assets/images/b4-window-collov-vs-reimagine-2026-12-09-mobile.jpg
-**The same window at 2×.** Original: a lit hallway, the photographer in the glass. Collov: a street, a lawn, two cars that are not outside. REimagineHome: the same hallway, reflection and window frames.
+**The same window at 2×.** Original: a lit hallway, the photographer in the glass. Collov: a street, a lawn, two cars that are not outside. REimagineHome: the same hallway, reflection and window frames; the diagonal lines over it are the watermark, not glazing bars.
 :::
 
-**REimagineHome** opened with 5 of 5 free designs and no sign-in. Three designs took 40 to 60 seconds each and came back as 1,537 × 1,023 watermarked PNGs; downloading needs a free account. Its "Design reasoning" panel said "Preserving the warm walls and existing window" and "Keeping the brick fireplace and hearth clear", and it did both.
+**REimagineHome** made three designs, 40 to 60 seconds each, as 1,537 × 1,023 watermarked PNGs. Its "Design reasoning" panel said "Preserving the warm walls and existing window" and "Keeping the brick fireplace and hearth clear", and it did both.
 
 ### Repeats and a second room
 
-One good render can be luck, so on 11 December we ran the living-room photo through REimagineHome again:
+One good render can be luck, so on 11 December we ran REimagineHome again:
 
 :::figure /assets/images/b8-living-rerun-r4.jpg
 alt: The same empty living room as the original and as two REimagineHome stagings two days apart. The sofas, rugs and tables differ between the two; the interior window, the reflection in it, the fireplace with string lights and the orange wall are the same in both.
@@ -159,11 +156,10 @@ mobile: /assets/images/b8-living-rerun-r4-mobile.jpg
 **Two REimagineHome runs of the same room, 9 and 11 December 2026.** The furniture is different; the window, reflection, fireplace, string lights and wall are not.
 :::
 
-We did not rerun Collov on the living room. Both tools did run a second room: an empty condo kitchen, with the same brief.
+We did not rerun Collov on the living room. Both tools ran a second room, an empty condo kitchen:
 
-- **Collov:** three batches of four on 7 December (three renders kept, in our [Collov AI review](/posts/collov-ai-review/)) and one upload on 11 December, all four shown below.
-- **Collov's settings:** Living Room, Scandinavian, "Remove all items" off. The free trial locks Kitchen in its room picker (our 7 December capture), so a render that drops the kitchen is partly following that setting.
-- **REimagineHome, 11 December:** four free designs. Designs 1 and 3 used the prompt *"Stage this empty room as a living room in a Scandinavian style"*, the same brief in words. Design 2 was a one-sentence edit of design 1; design 4 asked for a kitchen with a dining table.
+- **Collov:** three batches of four on 7 December (three renders kept, in our [Collov AI review](/posts/collov-ai-review/)) and one upload on 11 December, all four shown below. Settings: Living Room, Scandinavian, "Remove all items" off. The free trial locks Kitchen in its room picker, so a render that drops the kitchen is partly following that setting.
+- **REimagineHome, 11 December:** designs 1 and 3 used *"Stage this empty room as a living room in a Scandinavian style"*, the same brief in words; design 2 was a one-sentence edit of design 1; design 4 asked for a kitchen with a dining table.
 
 :::figure /assets/images/b8-collov-rerun-r3.jpg
 alt: The original empty condo kitchen photo, the settings used (Living Room, Scandinavian, Remove all items off), and four Collov AI renders from one free upload on 11 December 2026. In the first the kitchen is replaced by a TV wall; in the second the faucet, tile and appliances are kept; in the third the dishwasher has become a washing machine; in the fourth the appliances stay but the faucet and dark tile are gone.
@@ -177,9 +173,9 @@ mobile: /assets/images/b8-reimagine-kitchen-r4-mobile.jpg
 **REimagineHome, the same kitchen photo, 11 December 2026: the original and all four free designs.** The furniture changes; the cabinets, appliances, fridge dispenser and window wall are kept in all four.
 :::
 
-REimagineHome kept the kitchen in all four, including the two given the living-room brief. It is not quite like for like: Collov's four renders came from one setting run once, REimagineHome's from three prompts.
+Not quite like for like: Collov's four renders came from one setting run once, REimagineHome's from three prompts.
 
-**What this test does not show.** Our 9 December captures hold one Collov render and one REimagineHome design of the living room. The other three Collov renders and two REimagineHome designs were not captured, so we do not show or rate them. Our only Virtual Staging AI render is from **4 December, on a different photo** ([pricing review](/posts/virtual-staging-ai-pricing/)): its three outputs changed the furniture and kept the room. Paid plans may behave differently.
+**What this test does not show.** The other three Collov renders and two REimagineHome designs of the living room from 9 December were not captured, so we do not rate them. Our only Virtual Staging AI render is from **4 December, on a different photo** ([pricing review](/posts/virtual-staging-ai-pricing/)): its three outputs changed the furniture and kept the room. Paid plans may behave differently.
 
 :::live reimaginehome-vs-collov-ai
 The full kitchen test, with close-ups of the fixtures, is in [REimagineHome vs Collov AI](/posts/reimaginehome-vs-collov-ai/).
@@ -187,39 +183,39 @@ The full kitchen test, with close-ups of the fixtures, is in [REimagineHome vs C
 
 ## The six tools, one by one
 
-### REimagineHome: kept the room in every design we captured
+### REimagineHome: best at keeping the room
 
-**$19, $36, $59 or $119 a month** for 30, 200, 400 or 900 credits, billed monthly only; one design is one credit, two with shoppable products. Pro adds the chat editor, reference photos and "Listing Batch Processing". The page title still says "$14–$99/mo", which does not match the cards; we use the cards. Refunds: within 7 days, fewer than 10 credits used, subscription cancelled. More in the [REimagineHome review](/posts/reimaginehome-review/).
+**$19, $36, $59 or $119 a month** for 30, 200, 400 or 900 credits, billed monthly only; one design is one credit, two with shoppable products. Pro adds the chat editor, reference photos and "Listing Batch Processing". The page title still says "$14–$99/mo"; we use the cards. Refunds: within 7 days, fewer than 10 credits used, subscription cancelled. More in the [REimagineHome review](/posts/reimaginehome-review/).
 
-- **Pros:** kept the room in every design we captured; five free designs, no account, "same AI, same quality as paid plans"; on Pro, edits build on the last design.
-- **Cons:** one design per credit, so retries add up; free files are watermarked and need an account to download; no yearly discount.
+- **Pros:** five free designs, no account, "same AI, same quality as paid plans"; on Pro, edits build on the last design.
+- **Cons:** one design per credit, so retries add up; free downloads need an account; no yearly discount.
 
-### Collov AI: the most renders per dollar
+### Collov AI: four renders for $0.45 an upload
 
-**$27, $59, $99 or $170 a month** billed monthly, or $19, $49, $79 or $127 a month billed yearly ($228 to $1,524 up front). That buys 60, 150, 263 or 526 credits, and one credit is one upload with four renders. Standard lists "Access to all room types & styles" and furniture removal.
+**$27, $59, $99 or $170 a month** billed monthly, or $19, $49, $79 or $127 a month billed yearly ($228 to $1,524 up front), for 60, 150, 263 or 526 credits; one credit is one upload with four renders.
 
-How many re-runs you get depends on which part of Collov's site you read:
+**Re-runs** depend on which page you read:
 
 - **The Standard card:** "Unlimited regeneration".
 - **The pricing FAQ:** headed "What does 10 regenerations mean?", it answers: "For each uploaded photo, generate unlimited versions (4 renders per version) with different furniture styles—completely free."
 - **The terms (§8.1):** regenerating "does not deduct additional credits unless otherwise specified in the product interface", but "Excessive regeneration or usage that constitutes abuse of system resources may result in temporary suspension, throttling, or termination."
 - **Our 7 December test:** a second style on one upload cost no credit.
 
-More in the [Collov AI review](/posts/collov-ai-review/).
+**Refunds** are counted two ways. The pricing FAQ (our capture, 11 December) says: "Yes, we provide full refunds within 7 days if fewer than 10 photos have been uploaded." The Refund Policy (effective 4 March 2026; the copy we could read was stored on 9 December) allows seven days only with "Ten (10) images or fewer" generated. If renders count, a third upload passes that limit, so ask Collov in writing before you rely on a refund. More in the [Collov AI review](/posts/collov-ai-review/).
 
-- **Pros:** four renders per upload, and re-running an upload cost us no credit; the widest set of listing tools here; a built-in disclosure label.
-- **Cons:** changes fixed features in some renders, and removes items by default; the refund limit of "Ten (10) images or fewer" is passed on the third upload.
+- **Pros:** four renders per upload, and re-running an upload cost us no credit; twilight from Advanced, virtual tours and 360° panoramas from Premium; a one-click disclosure label listed on Standard.
+- **Cons:** changes fixed features in some renders, and removes items by default; its FAQ and its policy count refunds differently.
 
 ### Virtual Staging AI (not tested)
 
-**$25, $35, $79 or $139 a month** billed monthly, or $16, $19, $39 or $79 a month billed yearly ($192 to $948 up front), for 6, 20, 60 or 150 photos. The monthly prices are from our capture of the page's Monthly view on 11 December; its text shows only the yearly-billing prices. Every plan lists "Unlimited renders and downloads" and "Furniture removal included". Its terms say you "shall not misrepresent that Output was human-generated".
+**$25, $35, $79 or $139 a month** billed monthly, or $16, $19, $39 or $79 a month billed yearly ($192 to $948 up front), for 6, 20, 60 or 150 photos. Its terms say you "shall not misrepresent that Output was human-generated".
 
-- **Pros:** the simplest listing workflow; furniture removal on every plan.
-- **Cons:** no free upload on 9 December; $4.17 a photo on Basic billed monthly, the most of the subscriptions; our only test (4 December, another room) gave three outputs that kept the room but no free re-run to check them. [Collov AI vs Virtual Staging AI](/posts/collov-ai-vs-virtual-staging-ai/) compares the two in detail.
+- **Pros:** "Unlimited renders and downloads" and "Furniture removal included" on every plan.
+- **Cons:** no free upload on 9 December; $4.17 a photo on Basic billed monthly, the most of the subscriptions. [Collov AI vs Virtual Staging AI](/posts/collov-ai-vs-virtual-staging-ai/) compares the two.
 
 ### HomeDesignsAI (not tested)
 
-**$22, $29 or $37 a month** billed monthly, or $9, $11 or $14 a month billed yearly for the first year, for 100, 1,000 or 2,000 credits. All three cards list "Stage empty rooms in one click", but the FAQ says Expert adds "video, virtual staging and 3D". Its support team answered us in writing on 10 December 2026: *"virtual staging is an Expert feature."*
+**$22, $29 or $37 a month** billed monthly, or $9, $11 or $14 a month billed yearly for the first year, for 100, 1,000 or 2,000 credits. All three cards list "Stage empty rooms in one click", but the FAQ says Expert adds "video, virtual staging and 3D", and support wrote to us on 10 December 2026: *"virtual staging is an Expert feature."*
 
 - **Pros:** redesign, staging, video and 3D on one login.
 - **Cons:** staging needs the top plan; renewal price not printed; output unverified here.
@@ -228,21 +224,21 @@ More in the [Collov AI review](/posts/collov-ai-review/).
 
 **$49, $99 or $199 a month** billed monthly, or $29, $49 or $99 a month billed yearly ($349, $599 or $1,199 up front), for 1,000, 5,000 or 25,000 designs.
 
-The [interiorai.com](https://interiorai.com) page contradicts itself on staging. The Premium card lists "Virtual staging" and the Pro card does not. Yet a line further down says the Pro plan lets you "stage 1,000 times per month" for "$390/year", a yearly price no card shows. Ask the vendor before you buy Pro for staging. The Pro card also says "Low quality renders", and the FAQ says "we cannot offer refunds".
+The [interiorai.com](https://interiorai.com) page contradicts itself: only the Premium card lists "Virtual staging", yet a line further down says Pro lets you "stage 1,000 times per month" for "$390/year", a price no card shows. Ask before you buy Pro for staging. The Pro card also says "Low quality renders", and the FAQ says "we cannot offer refunds".
 
-- **Pros:** the biggest allowance; about 25 seconds a design, by its FAQ.
-- **Cons:** $99 a month billed monthly for the plan whose card lists staging; no refund if month one fails.
+- **Pros:** the biggest allowance.
+- **Cons:** $99 a month for the plan whose card lists staging; no refunds.
 
 ### Apply Design (not tested)
 
-[Apply Coins](https://www.applydesign.io/pricing) cost **$10 each for up to 9, $8 for 10–19, $7 for 20+**. One-click staging is 1.5 coins a 2D image (2.5 for 360°), with a "15-minute turnaround" and "On-the-spot revisions"; doing it yourself in its editor is 1 coin. Both services say "First image is free". We have not used that free image yet.
+[Apply Coins](https://www.applydesign.io/pricing) cost **$10 each for up to 9, $8 for 10–19, $7 for 20+**. One-click staging is 1.5 coins a 2D image (2.5 for 360°), with "On-the-spot revisions"; the do-it-yourself editor is 1 coin. Both say "First image is free"; we have not used it.
 
 - **Pros:** no subscription to cancel; a free first image.
 - **Cons:** the most expensive per image here; output unverified here.
 
 ### Three more, priced but not rated
 
-These appear on other ranking pages. We read their prices on 11 December but did not run a photo through them.
+These appear on other ranking pages. Prices read on 11 December; not tested.
 
 - **[BoxBrownie](https://www.boxbrownie.com/virtual-staging):** staged by its editors, not AI: "US$30 per image", "in under 48 hours". Changes are free if you "make the request within 2 months of the original job date".
 - **[Styldod](https://www.styldod.com/virtual-staging):** "$16(USD) per image" for 8 or more, "$23(USD) per image" under 8, "24-48 Hours Turnaround". The page does not say whether people or AI do the staging.
@@ -250,15 +246,13 @@ These appear on other ranking pages. We read their prices on 11 December but did
 
 ## The verdict: which one to buy
 
-**REimagineHome comes first because it kept the room in every design we captured**: two of the living room and four of the kitchen. Our living-room test favored it a little, since Collov's removal switch was on and had marked the window Collov then changed. But on the kitchen, with the switch off, three of Collov's four renders still changed something built in.
+**REimagineHome comes first because it kept the room in every design we captured**: two of the living room and four of the kitchen. The living-room test favored it a little, since Collov's removal switch was on; but on the kitchen, with the switch off, three of Collov's four renders still changed something built in. A render that changes the view or the fixtures is a liability on a listing, whatever it costs. Start with the five free designs; buy **Pro at $36 a month** only if your hardest room comes back intact.
 
-For a listing, a client presentation or a room someone will build from, a render that changes the view or the fixtures is a liability, whatever it costs. Start with the five free designs; buy **Pro at $36 a month** only if your hardest room comes back intact.
+**Collov AI is second, for volume.** At $0.45 an upload of four renders, about 11 cents a render, with free re-runs by its FAQ, and the only pricing page here that lists a disclosure label. Buy Standard billed monthly **if someone checks every render** against the original, and switch to yearly billing only after a month proves you will use it.
 
-**Collov AI is second, for volume.** At $0.45 an upload of four renders, about 11 cents a render, it gives the most renders per dollar of the tools we could measure, and it is the only one here with a built-in disclosure label. Buy Standard billed monthly **if someone checks every render** against the original, and switch to yearly billing only after a month proves you will use it.
+**The other four** are a matter of fit, not test results: **Virtual Staging AI** for unlimited re-renders of a few photos (pay one month first: $25 for six); **HomeDesignsAI** for design-build firms that want video and 3D on one login; **Interior AI** for redesign more than staging; **Apply Design** for a few photos a month with no subscription.
 
-**The other four** are a matter of fit, not test results: **Virtual Staging AI** for a plain listing workflow (pay one month first: $25 for six photos); **HomeDesignsAI** for design-build firms that want video and 3D on one login; **Interior AI** for redesign more than staging; **Apply Design** for a few photos a month with no subscription.
-
-Need measured floor plans or a drawing set as well? That is design software, not staging: [Coohom vs Foyr Neo](/posts/coohom-vs-foyr-neo/) prices it for a five-person team.
+For floor plans and drawings, see [Coohom vs Foyr Neo](/posts/coohom-vs-foyr-neo/).
 
 ## FAQ
 
@@ -269,19 +263,19 @@ At six photos a listing that is 60 photos: Collov Standard, **$27 billed monthly
 
 ### Does any of these have a free trial without an account?
 
-Two did when we tested: REimagineHome and Collov, five each, watermarked. See [Features side by side](#features-side-by-side) for the rest.
+Two did when we tested: REimagineHome and Collov, five each, watermarked. See [Features side by side](#features-side-by-side).
 
 ### Can I use the images on an MLS listing?
 
-Only with a disclosure label. In California, **AB 723** has required a label on or next to every digitally altered listing photo, and a link or QR code to the original, since 1 January 2026 ([our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/)); elsewhere your MLS sets the rule. Of these six, only Collov lists a one-click disclaimer. Either way, the label is your job.
+Only with a disclosure label. In California, **AB 723** has required a label on or next to every digitally altered listing photo, and a link or QR code to the original, since 1 January 2026 ([our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/)); elsewhere your MLS sets the rule. Only Collov lists a one-click disclaimer; the label is your job either way.
 
 ### Is yearly billing worth it?
 
-Only after a paid month. Yearly billing cuts Collov Standard by about 30% and Virtual Staging AI Basic by 36%, but Collov's refund ends at "Ten (10) images or fewer", which a third upload passes.
+Only after a paid month. Yearly billing cuts Collov Standard by about 30% and Virtual Staging AI Basic by 36%, and Collov's two refund rules disagree (see Collov AI above).
 
 ### Is AI staging cheaper than a human stager?
 
-By far. The National Association of Realtors' 2025 Profile of Home Staging puts the median at **$1,500** with a staging service and $500 when the seller's agent stages; HomeLight quotes $1,500 to $4,000 for the first month and $150 to $1,200 a month after. Six AI photos cost about $2.70 on Collov Standard billed monthly. But buyers walk into the empty room, so the render must keep the room as it is. In NAR's survey, 34% of sellers' agents rated virtual staging less important than physical staging, 24% equally important.
+By far. The National Association of Realtors' 2025 Profile of Home Staging puts the median at **$1,500** with a staging service and $500 when the seller's agent stages; HomeLight quotes $1,500 to $4,000 for the first month. Six AI photos cost about $2.70 on Collov Standard billed monthly. In NAR's survey, 34% of sellers' agents rated virtual staging less important than physical staging, 24% equally important.
 :::
 
 ## Sources
@@ -289,7 +283,7 @@ By far. The National Association of Realtors' 2025 Profile of Home Staging puts 
 :::details Sources and dates (10 rows)
 | Claim | Source |
 |---|---|
-| Collov plans, credits, features; refund (7 days, 10 images); regeneration | [collov.ai/pricing](https://collov.ai/pricing?via=min-soo) (cards and FAQ), [/refund](https://collov.ai/refund) and [/terms](https://collov.ai/terms) §8.1, 11 Dec 2026; monthly prices from our capture, 11 Dec |
+| Collov plans, credits, features; regeneration; refunds | [collov.ai/pricing](https://collov.ai/pricing?via=min-soo) (cards and FAQ) and [/terms](https://collov.ai/terms) §8.1, 11 Dec 2026; monthly prices and refund FAQ from our capture, 11 Dec; [/refund](https://collov.ai/refund), copy stored 9 Dec 2026 |
 | REimagineHome credits, plan limits, free designs; refund | [reimaginehome.ai/pricing](https://www.reimaginehome.ai/pricing) and [/refund-policy](https://www.reimaginehome.ai/refund-policy), 11 Dec 2026; prices from our capture, 11 Dec |
 | Virtual Staging AI plans, prices, terms | [virtualstagingai.app/prices](https://www.virtualstagingai.app/prices?via=min-soo), 11 Dec 2026; monthly prices from our capture, 11 Dec; terms last modified 13 Nov 2024 |
 | HomeDesignsAI plans and FAQ; staging on Expert | [homedesigns.ai](https://homedesigns.ai?fpr=minsu-0566a6), 11 Dec 2026; support reply, 10 Dec 2026 |

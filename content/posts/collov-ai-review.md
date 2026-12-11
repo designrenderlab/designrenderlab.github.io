@@ -28,7 +28,7 @@ price_high: 127
 
 *All prices in USD, excluding tax, checked on 11 December 2026. [Sources and dates](#sources) are at the end.*
 
-**Affiliate disclosure:** Collov links on this page are affiliate links. If you buy through them we may earn a commission at no extra cost to you: 20% of the original price for up to 12 months, about $46 on a $228 Standard year. The rate is the same on every plan, and the plan this review recommends is the cheapest one.
+**Affiliate disclosure:** Collov links on this page are affiliate links. If you buy through them we may earn a commission at no extra cost to you: 20% of the "original price" for up to 12 months, at least about $46 on a $228 Standard year (the page does not define "original price"). The rate is the same on every plan, and the plan this review recommends is the cheapest one.
 
 Collov AI sells virtual staging from $19 a month, billed yearly. This page answers two questions: **which jobs finish on that plan, and what does the tool change in a room you did not ask it to change?** We read Collov's prices, credit rules and refund clauses, then ran a real built-in kitchen through the free tier.
 
@@ -37,7 +37,7 @@ Collov AI sells virtual staging from $19 a month, billed yearly. This page answe
 :::answer
 - **The $19 plan is enough for listing staging.** Standard is **$19 a month billed yearly ($228), or $27 month to month**, for 60 photo credits, every room type and style, no watermark, a commercial licence, a furniture removal tool and the one-click staging disclaimer.
 - **One credit is one uploaded photo**, returning four renders. A second style on the same photo cost nothing in our test, but Collov's page says both "Unlimited regeneration" and "10 regenerations" ([details](#what-one-credit-buys)).
-- **It stops at item-level edits, material changes, twilight and multi-angle.** Those need Advanced ($49 billed yearly, $59 month to month); Standard gets five watermarked trials of each. Video, 360° and 3D tours need Premium; the API is Enterprise only.
+- **It stops at item-level edits, material changes, twilight and multi-angle.** Those need Advanced ($49 billed yearly, $59 month to month); Standard gets five watermarked trials of multi-angle and five of AI photo editing, the tool that covers item edits, material overlay and twilight. Video, 360° and 3D tours need Premium; the API is Enterprise only.
 - **Check every render.** With the furniture detector on (the default), our kitchen came back with a new dishwasher, faucet and tile band, and a picture where the fridge's dispenser was.
 - **Switching the detector off is not enough.** In our 11 December batch, one render of four kept the kitchen as built.
 - **The refund policy will not cover that:** it excludes outputs "not identical to reference images" and ends after ten generated images.
@@ -77,19 +77,19 @@ Per credit, billed yearly: Standard **$0.32**, Advanced $0.33, Premium $0.30, En
 
 :::figure /assets/images/b3-collov-pricing-monthly-2026-12-11-r4.png
 alt: Collov AI pricing with the Monthly tab selected: Standard $27 a month for 60 photo credits, "Just $19/mo with yearly billing"; Advanced $59 for 150, "Just $49/mo"; Premium $99 for 263, "Just $79/mo"; Enterprise $170 for 526, "Just $127/mo".
-mobile: /assets/images/b3-collov-pricing-monthly-2026-12-11-r4-mobile.png
+mobile: /assets/images/collov-ai-review-pricing-monthly-2026-12-11-r5-mobile.jpg
 **Monthly view, 11 December 2026.** The tops of the four cards, cut from one capture and set two by two (one per row on a phone). Under each monthly price, a line gives the yearly-billing price.
 :::
 
 The toggle says "25% OFF". Worked out from the cards, the yearly saving is about 30% on Standard and 17% on Advanced. **To test on real work, buy one month at $27, not a year.** On 11 December a site banner also read "25% off! Unlock Black Friday! Use: BFCM26", with no end date or list of plans; we did not try the code.
 
-**Standard also gets trials of the bigger plans' tools.** The comparison grid on the pricing page gives it five watermarked tries each of multi-angle, 3D staging, AI Chat Edit and AI photo editing, and one watermarked try each of the virtual tour, 360° and 3D tour. We did not use them.
+**Standard also gets trials of the bigger plans' tools.** The comparison grid on the pricing page gives it five watermarked tries each of multi-angle, 3D staging, AI Chat Edit and AI photo editing; two tries of AI Listing Agent; one watermarked virtual tour of six images; and one watermarked try each of 360° and 3D tour. We did not use them. **AI Listing Agent** is a Premium tool at 1 credit per generation; the pricing page names it without saying what it produces.
 
 **Furniture removal is on Standard.** Its card lists a "Furniture removal tool" for emptying a furnished room before staging. Advanced's photo editing goes further: "Add, edit, or remove furnitures" item by item, then further down the list "Material overlay" and "Twilight (day to dusk)". Our test rooms were already empty, so we tried neither.
 
 :::figure /assets/images/b3-collov-pricing-yearly-2026-12-11-r4.png
 alt: Collov AI pricing with the Yearly tab (25% off) selected. Standard, $19 a month for 60 photo credits, lists unlimited regeneration, no watermark, all room types and styles, a commercial photo licence, a one-click virtual staging disclaimer, a furniture removal tool, a 10-second turnaround and high-resolution downloads. Advanced, $49 for 150, adds multi-angle staging, 3D staging, AI Chat Edit and AI photo editing, whose list starts with "Add, edit, or remove furnitures" and "Enhance photo quality".
-mobile: /assets/images/b3-collov-pricing-yearly-2026-12-11-r4-mobile.png
+mobile: /assets/images/collov-ai-review-pricing-yearly-2026-12-11-r5-mobile.jpg
 **Yearly view, 11 December 2026: the Standard and Advanced cards.** Standard's full list, and the first two items of Advanced's photo-editing list. The capture ends there; "Material overlay" and "Twilight (day to dusk)" are quoted from the page's text. [Open the live pricing page ↗](https://collov.ai/pricing?via=min-soo)
 :::
 
@@ -123,14 +123,14 @@ On **7 December 2026** we used the guest free trial in desktop Chrome, with no a
 **The room type matters here.** "Living Room" asks Collov for a living room, and half of this photo is a kitchen. Paid plans offer Kitchen and a beta "Open Living Dining" type that fits an open-plan room better; the trial locks both. So a render that turns the kitchen into a TV wall is partly following our setting. A paid user with the right room type may see fewer such renders; we could not test that.
 
 :::figure /assets/images/b3-collov-room-types-2026-12-07-r2.jpg
-alt: Collov AI trial room picker: Living Room, Bedroom, Dining Room and Home Office open; Kitchen, Bathroom, Outdoor and Kids Room locked behind Upgrade; a row of beta types including Open Living Dining, also behind Upgrade.
+alt: Collov AI trial room picker: Living Room (selected) and Bedroom open; Kitchen and the beta Open Living Dining type marked Upgrade.
 mobile: /assets/images/b3-collov-room-types-2026-12-07-r2-mobile.jpg
 size: medium
 **The trial's room picker.** Living Room, Bedroom, Dining Room and Home Office are open. Kitchen, Bathroom, Outdoor, Kids Room and every beta type, including Open Living Dining, say Upgrade.
 :::
 
 :::figure /assets/images/b3-collov-download-2026-12-07.jpg
-alt: Collov AI free download dialog: a before/after preview, JPG format, Original-1080p resolution, With Collov Watermark, and the Virtual Staging Disclaimer row with an Upgrade button.
+alt: Collov AI free download settings: JPG format, Original-1080p resolution, With Collov Watermark, and the Virtual Staging Disclaimer row with an Upgrade button.
 mobile: /assets/images/b3-collov-download-2026-12-07-r2-mobile.jpg
 size: narrow
 **The free download.** JPG, "Original-1080p" and "With Collov Watermark"; the Virtual Staging Disclaimer row says Upgrade.
@@ -163,7 +163,8 @@ mobile: /assets/images/b3-collov-fixed-elements-2026-12-07-r2-mobile.jpg
 | Fridge water and ice dispenser | kept | **a framed picture** |
 | Darker tile band at the base of the backsplash | kept, lower contrast | redrawn in smaller tiles |
 | Dark gooseneck faucet | kept | a slim chrome faucet |
-| Added | ottoman, two woven chairs, counter props | armchair, round table, two stools, vases |
+
+The furniture added differed too: an ottoman, two woven chairs and counter props with the detector off; an armchair, a round table, two stools and vases at the default.
 
 :::figure /assets/images/b3-collov-fridge-dispenser-2026-12-07.jpg
 alt: Fridge door close-ups: the original water and ice dispenser, and the default render with a black-and-white picture in its place.
@@ -224,6 +225,7 @@ To price your own month on Collov and Virtual Staging AI side by side, use [our 
 |---|---|---|
 | Single-item edits, material overlay, twilight, seasons, rain, pool, lawn | Advanced · $49 / $59 | 1 per generation |
 | AI multi-angle | Advanced · $49 / $59 | 3 per image |
+| AI Listing Agent | Premium · $79 / $99 | 1 per generation |
 | Listing video (virtual tour) | Premium · $79 / $99 | 5 per image, max 20 images (up to 100) on the page; 40 per video in the terms |
 | 360° panorama, 3D tour | Premium · $79 / $99 | 20 per generation |
 | Human-assisted multi-angle | Premium · $79 / $99 | from 20 per image, 3 images minimum |
@@ -279,7 +281,7 @@ The newest copy of Collov's Trustpilot profile we could reach on 11 December 202
 - **Solo agent staging a handful of listings:** Standard, month to month at $27 first, then $19 billed yearly.
 - **Stager or photographer with steady volume:** Standard; for a month over 60 photos, move to Advanced for that month.
 - **Designer selling finish options, or an agent who needs twilight exteriors:** Advanced, $49 billed yearly.
-- **Team needing video, 360° or 3D tours:** Premium, $79 billed yearly.
+- **Team needing video, 360° or 3D tours, or AI Listing Agent past its two trials:** Premium, $79 billed yearly.
 - **Anyone building it into another system:** Enterprise, for the API.
 - **Renovators and cabinet shops whose fixtures must stay as built:** try REimagineHome's free designs first.
 
@@ -316,21 +318,21 @@ Weighing Collov against REimagineHome for a kitchen? We put the same photo throu
 ## Sources
 
 :::details Show the 14 sources behind this review
-Vendor pages read on 11 December 2026 unless a date is given. Three sources are older or are our own captures: the terms of service (a stored copy dated 6 December 2026), the monthly prices and the monthly add-on price (our 11 December capture) and the pricing FAQ's refund answer (our 7 December capture). The kitchen test ran on 7 December 2026 (guest free trial, no account), with a repeat on 11 December (new free account); the second room ran on 9 December.
+Vendor pages read on 11 December 2026 unless a date is given. Four Collov pages and Trustpilot could only be read as stored copies, dated in the table. The monthly prices and the monthly add-on price come from our 11 December capture, and the pricing FAQ's refund answer from our 7 December capture. The kitchen test ran on 7 December 2026 (guest free trial, no account), with a repeat on 11 December (new free account); the second room ran on 9 December.
 
 | Claim | Source |
 |---|---|
 | Yearly prices, credits, features, credit costs, trials, add-on, FAQ | [collov.ai/pricing](https://collov.ai/pricing?via=min-soo) |
 | Monthly prices, monthly add-on price, BFCM26 banner | Our capture of the pricing page, 11 Dec 2026 |
-| Credit rules, no rollover, auto-renewal, §4, §5, §10 | [collov.ai/terms](https://collov.ai/terms), stored copy dated 6 Dec 2026 ("Last Updated: Apr 13") |
-| Refund limits and exclusions | [collov.ai/refund](https://collov.ai/refund), effective 4 March 2026 |
+| Credit rules, no rollover, auto-renewal, §4, §5, §10 | [collov.ai/terms](https://collov.ai/terms) ("Last Updated: Apr 13") |
+| Refund limits and exclusions | [collov.ai/refund](https://collov.ai/refund), effective 4 March 2026; copy dated 9 Dec 2026 |
 | FAQ refund answer | Our capture, 7 Dec 2026 |
-| Cancelling | [collov.ai/cancellation-policy](https://collov.ai/cancellation-policy) |
-| Human-assisted multi-angle | [collov.ai/multi-angle-staging](https://collov.ai/multi-angle-staging) |
-| Affiliate terms | [collov.ai/affiliate](https://collov.ai/affiliate) |
+| Cancelling | [collov.ai/cancellation-policy](https://collov.ai/cancellation-policy), copy dated 11 Nov 2026 |
+| Human-assisted multi-angle | [collov.ai/multi-angle-staging](https://collov.ai/multi-angle-staging), copy dated 25 Nov 2026 |
+| Affiliate terms | [collov.ai/affiliate](https://collov.ai/affiliate), copy dated 8 Dec 2026 |
 | Trustpilot figures and complaints | [trustpilot.com/review/collov.ai](https://www.trustpilot.com/review/collov.ai), copy dated 31 Oct 2026 |
 | REimagineHome plans and per-credit prices | [reimaginehome.ai/pricing](https://www.reimaginehome.ai/pricing); prices from an 11 Dec capture of the page |
-| Virtual Staging AI plans | [virtualstagingai.app/prices](https://www.virtualstagingai.app/prices) |
+| Virtual Staging AI plans | [virtualstagingai.app/prices](https://www.virtualstagingai.app/prices); prices from an 11 Dec capture of the page |
 | California AB 723 | [Our AB 723 guide](/posts/virtual-staging-disclosure-ab-723/) |
 | Room types, detector, trial limits | Our captures, 7 Dec 2026 |
 | Renders and credit counter | Our tests, 7, 9 and 11 Dec 2026 |

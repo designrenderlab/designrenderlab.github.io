@@ -33,7 +33,7 @@ Both stage an empty room in seconds for under $20 a month billed yearly. They di
 - **Up to 6 photos a month: Virtual Staging AI.** Basic is **$16 a month billed yearly**, or $25 month to month.
 - **7 to 20 photos: close.** Both cost **$19 a month billed yearly**; month to month, Collov is cheaper ($27 against $35). In our one-room test, Virtual Staging AI left the window bay as photographed and Collov dressed it with props.
 - **More than 20 photos a month: Collov AI.** 60 photos cost **$19 a month billed yearly** ($0.32 each), against **$39** on Virtual Staging AI ($0.65). Month to month it is $27 against $79.
-- **Kitchens, baths and finishes: Collov Advanced, $49 a month billed yearly ($59 month to month).** Material overlay starts there. Virtual Staging AI's plan pages list no finish editing.
+- **Kitchens, baths and finishes: Collov Advanced, $49 a month billed yearly ($59 month to month).** Material overlay starts there. Virtual Staging AI's cards list only a "Free image editing trial", scope not stated.
 - **Neither is a construction document.** Collov's terms call outputs "for visualization purposes only"; Virtual Staging AI's warn that output may contain "hallucinations".
 :::
 
@@ -44,16 +44,16 @@ Both stage an empty room in seconds for under $20 a month billed yearly. They di
 
 ## Our test: one empty room, both free plans
 
-The photo: a 1,200 × 800 px empty living room: a window bay with a radiator cover and shelves under the sill. Both tools were set to **Living room** and **Modern**, no card; Collov's "Remove all items" was turned **off**. One bias: the photo is Virtual Staging AI's own demo preset, used so both got identical pixels, so read its clean result as a best case.
+The photo is a 1,200 × 800 px empty living room with a window bay, a radiator cover and shelves under the sill. Both tools were set to **Living room** and **Modern**, no card; Collov's "Remove all items" was turned **off**. One bias: the photo is Virtual Staging AI's own demo preset, used so both got identical pixels, so read its clean result as a best case.
 
 :::figure /assets/images/b1-test-source-2026-12-04.jpg
 alt: An empty living room with a parquet floor and a wide three-pane window, with open shelves and a radiator cover under the sill.
 **The input, unedited.** The same file went into both tools.
 :::
 
-:::figure /assets/images/b1-same-room-comparison-2026-12-04.jpg
+:::figure /assets/images/collov-ai-vs-virtual-staging-ai-same-room-2026-12-04-r5.jpg
 alt: The same room staged twice: left, a white sofa, ottoman and wall TV under a large watermark; right, a grey sofa, two cream armchairs, a wood console and lamps.
-mobile: /assets/images/b1-same-room-comparison-2026-12-04-mobile.jpg
+mobile: /assets/images/collov-ai-vs-virtual-staging-ai-same-room-2026-12-04-r5-mobile.jpg
 **Same photo, room type and style.** Left: Virtual Staging AI, a screen capture (its demo had no download). Right: Collov's downloaded JPG.
 :::
 
@@ -75,7 +75,7 @@ mobile: /assets/images/b1-fixed-elements-2026-12-04-mobile.jpg
 **The window bay at 3× zoom:** original; Virtual Staging AI, which looks like the original; Collov AI, same geometry, a softer view and shelves filled with frames, vases and a plant.
 :::
 
-**Both vary from run to run.** A second Virtual Staging AI run that day returned three new layouts, one with armchairs hard against the sill ([all three in our pricing guide](/posts/virtual-staging-ai-pricing/)); we saw no fixed element change at that size. Collov's four renders of one upload can differ more: on an empty kitchen photo on 11 December, only one of four kept the kitchen as built ([all four in our six-tool comparison](/posts/best-ai-virtual-staging-software/)). Check every output on both tools.
+**Both vary from run to run.** A second Virtual Staging AI run that day returned three new layouts, one with armchairs hard against the sill ([all three in our pricing guide](/posts/virtual-staging-ai-pricing/)); we saw no fixed element change at that size. Collov's four renders of one upload can differ more. On a different photo, an empty open-plan kitchen run on 11 December, only one of four kept the kitchen as built ([all four in our six-tool comparison](/posts/best-ai-virtual-staging-software/)). That photo was not run on Virtual Staging AI, so this is not a like-for-like result. Check every output on both tools.
 
 **Collov's default would have removed the radiator cover.** Its upload step shaded the cover and shelves, asked "Furnitures detected! Do you want to empty your room?", and had **Remove all items** switched on.
 
@@ -90,34 +90,17 @@ size: medium
 
 ## Collov AI vs Virtual Staging AI at a glance
 
-| | **Collov AI** | **Virtual Staging AI** |
+| | **Virtual Staging AI** | **Collov AI** |
 |---|---|---|
-| Operated by | Collov, Inc.; terms under California law | Zillow, Inc., named in its terms |
-| Re-renders of one photo | pricing page: unlimited; terms: 1 credit per 4 images | "Unlimited renders and downloads" |
-| Free trial | watermarked JPGs, no card (4 Dec) | 3 watermarked outputs, no download (4 Dec) |
-| Finish editing | material overlay from Advanced | none on its plan pages |
-| Multi-angle | AI from Advanced; human-assisted from Premium | not on its plan pages; see [Multi-angle](#multi-angle) |
-| Furniture removal | from Standard | every plan |
-| Rights | you own outputs; one-click disclaimer | you own outputs, "any lawful purpose" |
+| Operated by | Zillow, Inc., named in its terms | Collov, Inc.; terms under California law |
+| Re-renders of one photo | "Unlimited renders and downloads" | pricing page: unlimited; terms: 1 credit per 4 images |
+| Free trial | 3 watermarked outputs, no download (4 Dec) | watermarked JPGs, no card (4 Dec) |
+| Finish editing | "Free image editing trial"; scope not stated | material overlay from Advanced |
+| Multi-angle | not on its plan pages; see [Multi-angle](#multi-angle) | AI from Advanced; human-assisted from Premium |
+| Furniture removal | every plan | from Standard |
+| Rights | you own outputs, "any lawful purpose" | you own outputs; one-click disclaimer |
 
 ## Pricing, exactly as published
-
-### Collov AI
-
-| | Billed yearly | Month to month | Per photo, yearly |
-|---|---|---|---|
-| Standard, 60 photos | $19/mo ($228 a year) | $27/mo | **$0.32** |
-| Advanced, 150 photos | $49/mo ($588) | $59/mo | $0.33 |
-| Premium, 263 photos | $79/mo ($948) | $99/mo | $0.30 |
-| Enterprise, 526 photos | $127/mo ($1,524) | $170/mo | $0.24 |
-
-Only Enterprise sells extra photos: an "Optional Add-On" at **$0.24 per photo** billed yearly, $0.32 month to month (our capture of 11 December). On the other plans, Collov's FAQ says you "can temporarily upgrade your plan for that month and downgrade it afterward". "Photo usage resets each month."
-
-:::figure /assets/images/b1-collov-plans-monthly-2026-12-11-r4.jpg
-alt: Collov's pricing page with the Monthly tab selected: Standard $27, Advanced $59, Premium $99 and Enterprise $170 a month for 60, 150, 263 and 526 photo credits, each card adding "Just $19/mo", "$49", "$79" or "$127" "with yearly billing".
-mobile: /assets/images/b1-collov-plans-monthly-2026-12-11-r4-mobile.jpg
-**Collov's plan cards, Monthly tab, 11 December 2026,** with the yearly price on each card.
-:::
 
 ### Virtual Staging AI
 
@@ -136,16 +119,33 @@ mobile: /assets/images/b1-vsai-plans-monthly-2026-12-11-r3-mobile.jpg
 **Virtual Staging AI's plan cards, Monthly tab, 11 December 2026,** with the yearly price on each card.
 :::
 
+### Collov AI
+
+| | Billed yearly | Month to month | Per photo, yearly |
+|---|---|---|---|
+| Standard, 60 photos | $19/mo ($228 a year) | $27/mo | **$0.32** |
+| Advanced, 150 photos | $49/mo ($588) | $59/mo | $0.33 |
+| Premium, 263 photos | $79/mo ($948) | $99/mo | $0.30 |
+| Enterprise, 526 photos | $127/mo ($1,524) | $170/mo | $0.24 |
+
+Only Enterprise sells extra photos: an "Optional Add-On" at **$0.24 per photo** billed yearly, $0.32 month to month (our capture of 11 December). On the other plans, Collov's FAQ says you "can temporarily upgrade your plan for that month and downgrade it afterward". "Photo usage resets each month."
+
+:::figure /assets/images/b1-collov-plans-monthly-2026-12-11-r4.jpg
+alt: Collov's pricing page with the Monthly tab selected: Standard $27, Advanced $59, Premium $99 and Enterprise $170 a month for 60, 150, 263 and 526 photo credits, each card adding "Just $19/mo", "$49", "$79" or "$127" "with yearly billing".
+mobile: /assets/images/b1-collov-plans-monthly-2026-12-11-r4-mobile.jpg
+**Collov's plan cards, Monthly tab, 11 December 2026,** with the yearly price on each card.
+:::
+
 ### What 6, 20, 60 and 150 photos a month cost
 
 Cheapest plan that covers the month, then its price a month billed yearly / month to month (lower price in bold):
 
-| | Collov AI | Virtual Staging AI |
+| | Virtual Staging AI | Collov AI |
 |---|---|---|
-| 6 photos | Standard, $19 / $27 | Basic, **$16** / **$25** |
-| 20 photos | Standard, $19 / **$27** | Standard, $19 / $35 |
-| 60 photos | Standard, **$19** / **$27** | Professional, $39 / $79 |
-| 150 photos | Advanced, **$49** / **$59** | Enterprise, $79 / $139 |
+| 6 photos | Basic, **$16** / **$25** | Standard, $19 / $27 |
+| 20 photos | Standard, $19 / $35 | Standard, $19 / **$27** |
+| 60 photos | Professional, $39 / $79 | Standard, **$19** / **$27** |
+| 150 photos | Enterprise, $79 / $139 | Advanced, **$49** / **$59** |
 
 Billed yearly, Virtual Staging AI saves $36 a year at six photos, the two tie from 7 to 20, and Collov saves $240 a year at 60 and $360 at 150. Month to month, Virtual Staging AI saves $2 a month at six photos; from 7 up Collov is cheaper, by $8 a month at 20, $52 at 60 and $80 at 150. [The staging cost calculator](/tools/staging-cost-calculator/) runs other volumes.
 
@@ -165,7 +165,7 @@ Virtual Staging AI's home page promises "Leaves room layout untouched"; Collov s
 
 ### Kitchens, baths and finishes
 
-Collov's Advanced card lists "Material overlay" under AI Photo Editing, which Standard lacks, and its plan comparison has a row "Modify wall, floor, ceiling, countertop, and cabinet appearances". Virtual Staging AI's cards list a "Free image editing trial"; its FAQ names a separate "Image Editing subscription", but the answer did not load for us, so we cannot say what it edits.
+Collov's Advanced card lists "Material overlay" under AI Photo Editing, which Standard lacks, and its plan comparison has a row "Modify wall, floor, ceiling, countertop, and cabinet appearances". Virtual Staging AI's cards list a "Free image editing trial" (our capture of 11 December); its FAQ names a separate "Image Editing subscription", but the answer did not load for us, so we cannot say what it edits.
 
 A finish render is **not** layout approval:
 
@@ -221,8 +221,8 @@ Virtual Staging AI's terms allow a refund within seven days of the start date, a
 - Pro: the more faithful window in our test.
 - Pro: cheapest entry plan, with unlimited renders per photo.
 - Pro: owned by Zillow, with plain terms and public API docs.
-- Con: about twice Collov's per-photo rate at 60 a month; no finish editing on its plan cards.
-- Con: no free download, and no free upload when we returned on 9 December.
+- Con: about twice Collov's per-photo rate at 60 a month; its cards offer only an image-editing trial, scope not stated.
+- Con: no free download, and no upload control in the guest library when we returned on 9 December, though its home page still says "Upload image for free".
 
 ## Alternatives worth a look
 
@@ -246,7 +246,7 @@ Yes, commercially: you own the output on both. In California, AB 723 also requir
 
 ### Which is better for kitchens and cabinets?
 
-Collov, on features: material overlay starts on Advanced, and Virtual Staging AI's plan pages list no finish editing. We tested finish editing on neither. See Kitchens, baths and finishes.
+Collov, on features: material overlay starts on Advanced, while Virtual Staging AI's cards list only an editing trial of unstated scope. We tested finish editing on neither. See Kitchens, baths and finishes.
 
 ### Do unused credits roll over?
 
@@ -267,8 +267,8 @@ The render sells; the tape measure decides.
 ## Sources
 
 :::details Every source and the date we read it
-- Collov: [pricing](https://collov.ai/pricing?via=min-soo) and [multi-angle](https://collov.ai/multi-angle-staging) pages, read 11 Dec 2026; Monthly tab, add-on prices and FAQ answers from our capture that day; [terms](https://collov.ai/terms), copy of 6 Dec; [refund policy](https://collov.ai/refund), effective 4 Mar 2026, read 11 Dec.
-- Virtual Staging AI: [prices](https://www.virtualstagingai.app/prices?via=min-soo), [terms of service](https://www.virtualstagingai.app/terms-of-service), read 11 Dec 2026, Monthly tab from our capture that day; [API docs](https://docs.virtualstagingai.app/v2-api/endpoints), copy of 20 Nov 2026; [day-to-dusk page](https://www.virtualstagingai.app/day-to-dusk), our capture of 11 Dec; [home page](https://www.virtualstagingai.app/?via=min-soo), copy of 27 Oct 2026; [FAQ](https://www.virtualstagingai.app/faq), our captures of 4 Dec, shown in our [pricing guide](/posts/virtual-staging-ai-pricing/); guest library on 9 Dec, captured in our [six-tool comparison](/posts/best-ai-virtual-staging-software/).
+- Collov: [pricing](https://collov.ai/pricing?via=min-soo) and [multi-angle](https://collov.ai/multi-angle-staging/) pages, read 11 Dec 2026; Monthly tab, add-on prices and FAQ answers from our capture that day; [terms](https://collov.ai/terms), copy of 6 Dec; [refund policy](https://collov.ai/refund), effective 4 Mar 2026, read 11 Dec.
+- Virtual Staging AI: [prices](https://www.virtualstagingai.app/prices?via=min-soo), [terms of service](https://www.virtualstagingai.app/terms-of-service/), read 11 Dec 2026, Monthly tab from our capture that day; [API docs](https://docs.virtualstagingai.app/v2-api/endpoints), copy of 20 Nov 2026; [day-to-dusk page](https://www.virtualstagingai.app/day-to-dusk), our capture of 11 Dec; [home page](https://www.virtualstagingai.app/?via=min-soo), read 11 Dec 2026; [FAQ](https://www.virtualstagingai.app/faq), our captures of 4 Dec, shown in our [pricing guide](/posts/virtual-staging-ai-pricing/); guest library on 9 Dec, captured in our [six-tool comparison](/posts/best-ai-virtual-staging-software/).
 - Reviews: Trustpilot for [Virtual Staging AI](https://www.trustpilot.com/review/virtualstagingai.app) and [Collov AI](https://www.trustpilot.com/review/collov.ai), copies of 1 Nov and 31 Oct 2026; [G2](https://www.g2.com/products/virtual-staging-ai-virtualstagingai/reviews), copy of 7 Dec.
 - Practitioner comparison: [We Get Around Network forum](https://www.wegetaroundnetwork.com/topic/21311/virtual-staging-comparo-virtual-staging-ai-vs-collovai/), posted 6 Nov 2025, read 11 Dec 2026 from an undated copy.
 - California AB 723 (Ch. 497, Stats. 2025), Business and Professions Code §10140.8: [chaptered text](https://legiscan.com/CA/text/AB723/), copy of 10 Dec 2026.

@@ -204,7 +204,7 @@ On Capterra, both list email, chat and a "24/7 (Live rep)" channel, plus live on
 
 | Capterra rating | Coohom | Foyr Neo |
 |---|---|---|
-| Overall | 4.8 / 5 (79 reviews) | 4.0 / 5 (23 reviews) |
+| Overall | 4.8 / 5 (78 reviews) | 4.0 / 5 (23 reviews) |
 | Ease of use | 4.6 | 4.3 |
 | Customer service | 4.3 | 4.2 |
 
@@ -301,7 +301,7 @@ Neither sells what the firm needs most: **a checked drawing**. That stays with t
 | Foyr Neo catalogue size | [foyr.com/neo-interior-design-software](https://foyr.com/neo-interior-design-software/), read 11 Dec 2026 |
 | Foyr refunds, cancellation, IP | [foyr.com/terms-conditions](https://foyr.com/terms-conditions/) §7, §10 |
 | Support channels, training, deployment, Foyr Neo overall rating | [Capterra: Coohom vs Foyr Neo](https://www.capterra.ca/compare/192882/204757/coohom/vs/foyr-neo), read 11 Dec 2026 |
-| Coohom ratings and review quotes | [Capterra: Coohom reviews](https://www.capterra.com/p/192882/Coohom/reviews/), read 11 Dec 2026 |
+| Coohom ratings and review quotes | [Capterra: Coohom reviews](https://www.capterra.com/p/192882/Coohom/reviews/), copy dated 6 Dec 2026 (the Capterra compare page, read 11 Dec 2026, also gives 78) |
 | Foyr Neo customer-service score and review quotes | [Capterra: Foyr Neo reviews](https://www.capterra.com/p/204757/Foyr-Neo/reviews/), copy dated 20 Nov 2026 |
 | SketchUp Pro price and LayOut; SketchUp and Foyr Neo Capterra ratings | [sketchup.trimble.com/plans-and-pricing](https://sketchup.trimble.com/plans-and-pricing) and [Capterra: Foyr Neo alternatives](https://www.capterra.com/p/204757/Foyr-Neo/alternatives/), read 11 Dec 2026 |
 | Chief Architect Premier price | [chiefarchitect.com/software-subscription](https://www.chiefarchitect.com/software-subscription/), read 11 Dec 2026 |

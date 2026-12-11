@@ -77,7 +77,7 @@ Plans count uploaded photos. A second camera angle of the same room is a second 
 | Three-bed house, six photos | 6 | $5.70 | $3.90 |
 | Six rooms, four angles each | 24 | Over the 20-photo limit (see below) | $15.60 |
 
-**What a month over your limit costs is not on the cards.** The pricing FAQ asks "What happens if I need to stage more photos in a certain month?" and "Can I switch between different plans anytime?"; the answers open only in a browser, which we did not use, so ask support before a busy month.
+**What a month over your limit costs is not on the cards.** The pricing FAQ asks "What happens if I need to stage more photos in a certain month?", "Can I switch between different plans anytime?" and "What happens to my remaining credits at the end of each month?"; we have not opened these three answers, so ask support before a busy month.
 
 The common mistake is buying too big: Professional used for 20 photos a month costs **$1.95 a photo**, about double Standard's $0.95. **Buy the smallest plan that covers your busiest month.** [Our staging cost calculator](/tools/staging-cost-calculator/) does this for any volume from 1 to 10,000 photos.
 
@@ -106,7 +106,7 @@ mobile: /assets/images/b2-vsai-before-after-2026-12-04-mobile.jpg
 
 **One upload returned three outputs** ("Your results (3 outputs)"). Plans list "Unlimited renders and downloads", so you pay per uploaded photo, not per render.
 
-**The outputs differ in furniture, not in the room, as far as we could check.** In the close-ups of outputs 1 and 2, the window wall, sill, open shelves, parquet and camera angle match the original, and the radiator cover is still there, mostly hidden by chairs, so a change behind them cannot be ruled out. Output 3 we saw only at thumbnail size, with the same window and camera angle; we made no close-up of it.
+**The outputs differ in furniture, not in the room, as far as we could check.** In close-ups of outputs 1 and 2, the window wall, sill, shelves, parquet and camera angle match the original, with the radiator cover mostly behind chairs. Output 3 we saw only at thumbnail size.
 
 :::figure /assets/images/b2-vsai-three-outputs-2026-12-04-r2.jpg
 alt: Top row, three outputs from one upload in Modern style: output 1 with a navy sofa, ottoman and two grey armchairs; output 2 with a navy sofa, one navy armchair and a silver table; output 3 with a grey sofa and a wooden coffee table. Bottom row, close-ups of the window wall: the original with a white radiator cover between open shelves; output 1, with the shelves, sill and the cover behind two armchairs; output 2, with the shelves, sill and the cover behind one navy armchair.
@@ -114,7 +114,7 @@ mobile: /assets/images/b2-vsai-three-outputs-2026-12-04-r4-mobile.jpg
 **One upload, three outputs.** Bottom row: the original window wall and the same wall in outputs 1 and 2, with the shelves, sill and radiator cover in place.
 :::
 
-**Correction, 11 December 2026:** an earlier version of this page said output 1 removed the radiator cover and the shelf under the sill. The screenshots we kept do not show that, so we have withdrawn it.
+**Correction, 11 December 2026:** we withdrew an earlier claim that output 1 removed the radiator cover and a shelf; our screenshots do not show it.
 
 **The demo was limited:** watermarked, "High resolution" listed as paid, and only Bedroom and Living room open, so a kitchen could not be tested.
 
@@ -201,7 +201,7 @@ Read on each vendor's own page. Units differ, so the table says what one buys.
 | **BoxBrownie** (human editors) | Per image | 1 staged image, under 48 hours | $30 per image |
 | Physical staging company | Per home, NAR 2025 median | Real furniture at the showing | $1,500 per home |
 
-REimagineHome's plan cards, read in a browser on 11 December 2026, show Essential $19 for 30 credits, Pro $36 for 200, Advanced $59 for 400 and Agency $119 for 900 a month; the page title still says "$14–$99/mo". Collov's pricing page lists AI multi-angle staging at "3 Photo Credit / Image" from the $49 Advanced plan and human-assisted multi-angle staging at "20 Photo Credits / Image" on Premium and Enterprise; its multi-angle page, which describes the human-assisted service, says "Starting from 20 photo credits / image" with a 3-image minimum order. Virtual Staging AI's API lists a `multi-view-staging` type that no plan page prices. BoxBrownie quotes "US$30 per image" from its editors.
+REimagineHome's plan cards, read in a browser on 11 December 2026, show Essential $19 for 30 credits, Pro $36 for 200, Advanced $59 for 400 and Agency $119 for 900 a month; the page title still says "$14–$99/mo". BoxBrownie quotes "US$30 per image" from its editors.
 
 [Our Collov AI vs Virtual Staging AI comparison](/posts/collov-ai-vs-virtual-staging-ai/) runs both on the same room, and [our six-tool roundup](/posts/best-ai-virtual-staging-software/) covers the rest.
 
@@ -273,7 +273,7 @@ Buy **Standard at $19 a month billed yearly** for a solo agent or **Professional
 - [Homepage](https://www.virtualstagingai.app/): read 11 Dec 2026.
 - [Affiliate page](https://www.virtualstagingai.app/affiliate) and [sign-up page](https://vsaiaffiliate.getrewardful.com/signup): read 11 Dec 2026.
 - [API docs](https://docs.virtualstagingai.app/v2-api/endpoints): copy dated 20 Nov 2026.
-- [Collov pricing](https://collov.ai/pricing) and [multi-angle page](https://collov.ai/multi-angle-staging): read 11 Dec 2026.
+- [Collov pricing](https://collov.ai/pricing): read 11 Dec 2026.
 - Zillow: [acquisition announcement](https://www.zillow.com/news/zillow-group-acquires-ai-company-offering-virtual-staging/), 8 Oct 2024 (copy dated 9 Nov 2026); [Showcase Virtual Staging release](https://zillow.mediaroom.com/2025-09-10-Zillow-brings-AI-powered-Virtual-Staging-to-Showcase-listings), 10 Sep 2025 (copy dated 11 Dec 2026).
 - [REimagineHome pricing](https://www.reimaginehome.ai/pricing): plan cards read in a browser 11 Dec 2026.
 - [Apply Design pricing](https://applydesign.io/pricing): read 11 Dec 2026.
