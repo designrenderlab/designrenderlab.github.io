@@ -107,7 +107,7 @@ mobile: /assets/images/b8-living-rerun-2026-12-11-mobile.jpg
 **The same living room, two REimagineHome runs two days apart.** The furniture is different. The window, the reflection in it, the fireplace, the string lights and the orange wall are kept both times.
 :::
 
-On that living room in December 9's [six-tool test](/posts/best-ai-virtual-staging-software/), Collov's free render turned the hallway behind the interior window into a street. REimagineHome kept it then and kept it again on 11 December.
+In our [six-tool test](/posts/best-ai-virtual-staging-software/) of that living room on 9 December, Collov's free render turned the hallway behind the interior window into a street. REimagineHome kept the hallway then, and again on 11 December.
 
 ## Editing one thing without starting over
 
