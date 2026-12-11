@@ -308,6 +308,13 @@ def picture(href: str, alt: str, extra: str = "") -> str:
     webp = webp_href(href)
     if not webp:
         return img
+    webp800 = webp_href(href, "-800")
+    if webp800 and size and size[0] > 1000:
+        # Phones and the 720px article column take the 800px twin; wide or
+        # dense screens take the full file.
+        srcset = f"{attr(webp800)} 800w, {attr(webp)} {size[0]}w"
+        return (f'<picture><source type="image/webp" srcset="{srcset}" '
+                f'sizes="(max-width: 760px) 92vw, 720px">{img}</picture>')
     return f'<picture><source type="image/webp" srcset="{attr(webp)}">{img}</picture>'
 
 
@@ -598,6 +605,7 @@ def render_md(md: str, depth: int = 0, collect_toc: list | None = None) -> str:
 
 
 def reading_time(md: str) -> int:
+    md = re.sub(r"^(alt|mobile):\s.*$", "", md, flags=re.M)  # figure options are not read
     words = len(re.findall(r"[A-Za-z0-9$'’]+", plain(re.sub(r"\|", " ", md))))
     return max(1, round(words / 230))
 
@@ -1233,6 +1241,9 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
     toc: list = []
     body_html = render_md(post["body"], depth, toc)
     rt = reading_time(post["body"])
+    disclosure_href = attr(rel(depth, "affiliate-disclosure.html"))
+    chip_html = (f'<a class="disclosure-chip" href="{disclosure_href}">Affiliate links</a>'
+                 if any(k in str(post) for k in AFFILIATE_PARAMS + tuple(AFFILIATE_LINK_PREFIXES)) else "")
     # Show "Updated" unless the page was last checked before it went live.
     updated_html = ""
     if str(post.get("last_checked", post["publish_date"])) >= str(post["publish_date"]):
@@ -1280,6 +1291,10 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
     # Related posts are generated from the posts that actually exist on this
     # build, so a link here can never point at a page that was never written.
     others = [p for p in (others or []) if p.get("slug") != slug]
+    # Closest first: posts that share the most tags, then the newest.
+    mine = {str(t).lower() for t in post.get("tags", [])}
+    others = sorted(others, key=lambda p: (-len(mine & {str(t).lower() for t in p.get("tags", [])}),
+                                           "" if not p.get("publish_date") else -int(str(p["publish_date"]).replace("-", ""))))
     related = others[:3]
     related_html = (
         '<nav class="related" aria-label="More tests">\n'
@@ -1334,7 +1349,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
                 {"@type": "ListItem", "position": 2, "name": "Tests", "item": f"{SITE_URL}/posts/"},
-                {"@type": "ListItem", "position": 3, "name": post["title"]},
+                {"@type": "ListItem", "position": 3, "name": post.get("category", "Test")},
             ],
         }
     )
@@ -1389,10 +1404,10 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
         <time datetime="{post['publish_date']}">Published {fmt_date(post['publish_date'])}</time>
 {updated_html}
         <span class="meta-dot" aria-hidden="true">·</span>
-        <span class="meta-check">Prices checked {prices_label(post)}</span>
+        <span class="meta-check">{esc(post.get("check_label", "Prices checked"))} {prices_label(post)}</span>
         <span class="meta-dot" aria-hidden="true">·</span>
         <span>{rt} min read</span>
-        <a class="disclosure-chip" href="{attr(rel(depth, 'affiliate-disclosure.html'))}">Affiliate links</a>
+        {chip_html}
       </div>
     </header>
 
@@ -1418,7 +1433,7 @@ def build_post(post: dict, others: list[dict] | None = None) -> str:
           <span class="avatar avatar-lg" aria-hidden="true">MH</span>
           <div>
             <p class="author-name">Written by {esc(AUTHOR)}</p>
-            <p class="author-bio">{esc(AUTHOR)} spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He reads each vendor's own pricing page and terms, runs both tools on the same photo, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
+            <p class="author-bio">{esc(AUTHOR)} spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He reads each vendor's own pricing page and terms, tests what the free plans allow on real photos, says so where a test was not possible, and judges every one of them by the question a contractor asks first: <em>will this survive the build?</em><br><a href="{attr(rel(depth, 'about.html'))}">About DesignRenderLab →</a></p>
           </div>
         </div>
         {end_html}

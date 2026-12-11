@@ -44,14 +44,21 @@ def main() -> int:
         if src.stem.endswith("-800"):
             continue  # an old 800px raster variant; the WebP one is made from the full image
         dest = IMAGES / f"{src.stem}.webp"
-        if dest.exists() and dest.stat().st_mtime >= src.stat().st_mtime:
+        dest800 = IMAGES / f"{src.stem}-800.webp"
+        wide = False
+        if not src.stem.endswith("-thumb"):
+            with Image.open(src) as probe:
+                wide = probe.width > 1000
+        if (dest.exists() and dest.stat().st_mtime >= src.stat().st_mtime
+                and (not wide or dest800.exists())):
             continue
         with Image.open(src) as im:
             im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
             print(f"{dest.name}: {save_webp(im, dest, src.stat().st_size)}")
-            if src.stem.endswith("-thumb"):
+            if src.stem.endswith("-thumb") or wide:
+                # 800px twin: card thumbnails, and article figures wider than
+                # 1000px, which phones and the 720px column get via srcset.
                 small = im.resize((800, round(im.height * 800 / im.width)), Image.LANCZOS)
-                dest800 = IMAGES / f"{src.stem}-800.webp"
                 print(f"{dest800.name}: {save_webp(small, dest800, src.stat().st_size)}")
     return 0
 
