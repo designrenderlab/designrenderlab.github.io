@@ -1132,6 +1132,20 @@ h4 {
   margin: 0 0 12px;
 }
 
+.article-body .related-list {
+  margin: 0;
+  padding: 0;
+}
+
+.article-body .related-list li {
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+
+.article-body .related-list li:last-child {
+  margin-bottom: 0;
+}
+
 .related-title {
   margin: 0 0 12px;
   font-family: var(--sans);
