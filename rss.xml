@@ -6,7 +6,7 @@
     <description>Independent tests of AI design, render and virtual staging tools — judged by whether they survive the build.</description>
     <language>en</language>
     <atom:link href="https://designrenderlab.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 21:30:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:39:59 +0000</lastBuildDate>
     <item>
       <title>Coohom vs Foyr Neo (2026–27): what a five-person firm should buy</title>
       <link>https://designrenderlab.github.io/posts/coohom-vs-foyr-neo/</link>
@@ -22,8 +22,8 @@
       <guid isPermaLink="true">https://designrenderlab.github.io/posts/reimaginehome-review/</guid>
       <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
       <category>Reviews</category>
-      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b6-reimagine-thumb-r2.jpg&quot; alt=&quot;Before and after: an empty living room with a hallway window and a brick fireplace with fairy lights, and REimagineHome&amp;#x27;s free staged design of the same room&quot; width=&quot;1200&quot; height=&quot;675&quot;&gt;&lt;/p&gt;&lt;p&gt;Five free designs need no account and no card, and the vendor says they run on the Pro engine. Across six designs on two real rooms it kept the window, the fireplace and, checked against the original photo, every kitchen appliance. The catch is the unit: one credit buys one design, and the $19 plan is an older tool.&lt;/p&gt;</description>
-      <media:content url="https://designrenderlab.github.io/assets/images/b6-reimagine-thumb-r2.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b6-reimagine-thumb-r3.jpg&quot; alt=&quot;Before and after: an empty living room with a hallway window and a brick fireplace with fairy lights, and REimagineHome&amp;#x27;s free staged design of the same room&quot; width=&quot;1200&quot; height=&quot;675&quot;&gt;&lt;/p&gt;&lt;p&gt;Five free designs need no account and no card, and the vendor says they run on the Pro engine. Across six designs on two real rooms it kept the window, the fireplace and, checked against the original photo, every kitchen appliance. The catch is the unit: one credit buys one design, and the $19 plan is an older tool.&lt;/p&gt;</description>
+      <media:content url="https://designrenderlab.github.io/assets/images/b6-reimagine-thumb-r3.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
     </item>
     <item>
       <title>Virtual staging under California AB 723: label it, link the original</title>
@@ -49,16 +49,16 @@
       <guid isPermaLink="true">https://designrenderlab.github.io/posts/collov-ai-review/</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
       <category>Reviews</category>
-      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b3-collov-thumb.jpg&quot; alt=&quot;The same empty condo great room with a wood kitchen, before staging on the left and after one Collov AI free-trial credit on the right, where a sofa, two woven&quot; width=&quot;1200&quot; height=&quot;675&quot;&gt;&lt;/p&gt;&lt;p&gt;The $19 plan (billed yearly) stages 60 photos a month with no watermark and every room type, and one credit re-runs the same photo in other styles. We put a real kitchen through the free tier three times to find where the cheap plan stops and what the renders change.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b3-collov-thumb.jpg&quot; alt=&quot;The same empty condo great room with a wood kitchen, before staging on the left and after one Collov AI free-trial credit on the right, where a sofa, two woven&quot; width=&quot;1200&quot; height=&quot;675&quot;&gt;&lt;/p&gt;&lt;p&gt;The $19 plan (billed yearly) stages 60 photos a month with no watermark and every room type, four renders per photo. We put a real kitchen through the free tier three times to find where the cheap plan stops and what the renders change.&lt;/p&gt;</description>
       <media:content url="https://designrenderlab.github.io/assets/images/b3-collov-thumb.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
     </item>
     <item>
-      <title>Virtual Staging AI Pricing (December 2026): $16 to $79 a Month Billed Yearly, and What a Photo Really Costs</title>
+      <title>Virtual Staging AI Pricing (December 2026): $16 to $139 a Month, Yearly vs Monthly, and What a Photo Really Costs</title>
       <link>https://designrenderlab.github.io/posts/virtual-staging-ai-pricing/</link>
       <guid isPermaLink="true">https://designrenderlab.github.io/posts/virtual-staging-ai-pricing/</guid>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
       <category>Pricing</category>
-      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg&quot; alt=&quot;The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right, with the demo watermark.&quot; width=&quot;1200&quot; height=&quot;675&quot;&gt;&lt;/p&gt;&lt;p&gt;The card says $16 a month. The invoice is $192 a year, unused photos expire every month, day-to-dusk has its own price list, and the refund ends at ten uploads. We ran one free upload on 4 December 2026, checked its three outputs against the original, and did the arithmetic.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;img src=&quot;https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg&quot; alt=&quot;The same empty living room before staging on the left and after one Virtual Staging AI free upload on the right, with the demo watermark.&quot; width=&quot;1200&quot; height=&quot;675&quot;&gt;&lt;/p&gt;&lt;p&gt;The card says $16 a month. The invoice is $192 a year, and month to month the same plan is $25. Unused photos expire every month, day-to-dusk has its own price list, and the refund ends at ten uploads. We ran one free upload on 4 December 2026 and did the arithmetic.&lt;/p&gt;</description>
       <media:content url="https://designrenderlab.github.io/assets/images/b2-vsai-before-after-thumb.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
     </item>
     <item>
