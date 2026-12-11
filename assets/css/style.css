@@ -2818,7 +2818,10 @@ td a {
   }
 }
 
-/* Hero no taller than ~540px on wide screens, so the answer starts near the fold */
+/* Hero about 450px tall on wide screens, so the answer starts nearer the fold */
 @media (min-width: 1000px) {
-  .article-hero { max-width: 960px; }
+  .article-hero { max-width: 800px; margin-bottom: 30px; }
 }
+
+/* Keep text that follows a button row from touching the buttons */
+.cta-row { margin-bottom: 26px; }
