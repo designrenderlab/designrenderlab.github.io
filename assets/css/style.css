@@ -1112,21 +1112,24 @@ h4 {
   background: var(--wash);
 }
 
-/* .prose h2 adds a rule and top spacing for section headings; these
-   box headings sit inside .prose, so take that back off. */
-.prose .related-title,
-.prose .end-cta h2 {
+/* .article-body h2 adds a rule and top spacing for section headings;
+   these box headings sit inside .article-body, so take that back off. */
+.article-body .related-title,
+.article-body .end-cta h2 {
   padding-top: 0;
   border-top: 0;
+  scroll-margin-top: 0;
 }
 
-.prose .related-title {
+.article-body .related-title {
   font-size: 11px;
+  line-height: 1.4;
   margin: 0 0 12px;
 }
 
-.prose .end-cta h2 {
-  margin-top: 0;
+.article-body .end-cta h2 {
+  font-size: 27px;
+  margin: 0 0 12px;
 }
 
 .related-title {
