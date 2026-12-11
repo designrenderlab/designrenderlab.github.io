@@ -5,6 +5,8 @@
 # would publish all of those too, so this workflow copies only what a visitor
 # needs into _site and deploys that.
 #
+# It rebuilds with build.py first, so scheduled posts appear at their time.
+#
 # Requires: Settings → Pages → Build and deployment → Source = "GitHub Actions".
 name: Deploy site to Pages
 
@@ -12,6 +14,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Posts go live at 07:30 in Seoul on Monday, Wednesday and Friday. That is
+  # 22:30 UTC on Sunday, Tuesday and Thursday. build.py leaves a post out until
+  # its publish time, so this run is what adds it to the site. GitHub can start
+  # a scheduled run some minutes late, never early.
+  schedule:
+    - cron: "30 22 * * 0,2,4"
 
 permissions:
   contents: read
@@ -30,6 +38,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
+
+      # Rebuild from content/ so a post whose publish time has arrived is
+      # included. On a push this reproduces the committed HTML.
+      - name: Build the site
+        run: python3 build.py
 
       - name: Assemble the public site
         run: |

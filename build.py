@@ -85,13 +85,23 @@ NAV = [
     ("contact.html", "Contact", "contact"),
 ]
 
-# "Next on the bench" — the two posts after the latest one, in publication order.
-# Hand-written: whenever a post ships, move these two forward (the routine in
-# scheduled-actions/✍️-designrenderlab-주-3회-글-작성·배포/action.md says so).
+# "Next on the bench" — the planned posts after the latest one, in publication order.
+# Hand-written, but an entry whose slug is already live drops off by itself, so a
+# post scheduled with publish_at (see load_posts) leaves the bench on the morning
+# it goes live. The home page shows the first two entries still to come.
 UPCOMING = [
-    ("Best AI rendering software for interior designers, 2027", "4K renders on a real client room, not a vendor gallery.", "14 December"),
-    ("Interior AI pricing and review, 2027", "$49 a month against Coohom, for firms restyling rooms in volume.", "16 December"),
+    ("REimagineHome vs Collov AI: one kitchen, two free tiers", "The same kitchen photo through both free plans, and what each one redrew.", "14 December", "reimaginehome-vs-collov-ai"),
+    ("HomeDesignsAI pricing: which plan includes virtual staging", "The plan cards, the FAQ and the support team's written answer, side by side.", "16 December", ""),
+    ("Virtual staging for new construction and spec homes", "What a builder should check before an AI-staged photo of a new home goes out.", "18 December", ""),
 ]
+
+# Posts go live at 07:30 in Seoul on their publish_date unless the front matter
+# sets publish_at (ISO 8601 with an offset). Until then build.py leaves them out
+# of every page, the sitemap and the feed; the scheduled deploy in
+# .github/workflows/pages.yml rebuilds at that minute. DRL_INCLUDE_FUTURE=1
+# builds them anyway, for a local preview.
+RELEASE_TZ = dt.timezone(dt.timedelta(hours=9))
+RELEASE_TIME = dt.time(7, 30)
 
 
 # The five sections a reader of a long test looks for first, matched on the
@@ -813,6 +823,23 @@ def page_shell(title, description, canonical, body, depth=0, active="", og_type=
 # --------------------------------------------------------------------------- #
 # content loading
 # --------------------------------------------------------------------------- #
+def release_at(meta: dict) -> dt.datetime | None:
+    """When a post may appear on the site, as an aware datetime (or None)."""
+    raw = str(meta.get("publish_at") or "").strip()
+    if raw:
+        return dt.datetime.fromisoformat(raw)
+    day = str(meta.get("publish_date") or "").strip()
+    if not day:
+        return None
+    return dt.datetime.combine(dt.date.fromisoformat(day), RELEASE_TIME, RELEASE_TZ)
+
+
+def bench_entries(posts: list[dict]) -> list[tuple[str, str, str]]:
+    """The bench entries still to come: an entry whose slug is live is dropped."""
+    live = {p.get("slug") for p in posts}
+    return [(t, s, d) for t, s, d, slug in UPCOMING if not (slug and slug in live)]
+
+
 def load_posts() -> list[dict]:
     posts = []
     for path in sorted(POSTS_DIR.glob("*.md")):
@@ -822,6 +849,10 @@ def load_posts() -> list[dict]:
         meta.setdefault("category", "Comparisons")
         meta.setdefault("tags", [])
         meta.setdefault("last_checked", meta.get("publish_date", "2026-01-01"))
+        release = release_at(meta)
+        if release and release > dt.datetime.now(dt.timezone.utc) and os.environ.get("DRL_INCLUDE_FUTURE") != "1":
+            print(f"  scheduled, not built yet: {meta['slug']} goes live {release.isoformat()}")
+            continue
         posts.append(meta)
     posts.sort(key=lambda p: p.get("publish_date", ""), reverse=True)
     return posts
@@ -838,7 +869,7 @@ def check_upcoming(posts: list[dict]) -> None:
     """
     today = dt.date.today()
     published = [f"{p.get('title', '')} {p.get('slug', '')}".lower() for p in posts]
-    for title, _sub, label in UPCOMING:
+    for title, _sub, label in bench_entries(posts):
         try:
             planned = dt.datetime.strptime(f"{label} {today.year}", "%d %B %Y").date()
         except ValueError:
@@ -906,7 +937,7 @@ def build_home(posts: list[dict]) -> str:
 
     upcoming = "".join(
         f'<li><span class="up-title">{esc(t)}</span><span class="up-sub">{esc(s)}</span><span class="up-date">Planned {esc(d)}</span></li>'
-        for t, s, d in UPCOMING
+        for t, s, d in bench_entries(posts)[:2]
     )
 
     featured = card(lead, depth, big=True) if lead else ""
@@ -940,7 +971,7 @@ def build_home(posts: list[dict]) -> str:
                 f'<p class="card-kicker">Planned <span>·</span> {esc(d)}</p>'
                 f'<h3 class="card-title">{esc(t)}</h3>'
                 f'<p class="card-desc">{esc(s2)}</p></div></article>'
-                for t, s2, d in UPCOMING
+                for t, s2, d in bench_entries(posts)[:2]
             )
             + "</div>"
         )
