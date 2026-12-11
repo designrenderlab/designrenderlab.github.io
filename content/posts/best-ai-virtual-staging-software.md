@@ -152,7 +152,7 @@ mobile: /assets/images/b4-free-trial-walls-2026-12-09-mobile.jpg
 **Where two free tiers stopped, 9 December.** Virtual Staging AI's guest library had no upload control; HomeDesignsAI blurred the render behind "Pick a plan to reveal it".
 :::
 
-**What this test does not show.** Our 9 December captures hold one Collov render and one REimagineHome design of the living room; the other three Collov renders and two REimagineHome designs were not captured, so we do not show or rate them. Our only Virtual Staging AI render is from **4 December, on a different photo** ([pricing review](/posts/virtual-staging-ai-pricing/)): one of three outputs deleted two radiator covers. Paid plans may behave differently.
+**What this test does not show.** Our 9 December captures hold one Collov render and one REimagineHome design of the living room; the other three Collov renders and two REimagineHome designs were not captured, so we do not show or rate them. Our only Virtual Staging AI render is from **4 December, on a different photo** ([pricing review](/posts/virtual-staging-ai-pricing/)): its three outputs changed the furniture and kept the room. Paid plans may behave differently.
 
 :::live reimaginehome-vs-collov-ai
 The full kitchen test, with REimagineHome's four designs of the same photo, is in [REimagineHome vs Collov AI](/posts/reimaginehome-vs-collov-ai/).
