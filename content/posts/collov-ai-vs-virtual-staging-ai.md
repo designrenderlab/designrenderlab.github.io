@@ -252,7 +252,7 @@ No, on either. Collov's pricing page says "Photo usage resets each month", and V
 
 Staging 20 or fewer listing photos a month with no second angle? **Virtual Staging AI**, at $16 or $19 a month billed yearly, kept the room's bones in the output we compared. Above 20 photos, or for finish work, **Collov AI**: 60 uploads for $19 on Standard, material overlay and AI multi-angle on Advanced at $49, both billed yearly. Either way, the render sells and the tape measure decides.
 
-**About the author.** Mike Hwang spent two and a half years in Canada installing kitchens, custom furniture and built-in closets with a renovation team, and checks each vendor's published prices and terms against real drawing and interior fit-out standards. [About DesignRenderLab →](/about.html)
+**About the author.** Mike Hwang spent six years in Canada, two and a half of them installing kitchens, custom furniture and built-in closets with renovation crews, and checks each vendor's published prices and terms against real drawing and interior fit-out standards. [About DesignRenderLab →](/about.html)
 
 ## Sources
 

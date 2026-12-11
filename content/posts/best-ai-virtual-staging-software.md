@@ -210,7 +210,7 @@ Only after a paid month. Collov's yearly Standard is about 30% cheaper ($19 agai
 By far. The National Association of Realtors' 2025 Profile of Home Staging puts the median at **$1,500** with a staging service and $500 when the seller's agent stages; HomeLight quotes $1,500 to $4,000 for the first month and $150 to $1,200 a month after. Six AI photos cost about $2.70 on Collov Standard month to month. But buyers walk into the empty room, so the render must keep the room as it is. In NAR's survey, 34% of sellers' agents rated virtual staging less important than physical staging, 24% equally important.
 :::
 
-**About the author.** Mike Hwang spent two and a half years in Canada installing kitchens, custom furniture and built-in closets with a renovation team. He checks each vendor's published prices and terms against real drawing and interior fit-out standards, and judges every tool here by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
+**About the author.** Mike Hwang spent six years in Canada, two and a half of them installing kitchens, custom furniture and built-in closets with renovation crews. He checks each vendor's published prices and terms against real drawing and interior fit-out standards, and judges every tool here by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
 ## Sources
 

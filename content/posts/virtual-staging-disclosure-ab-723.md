@@ -179,7 +179,7 @@ AB 723 does not ban virtual staging. It bans an altered listing photo that a buy
 
 The harder lesson is about the tools. A label covers furniture. It does not cover a window that turned into a street. Pick the tool that leaves the room alone, keep the original next to every render, and check your MLS's own rules on top.
 
-**About the author.** Mike Hwang spent two and a half years in Canada installing kitchens, custom furniture and built-in closets with a renovation team. He judges every tool on this site by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
+**About the author.** Mike Hwang spent six years in Canada, two and a half of them installing kitchens, custom furniture and built-in closets with renovation crews. He judges every tool on this site by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
 ## Sources
 
