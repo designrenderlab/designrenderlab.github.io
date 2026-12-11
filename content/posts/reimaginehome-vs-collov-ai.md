@@ -13,7 +13,7 @@ tags: [reimaginehome vs collov ai, reimaginehome vs collov, collov ai alternativ
 thumb: b8-thumb.jpg
 thumb_alt: "The same wood kitchen with a stainless refrigerator staged by two free AI tools: on the left Collov AI has turned the fridge's water dispenser into a framed picture and added an armchair; on the right REimagineHome has kept the dispenser, faucet and dishwasher as photographed."
 thumb_caption: "The same kitchen through both free tiers. Left: Collov AI, 7 December 2026, where the fridge's water dispenser came back as a picture. Right: REimagineHome, 11 December 2026. Both are watermarked free outputs."
-excerpt: "One empty kitchen, both free tiers. REimagineHome kept every cabinet and appliance in four designs out of four; Collov redrew the faucet, dishwasher and fridge door. Collov is still the better buy for staging empty rooms in volume, and it sells the video and 3D tools REimagineHome does not."
+excerpt: "One empty kitchen, both free tiers. REimagineHome kept every cabinet and appliance in four designs out of four; Collov kept the kitchen as built in one render of four. Collov is still the better buy for staging empty rooms in volume, and it sells the video and 3D tools REimagineHome does not."
 end_kicker: Before you pay for either
 end_title: "Spend both free tiers on the same hard room"
 end_body: "Neither free tier needs a card. Pick the photo where a built-in, an appliance or a window view matters, run it through both, and compare the fridge door, the faucet and the window frames with the original at full size. Buy the tool that leaves those alone, and keep any paid test inside the refund limit: about ten images on either one."
@@ -23,7 +23,7 @@ end_cta2_label: "Collov AI pricing →"
 end_cta2_url: https://collov.ai/pricing?via=min-soo
 ---
 
-*How we tested, in one line: Collov's kitchen result is from its free trial on **7 December 2026**, using the 1,024-pixel original photo; REimagineHome's are from its free tier on **11 December 2026**, using a 790-pixel copy of the same photo. We tried to rerun Collov on 11 December with the same copy, but its trial sent us to a sign-in page and we did not open an account. Prices, refund rules and terms were read on both vendors' own pages on 11 December 2026, in USD.*
+*How we tested, in one line: both tools got the same 790-pixel copy of one kitchen photo on **11 December 2026**, REimagineHome on its free tier with no account and Collov in a new free account. Collov's first kitchen result, from its free trial on 7 December with the 1,024-pixel original, is shown too. Prices, refund rules and terms were read on both vendors' own pages on 11 December 2026, in USD.*
 
 *Affiliate note: Collov links on this page are affiliate links and may earn us a commission at no extra cost to you. REimagineHome's links are plain. Neither decides the recommendation.*
 
@@ -32,7 +32,7 @@ A kitchen is where AI staging stops being harmless. Move a sofa and nobody can t
 ## The short answer
 
 :::answer
-- **For kitchens, built-ins and anything a client will build from, REimagineHome.** In four free designs it kept the cabinets, appliances, faucet and tile **every time**. Collov's free render swapped the faucet, redrew the dishwasher and turned the fridge's water dispenser into a framed picture.
+- **For kitchens, built-ins and anything a client will build from, REimagineHome.** In four free designs it kept the cabinets, appliances, faucet and tile **every time**. Collov, given the same photo on the same day, kept the whole kitchen in one render out of four: the others replaced it with a TV wall, drew the dishwasher as a washing machine, or put a kettle where the faucet was.
 - **For filling empty bedrooms and living rooms in volume, Collov.** One upload returns four renders with free re-styling, and its paid plans add furniture removal, a one-click staging disclaimer, and video and 3D tours higher up. REimagineHome sells none of those video or 3D tools.
 - **The plans to compare are Collov Standard and REimagineHome Pro.** Both companies' other entry plans leave out what you would test for. Prices are in the [pricing section](#pricing-the-two-plans-worth-comparing).
 - **Refunds are tight on both:** seven days and about ten images. On Collov that is two uploads, so do your testing on the free tiers.
@@ -51,7 +51,7 @@ Both are browser apps that take a room photo and return it furnished. The main d
 |---|---|---|
 | What one credit buys | **One upload: four renders**, plus re-styling of that photo at no extra credit | **One design**; two if you ask for real, shoppable products |
 | How you ask for a change | Pick a room type and style from menus | Type it in a chat; edit one object at a time |
-| Free tier | 5 uploads, no card, watermarked | 5 designs, no account, no card, watermarked |
+| Free tier | No card, watermarked. 5 uploads without an account on 7 Dec; a new free account had 1 upload on 11 Dec | 5 designs, no account, no card, watermarked |
 | Download a free result | Yes, watermarked JPG | Needs a free account |
 | Kitchen in the free tier | **Locked** as a room type | Ask for it in words |
 | Commercial use of outputs | "Commercial photo license" on every paid plan | Allowed "for personal or commercial purposes permitted by your plan" |
@@ -63,6 +63,8 @@ The photo is a CC0 picture of an empty condo great room: a window wall on the le
 
 **Collov, 7 December:** room type Living Room, style Scandinavian (Kitchen is locked in the trial), run with its "Remove all items" toggle off and at its default. Each run returned four renders in about ten seconds.
 
+**Collov again, 11 December:** a new free account, the same 790-pixel copy REimagineHome got, Living Room and Scandinavian again, with "Remove all items" switched off. Kitchen was still locked. The account's one upload returned four renders in under a minute.
+
 **REimagineHome, 11 December:** we typed *"Stage this empty room as a living room in a Scandinavian style"*, the same brief in words. Each design took 30 to 40 seconds. Its smaller input photo gave it less detail to copy, not more.
 
 :::figure /assets/images/b8-kitchen-run-2026-12-11.jpg
@@ -71,7 +73,7 @@ mobile: /assets/images/b8-kitchen-run-2026-12-11-mobile.jpg
 **The kitchen run, three ways.** Left: the original. Middle: Collov's free trial at its default setting, 7 December 2026. Right: REimagineHome's first free design, 11 December 2026. Both renders are watermarked free outputs.
 :::
 
-| Fixed element | Collov, default run | REimagineHome, all four designs |
+| Fixed element | Collov, 7 Dec default run | REimagineHome, all four designs |
 |---|---|---|
 | Cabinet run and door count | kept; upper doors re-split, a shelf added | **kept** |
 | Frosted-glass door, microwave, range | kept | **kept** |
@@ -87,7 +89,27 @@ alt: Close-up crops of the fridge door and the sink area from the original photo
 **Close up.** In each row: the original, Collov's render, REimagineHome's first design. Top: the fridge door. Bottom: the sink, faucet and tile band.
 :::
 
-REimagineHome is not untouched either: it added counter styling we did not ask for, and its images are redrawn, not the original pixels. But it added objects you could lift off the counter, while Collov changed things an installer put there. Another Collov render from the same upload replaced the whole kitchen with a TV wall, so four renders per credit means four drafts to check.
+REimagineHome is not untouched either: it added counter styling we did not ask for, and its images are redrawn, not the original pixels. But it added objects you could lift off the counter, while Collov changed things an installer put there.
+
+### Collov with the same photo on the same day
+
+The 7 December render came from a larger copy of the photo, so on 11 December we gave Collov exactly the file REimagineHome got.
+
+:::figure /assets/images/b8-collov-rerun-2026-12-11.jpg
+alt: Four Collov AI renders of the same kitchen photo in a grid. In the first the kitchen is replaced by a living-room wall with a TV, shelves and framed prints. In the second the cabinets, faucet, dark tile band, dishwasher and fridge are as photographed. In the third the dishwasher is drawn as a front-loading washing machine and the faucet is gone. In the fourth the appliances are kept but a kettle stands where the faucet was and the dark tile band is gone. All carry Collov's watermark.
+mobile: /assets/images/b8-collov-rerun-2026-12-11-mobile.jpg
+**Collov's four renders from one free upload, 11 December 2026.** Same photo and brief as REimagineHome's design 1. Watermarks are Collov's own free-plan marks.
+:::
+
+| Fixed element | Collov, 11 Dec, four renders |
+|---|---|
+| Cabinets, frosted-glass door, microwave, range | kept in 3; **render 1 removed the kitchen** |
+| Dishwasher | kept in 2; **a washing machine** in render 3 |
+| Fridge water and ice dispenser | kept in 2; render 3's fridge door became a mirror-like panel |
+| Faucet and dark tile band | **kept only in render 2**; renders 3 and 4 put a kettle where the faucet was |
+| What was added | sofas, chairs, rugs, coffee tables, plants; a TV wall in render 1; a pendant lamp in render 3 |
+
+So one Collov render in four kept the kitchen as built, which is a usable result if you check all four and pick it. REimagineHome kept it in four designs out of four. Four renders per credit means four drafts to check, not four finished photos.
 
 ## Was it luck? Four designs and a second room
 
@@ -99,7 +121,7 @@ mobile: /assets/images/b8-reimagine-four-designs-2026-12-11-mobile.jpg
 **Four free designs of one kitchen photo, 11 December 2026.** The furniture changes each time; the kitchen run, the appliances and the window wall do not.
 :::
 
-The furniture changed every time and the kitchen did not. Design 4 is one Collov's free trial cannot attempt, because Kitchen is locked there.
+The furniture changed every time and the kitchen did not. Design 4 is one Collov's free tier cannot attempt, because Kitchen is locked there, in the trial and in a free account alike.
 
 :::figure /assets/images/b8-living-rerun-2026-12-11.jpg
 alt: The same empty living room with an orange wall, an interior window and a brick fireplace, shown as the original and as two REimagineHome stagings two days apart. The furniture differs; the window, fireplace, string lights and orange wall are the same in both.
@@ -164,7 +186,7 @@ For one **six-photo listing** on the two plans worth comparing, the cost is clos
 
 | | Collov AI | REimagineHome |
 |---|---|---|
-| Free allowance | 5 uploads, up to 20 renders | 5 designs |
+| Free allowance | 5 uploads (up to 20 renders) without an account on 7 Dec; 1 upload (4 renders) in a new free account on 11 Dec | 5 designs |
 | Room types and styles | Living, bedroom, dining, office; Modern or Scandinavian. **Kitchen and bathroom locked** | Anything you can describe |
 | Refund window | 7 days | 7 days from first paid purchase |
 | Refund limit | **10 generated images** or fewer, 2 videos, 2 panoramas | Fewer than 10 credits used, and the subscription cancelled |
@@ -177,8 +199,8 @@ Collov's refund policy counts generated images, and one upload makes four. So **
 - Pro: four renders and free re-styling per upload, the cheapest way to fill many empty rooms.
 - Pro: the widest toolkit for listings, from furniture removal and twilight to listing video and 3D tours.
 - Pro: a one-click staging disclaimer on every paid plan.
-- Con: in our kitchen test it changed the faucet, the dishwasher and the fridge door, and once removed the kitchen.
-- Con: no chat editing below Advanced, and Kitchen is locked in the trial.
+- Con: in our kitchen tests it changed the faucet, the dishwasher and the fridge door, and twice replaced the kitchen with a TV wall; one render in four on 11 December kept it as built.
+- Con: no chat editing below Advanced, and Kitchen is locked in the free tier.
 - Con: the refund limit runs out after two uploads.
 
 **REimagineHome**
@@ -197,7 +219,8 @@ Collov's refund policy counts generated images, and one upload makes four. So **
 
 ## What we could not verify
 
-- **Same day, same input for Collov.** On 11 December Collov's trial asked us to sign in at the Generate step, most likely because that browser had used its free uploads on 7 and 9 December. We did not open an account.
+- **Why Collov's free allowance differed.** Without an account on 7 December Collov gave five uploads; a free account opened on 11 December showed one. We do not know whether that account's allowance was reduced by the uploads the same browser had already used.
+- **Collov's delivered file.** We did not download Collov's 11 December renders; the images here are captures from its viewer, with its watermark.
 - **REimagineHome's delivered file.** Downloading needs an account, so the REimagineHome images here are captures from its viewer. On 9 December its download was a 1,537 × 1,023 PNG.
 - **Paid plans and Collov's Kitchen room type.** We tested neither paid plan, so we do not know whether Collov's locked Kitchen setting keeps appliances better than Living Room did.
 - **Sample size.** Five designs and two runs are a test, not a study.
@@ -213,7 +236,7 @@ Collov's refund policy counts generated images, and one upload makes four. So **
 :::faq
 ### Which is better for kitchens, REimagineHome or Collov AI?
 
-In our test, REimagineHome. On the same empty kitchen it kept every cabinet, appliance and fitting in four designs out of four, while Collov's free render changed the faucet, dishwasher and fridge door. Collov's trial also locks Kitchen as a room type.
+In our test, REimagineHome. On the same kitchen photo on the same day it kept every cabinet, appliance and fitting in four designs out of four, while Collov kept the kitchen as built in one render out of four. Collov's free tier also locks Kitchen as a room type.
 
 ### Is REimagineHome cheaper than Collov AI?
 
@@ -221,7 +244,7 @@ Per listing they are close: about $2 to $3 for six photos on Collov Standard or 
 
 ### Do I need a credit card to try either one?
 
-No. REimagineHome gives five designs with no account, but asks for a free account to download. Collov's five uploads ran with no account on 7 December; on 11 December, after that browser's uploads were used, it asked us to sign in.
+No. REimagineHome gives five designs with no account, but asks for a free account to download. Collov's five uploads ran with no account on 7 December; on 11 December that browser was asked to sign in, and the free account we opened had one upload.
 
 ### Can I edit one piece of furniture without redoing the room?
 
@@ -234,7 +257,7 @@ Collov. Listing video starts on Premium, and 360° panoramas and 3D tours cost 2
 
 ## The verdict
 
-REimagineHome is the one to trust with a room whose fixtures are the point: in five designs out of five it kept every cabinet, appliance and fixture, and the only things it added unasked were small props on the counter. Collov is the better-equipped listing tool and the better buy for staging empty rooms by the dozen, as long as someone checks every render against the photo.
+REimagineHome is the one to trust with a room whose fixtures are the point: in five designs out of five it kept the room's fixed parts, and the only things it added unasked were small props on the counter. Given the same kitchen photo on the same day, Collov kept the kitchen as built in one render out of four. Collov is the better-equipped listing tool and the better buy for staging empty rooms by the dozen, as long as someone checks every render against the photo.
 
 **About the author.** Mike Hwang spent six years in Canada, the last two and a half of them fitting kitchens, custom cabinetry and built-ins on renovation crews. He checks each vendor's published prices and terms against real drawing and interior fit-out standards, and judges every tool here by the question a contractor asks first: will this survive the build? [About DesignRenderLab →](/about.html)
 
@@ -250,6 +273,7 @@ REimagineHome is the one to trust with a room whose fixtures are the point: in f
 | REimagineHome output rights, training on uploads, MLS and disclosure duty | [reimaginehome.ai/terms-of-use](https://www.reimaginehome.ai/terms-of-use), last updated 17 July 2026, read 11 Dec 2026 |
 | REimagineHome designs, prompts, timings, reasoning notes | Our test, 11 Dec 2026, no account |
 | Collov kitchen renders, trial room types, the kitchen replaced by a TV wall | Our free-trial test, 7 Dec 2026, in our [Collov AI review](/posts/collov-ai-review/) |
+| Collov's four renders of the 790-pixel copy, free-account allowance, locked room types and styles | Our test in a new free account, 11 Dec 2026 |
 | The 9 December living-room renders | Our test, in [Best AI virtual staging software](/posts/best-ai-virtual-staging-software/) |
 | Kitchen photo | CC0 photograph, the same file used in our Collov review |
 
