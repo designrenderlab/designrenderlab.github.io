@@ -11,8 +11,8 @@ category: Comparisons
 tags: [coohom vs foyr neo, coohom pricing, foyr neo pricing, interior design software for contractors, design build software]
 thumb: b7-thumb.jpg
 thumb_alt: "A design studio desk with two monitors: one showing an empty 3D room, the other a line-drawn floor plan, with a rolled plan on the desk."
-thumb_caption: "Illustration, not a screenshot from either tool: the two things a design-build firm buys at once, a picture for the client and a drawing for the crew."
-excerpt: "For five people billed yearly, Coohom Elite costs $3,495 and Foyr Neo Premium $1,236. We ran Foyr's trial; Coohom is compared from its own pages."
+thumb_caption: "Illustration, not a screenshot from either tool: a picture for the client, a drawing for the crew."
+excerpt: "Five people, billed yearly: Coohom Elite $3,495, Foyr Neo Premium $1,236."
 jump_pricing: five-seats-priced-four-ways
 end_kicker: Before you buy seats
 end_title: "Price the seat, then the drawing"
@@ -28,7 +28,7 @@ end_cta2_url: https://www.coohom.com/pricing
 :::answer
 - **Five people, billed yearly:** Foyr Neo **Premium** is $103 a month for five users (**$1,236** a year). Coohom **Elite** is $58 a seat a month, $699 a seat a year: **$3,495** for five.
 - **Drawings are the real split.** Coohom **downloads construction drawings and exports CAD only from Elite**. Foyr exports floor plans from **Standard** and **true-to-scale elevations on Premium**, and lists no construction drawing set.
-- **Renders:** Coohom Pro and Elite advertise **unlimited 4K**. Foyr's credits depend on where you read (cards: 30 / 180 / unlimited; table: 30 / 90 / 210), and 4K spends **3 credits**.
+- **Renders:** Coohom Pro and Elite advertise **unlimited 4K** (free Basic: 3 × 4K every 6 months). Foyr's credits depend on where you read (cards: 30 / 180 / unlimited; table: 30 / 90 / 210), and 4K spends **3 credits**.
 - **What we tested:** Foyr's trial only: two AI designs from a listing photo in about **45 seconds**, and a 4K render of an empty room in about **90 seconds**.
 - **Buy** Foyr Premium for the team, plus **one** Coohom Elite seat if drawings or CAD files go to site: **$1,935 a year**, billed yearly.
 :::
@@ -51,16 +51,16 @@ end_cta2_url: https://www.coohom.com/pricing
 | Feature | Coohom | Foyr Neo |
 |---|---|---|
 | Paid plans, billed yearly | Pro $25/mo ($300/yr), 1 user; Elite $58/seat/mo ($699/seat/yr) | Basic $33/mo, 1 user; Standard $67/mo, 2 users; Premium $103/mo, 5 users |
-| Month to month | Pro $29, Elite $99 a seat (our capture from Korea); the US yearly cards strike $29 and $69 | $39, $89, $159 |
-| Free plan or trial | Free Basic plan, no card; Pro and Elite trial length unclear (below) | 14-day trial, no card |
-| Render allowance | Unlimited 4K on Pro and Elite | Metered credits, published two ways (see Renders); 4K costs 3 |
+| Month to month | Pro $29 (100 AI credits), Elite $69 a seat (200 AI credits) on the US cards; our capture from Korea showed Elite at $99 | $39, $89, $159 |
+| Free plan or trial | Free Basic plan, no card; 7-day trial on monthly Pro and Elite | 14-day trial, no card |
+| Render allowance | Unlimited 4K on Pro and Elite; Basic 25 × 2K and 3 × 4K every 6 months | Metered credits, published two ways (see Renders); 4K costs 3 |
 | Highest resolution | Elite card: "8K to 32K" | Premium: "12K Rendering" |
-| AI credits | 125/mo Pro, 225/seat/mo Elite (yearly cards) | Not published for paid plans (trial: 20) |
+| AI credits | Yearly cards: 125/mo Pro plus a 300-credit yearly bonus, 225/seat/mo Elite | Not published for paid plans (trial: 20) |
 | Drawings you can download | Elite and up: construction drawings, CAD export | Floor plans from Standard; elevations on Premium |
 
-Coohom's top resolutions have limits: its comparison table meters 8K ("30 × 8K per month", for example) and lists 16K and 32K under 360° walkthroughs, not still images.
+Coohom's top resolutions have limits: its comparison table meters 8K (Pro yearly "10 × 8K per month", Elite monthly "30 × 8K per month", Elite yearly "400 × 8K per year") and lists 16K and 32K under 360° walkthroughs, not still images.
 
-Its trial length depends on where you look. Our capture from Korea shows "7-day free trial" on Pro and Elite; the US view showed no trial line, and the FAQ says only that Pro plans "offer a free trial period".
+The "7-day free trial" line is on the monthly Pro and Elite cards, read on Coohom's pricing page, 11 Dec 2026; the yearly cards carry no trial line.
 
 ## Five seats, priced four ways
 
@@ -70,10 +70,10 @@ All figures are billed yearly, in USD, from the vendors' cards on 11 December 20
 |---|---|---|
 | **Foyr Premium** | 5 users on one subscription, elevation export, 12K | **$1,236** |
 | **Foyr Premium + 1 Coohom Elite seat** | The team on Foyr, one Coohom drawing desk | **$1,935** |
-| **5 × Coohom Pro** | Unlimited 4K each; no team project catalogue, no drawing download | $1,500 |
+| **5 × Coohom Pro** | Unlimited 4K each, 125 AI credits a month each; no team project catalogue, no drawing download | $1,500 |
 | **5 × Coohom Elite** | Team collaboration, drawing download and CAD export for everyone | $3,495 |
 
-Month to month, Foyr Premium is $159 a month ($1,908 a year) and five Elite seats at the $69 comparison price would be $4,140 a year. Both vendors bill a yearly plan up front.
+Month to month, Foyr Premium is $159 a month ($1,908 a year) and five Coohom Elite seats at the US monthly $69 would be $4,140 a year. Both vendors bill a yearly plan up front.
 
 :::figure /assets/images/b7-foyr-yearly-2026-12-11-r3.jpg
 alt: Foyr Neo's yearly prices in three rows. Basic $33 a month, struck $39, save 15% on yearly, 30 render credits a month (360 a year). Standard $67, struck $89, save 25%, 180 render credits a month (2160 a year). Premium $103, struck $159, save 35%, unlimited render credits.
@@ -84,7 +84,7 @@ mobile: /assets/images/b7-foyr-yearly-2026-12-11-mobile-r3.jpg
 :::figure /assets/images/b7-coohom-pricing-2026-12-11-r3.jpg
 alt: Coohom's Pro and Elite plan cards in the monthly billing view, captured from Korea. Pro $29 a month with 100 AI credits, a 7-day free trial, 3D model upload in obj, fbx and skp, and unlimited 4K renders with no watermark. Elite $99 a seat a month with 200 AI credits, a 7-day free trial, construction drawing download, CAD export and unlimited 4K, 8K to 32K rendering.
 mobile: /assets/images/b7-coohom-pricing-2026-12-11-mobile-r3.jpg
-**Coohom's Pro and Elite cards, monthly billing, captured from Korea on 11 December 2026: Pro $29, Elite $99 a seat.** A US connection the same day saw yearly prices of $25 and $58, so budget from your own region's checkout.
+**Coohom's Pro and Elite cards, monthly billing, captured from Korea on 11 December 2026: Pro $29, Elite $99 a seat.** A US connection the same day showed Elite at $69 a seat monthly ($58 yearly) and Pro at $29 ($25 yearly), so budget from your own region's checkout.
 :::
 
 ## The row that decides it: drawings you can hand over
@@ -166,7 +166,7 @@ One bare-shell run says nothing about how fast or how good a furnished render is
 Ask about these before signing a year.
 
 - **Coohom's "Save" lines do not add up.** Elite's card says "Save $139.80/year vs monthly", but 12 × $69 − $699 is $129. Pro's says "Save $59.76", but 12 × $29 − $300 is $48.
-- **Coohom's free plan has two render limits on one page:** "1K renders, low resolution and watermarked" on the card, "25 × 2K every 6 months" in the table.
+- **Coohom's free plan has three render limits on one page:** "1K renders, low resolution and watermarked" on the card, "25 × 2K every 6 months" and "3 × 4K every 6 months" in the table.
 - **Foyr's comparison table is priced in rupees:** ₹499, ₹599 and ₹1099 a month "(Paid Yearly)", under cards that quote dollars, beside copy about "email marketing".
 
 :::figure /assets/images/b7-foyr-table-2026-12-11-r3.jpg

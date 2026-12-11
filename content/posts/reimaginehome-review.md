@@ -11,11 +11,11 @@ tags: [reimaginehome review, reimaginehome pricing, ai virtual staging, virtual 
 thumb: b6-reimagine-thumb-r3.jpg
 thumb_alt: "Before and after: an empty living room with a hallway window and a brick fireplace with fairy lights, and REimagineHome's free staged design of the same room with a sofa, rug, coffee table and armchair added and the window, reflection and fireplace unchanged."
 thumb_caption: "Before: the empty living room we uploaded. After: REimagineHome's first free design, 9 December 2026, a watermarked free output. Both are cropped to the window and the fireplace."
-excerpt: "Five free designs need no account and no card, and the vendor says they run on the Pro engine. In six designs on two empty rooms it changed the furniture and left the room itself alone. The catch is the unit: one credit buys one design, and the $19 plan is an older tool."
+excerpt: "Five free designs need no account and no card, and the vendor says they run on the Pro engine. In the six designs we captured on two empty rooms it changed the furniture and left the room itself alone. The catch is the unit: one credit buys one design, and the $19 plan is an older tool."
 end_kicker: Before you subscribe
 end_title: "Spend the free designs on your hardest room"
 end_body: "Use them on the room with the window view, the fireplace or the built-ins you cannot afford to have redrawn. Read the Design reasoning panel, compare the render with the original at 100%, and keep any paid test under the refund limit of 10 credits."
-end_cta1_label: "Best AI staging software, six tested →"
+end_cta1_label: "Best AI staging software: 6 priced, 2 tested →"
 end_cta1_url: /posts/best-ai-virtual-staging-software/
 end_cta2_label: "Label it: California AB 723 →"
 end_cta2_url: /posts/virtual-staging-disclosure-ab-723/
@@ -36,7 +36,7 @@ REimagineHome is a browser app from Styldod, Inc. that returns a room photo stag
 
 :::answer
 - **Free test:** five designs, no account, no card. The vendor says they use the same AI as Pro; we did not test Pro to compare. Free designs show a watermark in the viewer.
-- **It kept the room:** in six designs on two empty rooms it held the window and the view behind it, the fireplace, and every cabinet and appliance in the kitchen photo.
+- **It kept the room:** in the six designs we captured on two empty rooms it held the window and the view behind it, the fireplace, and every cabinet and appliance in the kitchen photo.
 - **Plans, month to month only:** Essential **$19** (30 credits), Pro **$36** (200), Advanced **$59** (400), Agency **$119** (900). One credit is one design, so $0.63 to $0.13 each.
 - **Buy Pro, not Essential:** Essential runs older tools; [see why](#what-the-free-tier-gives-you-and-where-it-stops).
 - **Refunds:** 7 days and fewer than 10 credits, by the policy; the FAQ disagrees. See [refunds](#refunds-and-cancelling).
@@ -51,7 +51,7 @@ REimagineHome is a browser app from Styldod, Inc. that returns a room photo stag
 
 The input was the file we used for [our six-tool comparison](/posts/best-ai-virtual-staging-software/): a 1,023 × 681 JPEG of a vacant living room, a public-domain (CC0) photo whose original page we did not record. It has three things staging engines usually get wrong: a strong wall color, a firebox, and a window that looks into another room rather than outside.
 
-The "Start 5 free designs" button opened the app directly, with **5/5 free designs** and no sign-in. On 9 December we uploaded the photo and typed *"Stage this empty living room."* Nothing else: no style, no reference, no mask.
+The "Start 5 free designs" button opened the app directly, with **5/5 free designs** and no sign-in. On 9 December we uploaded the photo and typed *"Stage this empty living room."* Nothing else: no style, no reference, no mask. It made three designs that day; we captured only the first, shown below, and not the other two, so we do not rate them.
 
 :::figure /assets/images/reimaginehome-review-living-test-r6.jpg
 alt: The same empty living room three times: the original; Collov AI's free render, where the interior window now shows a lawn, a house and parked cars; and REimagineHome's free design, where the window still shows the lit hallway and the fireplace is unchanged.
@@ -103,7 +103,7 @@ Design 2 tested the selling point of the chat: only the sofa changed; the rug, t
 Collov's four renders of the same kitchen photo are in [REimagineHome vs Collov AI](/posts/reimaginehome-vs-collov-ai/).
 :::
 
-Six designs on two empty rooms is a test, not a study. The free designs ran out before we could try a furnished room, an exterior or "Empty Your Space", and we did not buy a plan, so the paid tiers' high-resolution files, reference photos and batch tool are untested.
+Six captured designs on two empty rooms is a test, not a study. The 11 December free designs ran out before we could try a furnished room, an exterior or "Empty Your Space", and we did not buy a plan, so the paid tiers' high-resolution files, reference photos and batch tool are untested.
 
 ## What the free tier gives you, and where it stops
 
@@ -184,7 +184,7 @@ The terms also license Styldod to use your uploads "to train, fine-tune, and eva
 ## Pros and cons
 
 **Pros**
-- Left the walls, fixtures and appliances alone in all six designs we ran.
+- Left the walls, fixtures and appliances alone in all six designs we captured.
 - Edits one object for one credit without redrawing the rest.
 - A free test, and a Design reasoning panel that says what it will keep.
 - On Pro, about $1 for a six-photo listing, month to month.
@@ -230,7 +230,7 @@ Yes, within what your plan permits, and the disclosure is your job. In Californi
 
 ## The verdict
 
-REimagineHome is the tool we would test first on any listing where the room has to look like itself. In six designs across two rooms it moved the furniture and left the windows, fireplace, cabinets and appliances alone, and it can change one sofa without redrawing the room.
+REimagineHome is the tool we would test first on any listing where the room has to look like itself. In the six designs we captured across two rooms it moved the furniture and left the windows, fireplace, cabinets and appliances alone, and it can change one sofa without redrawing the room.
 
 If the free designs hold your hardest room the way they held ours, Pro at $36 is the plan to buy. Label every render.
 
@@ -251,7 +251,7 @@ If the free designs hold your hardest room the way they held ours, Pro at $36 is
 | California disclosure rule | [AB 723, Business and Professions Code 10140.8](https://legiscan.com/CA/text/AB723/), chaptered text, copy stored 10 Dec 2026 |
 | Trustpilot: one review, 3 stars, June 2026 | [trustpilot.com](https://www.trustpilot.com/review/www.reimaginehome.ai), copy stored 27 Oct 2026 |
 | G2: no reviews | [g2.com, REimagineHome AI reviews](https://www.g2.com/products/reimaginehome-ai/reviews), copy stored 31 Oct 2026 |
-| Living-room test: input and output sizes, timings, Design reasoning quotes, "Sign up to download" | Our test, 9 Dec 2026, no account |
+| Living-room test: input and output sizes, timings, Design reasoning quotes, "Sign up to download"; three designs, the first captured | Our test, 9 Dec 2026, no account |
 | Second living-room run, four kitchen designs and their prompts, 30 to 40 seconds a design | Our test, 11 Dec 2026, no account |
 :::
 

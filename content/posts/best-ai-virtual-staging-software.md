@@ -61,10 +61,16 @@ The last column is the monthly price divided by the allowance. Three cautions:
 - **A credit is not a photo.** HomeDesignsAI says "A photo redesign is 1 credit" but not what staging uses; Interior AI does not say how designs are counted.
 - **HomeDesignsAI's yearly price is a first-year price:** the plan "renews automatically once a year at the standard price", which is not printed.
 
-:::figure /assets/images/b8-pricing-2026-12-11.jpg
-alt: Two pricing pages captured on 11 December 2026. Collov AI with Monthly selected shows Standard $27, Advanced $59, Premium $99 and Enterprise $170 a month, each with a lower "with yearly billing" price of $19, $49, $79 and $127. REimagineHome shows Essential $19, Pro $36, Advanced $59 and Agency $119 a month for 30, 200, 400 and 900 credits.
-mobile: /assets/images/b8-pricing-r4-mobile.jpg
-**Collov's and REimagineHome's pricing pages, 11 December 2026.** On each Collov card the large figure is the monthly price and the small one the yearly-billing rate. REimagineHome bills monthly only; its Pro card prints "$0.19" a credit.
+:::figure /assets/images/best-ai-virtual-staging-software-pricing-collov-r7.jpg
+alt: Collov AI's pricing page captured on 11 December 2026 with the Monthly tab selected: Standard $27, Advanced $59, Premium $99 and Enterprise $170 a month for 60, 150, 263 and 526 photo credits, each with a smaller line "Just $19/mo", "$49/mo", "$79/mo" and "$127/mo with yearly billing".
+mobile: /assets/images/best-ai-virtual-staging-software-pricing-phone-r7.jpg
+**Collov's pricing page, Monthly tab, 11 December 2026.** The large figure is the monthly price; the small line is the yearly-billing rate. On phones the four card tops are stacked, with the feature lists left out.
+:::
+
+:::figure /assets/images/best-ai-virtual-staging-software-pricing-reimagine-r7.jpg
+alt: REimagineHome's pricing page captured on 11 December 2026, four card tops: Essential $19 a month for 30 credits at $0.63 a credit, Pro $36 for 200 credits at $0.19, Advanced $59 for 400 credits at $0.14, and Agency $119 for 900 credits at $0.13.
+mobile: /assets/images/best-ai-virtual-staging-software-pricing-reimagine-r7-mobile.jpg
+**REimagineHome's pricing page, 11 December 2026,** card tops at the page's own size. It bills monthly only.
 :::
 
 ## Features side by side
@@ -86,7 +92,7 @@ Only Collov's pricing page lists a disclosure label: Standard's "One-click virtu
 
 What each vendor lists, plus our steps on the two free tiers we used:
 
-- **REimagineHome:** you type what you want in a chat; on Pro, edits build on the last design ("Incremental editing without starting over"). No style or room-type count; Essential has "No conversational AI, references, or Real Products flow". Extras: exteriors and landscaping; no video or 3D.
+- **REimagineHome:** you type what you want in a chat; on Pro, edits build on the last design ("Incremental editing without starting over"). No style or room-type count; Essential has "No conversational AI, references, or Real Products flow". Extras: "Basic landscaping and exterior edits" from Essential; its site also lists "Day to Dusk" and "Empty Your Space" tools, without saying which plan includes them. No video or 3D.
 - **Collov AI:** pick a room type and a style; one upload returns four renders. Standard lists "Access to all room types & styles", no count; the free trial locks Kitchen. It claims a "10 second turn-around"; ours took about 30 seconds. Extras: twilight from Advanced, tours and 360° from Premium.
 - **Virtual Staging AI:** "All room types and styles for standard staging", no count; "10 seconds turnaround".
 - **HomeDesignsAI:** Expert lists "200+ styles & spaces"; the tool menu includes Virtual Staging, Declutter and Material Swap; "a real redesign in 30 seconds". Extras: video walkthroughs, 3D floor plans, a twilight sky.
@@ -284,7 +290,7 @@ By far. The National Association of Realtors' 2025 Profile of Home Staging puts 
 | Claim | Source |
 |---|---|
 | Collov plans, credits, features; regeneration; refunds | [collov.ai/pricing](https://collov.ai/pricing?via=min-soo) (cards and FAQ) and [/terms](https://collov.ai/terms) §8.1, 11 Dec 2026; monthly prices and refund FAQ from our capture, 11 Dec; [/refund](https://collov.ai/refund), copy stored 9 Dec 2026 |
-| REimagineHome credits, plan limits, free designs; refund | [reimaginehome.ai/pricing](https://www.reimaginehome.ai/pricing) and [/refund-policy](https://www.reimaginehome.ai/refund-policy), 11 Dec 2026; prices from our capture, 11 Dec |
+| REimagineHome credits, plan limits, free designs; refund; extras | [reimaginehome.ai/pricing](https://www.reimaginehome.ai/pricing) and [/refund-policy](https://www.reimaginehome.ai/refund-policy), 11 Dec 2026; prices from our capture, 11 Dec; "Day to Dusk" and "Empty Your Space" from its [home page](https://www.reimaginehome.ai/) solutions list, copy stored 11 Dec 2026 |
 | Virtual Staging AI plans, prices, terms | [virtualstagingai.app/prices](https://www.virtualstagingai.app/prices?via=min-soo), 11 Dec 2026; monthly prices from our capture, 11 Dec; terms last modified 13 Nov 2024 |
 | HomeDesignsAI plans and FAQ; staging on Expert | [homedesigns.ai](https://homedesigns.ai?fpr=minsu-0566a6), 11 Dec 2026; support reply, 10 Dec 2026 |
 | Interior AI plans, staging lines, refunds | [interiorai.com](https://interiorai.com), copy stored 10 Dec 2026 |

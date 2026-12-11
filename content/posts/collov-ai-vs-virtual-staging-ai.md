@@ -69,10 +69,10 @@ We show one output from each; the other two Virtual Staging AI outputs and three
 | Lamps the room does not have | none added | floor and table lamps added |
 | Account needed | none (home-page demo) | none |
 
-:::figure /assets/images/b1-fixed-elements-2026-12-04.jpg
-alt: The window wall in the original, Virtual Staging AI and Collov AI versions; panes, sill and radiator cover appear in all three, and Collov's shelves hold frames and vases.
+:::figure /assets/images/collov-ai-vs-virtual-staging-ai-window-closeup-2026-12-04-r7.jpg
+alt: Close-up crops of the window wall in the original, Virtual Staging AI and Collov AI versions; panes, sill and radiator cover appear in all three, and Collov's shelves hold frames and vases.
 mobile: /assets/images/b1-fixed-elements-2026-12-04-mobile.jpg
-**The window bay at 3× zoom:** original; Virtual Staging AI, which looks like the original; Collov AI, same geometry, a softer view and shelves filled with frames, vases and a plant.
+**The window bay, cropped close:** original; Virtual Staging AI, which looks like the original; Collov AI, same geometry, a softer view and shelves filled with frames, vases and a plant.
 :::
 
 **Both vary from run to run.** A second Virtual Staging AI run that day returned three new layouts, one with armchairs hard against the sill ([all three in our pricing guide](/posts/virtual-staging-ai-pricing/)); we saw no fixed element change at that size. Collov's four renders of one upload can differ more. On a different photo, an empty open-plan kitchen run on 11 December as "Living Room" (the free trial locks Kitchen in its room picker), only one of four kept the kitchen as built ([all four in our six-tool comparison](/posts/best-ai-virtual-staging-software/)); the setting explains part of that. That photo was not run on Virtual Staging AI, so this is not a like-for-like result. Check every output on both tools.
@@ -200,11 +200,11 @@ In California, **AB 723** requires a statement on or next to each altered listin
 
 **Refunds.** Collov's refund policy (effective 4 March 2026) has three cases:
 
-- **First purchase:** within seven calendar days, with 10 images or fewer used. A "generation" is "any AI-produced output", so one four-render upload may count as four. The pricing FAQ words it differently: "full refunds within 7 days if fewer than 10 photos have been uploaded".
+- **First purchase:** "within seven (7) calendar days of the original purchase date", with 10 images or fewer used (and two videos and two panoramas or fewer). A "generation" is "any AI-produced output", so one four-render upload may count as four. The pricing FAQ words it differently: "full refunds within 7 days if fewer than 10 photos have been uploaded".
 - **Upgrade:** the price difference, within three days.
-- **Renewal:** a monthly renewal can be refunded if it has not been used. An annual plan can get "the unused remaining months", "pro-rated".
+- **Renewal:** section 1.3 is headed "Subscription Renewal Refunds". Under it, a monthly renewal can be refunded if it has not been used, and an annual plan can get "the unused remaining months", "pro-rated".
 
-Virtual Staging AI's terms allow a refund within seven days of the start date, and not after ten or more uploads. Its FAQ, in our capture of 4 December, says a yearly plan means "committing to the full year". So if you may leave a yearly plan early, Collov's terms are the kinder of the two. Both renew automatically unless you cancel before the renewal date.
+Virtual Staging AI's terms allow a refund within seven days of the "Subscription start date", and not after ten or more uploads; otherwise they give no refund "for any unused time on your subscription". Its FAQ, in our capture of 4 December, says a yearly plan means "committing to the full year". So in the first year, both refund only within seven days of buying. The difference comes at renewal: Collov's policy pro-rates the unused months of a renewed annual plan, and Virtual Staging AI's terms do not. Both renew automatically unless you cancel before the renewal date.
 
 **Reviews.** Trustpilot showed Virtual Staging AI at 3.4 from 176 reviews and Collov at 2.5 from 37, both "Hasn't replied to negative reviews" (copies of 1 November and 31 October 2026). G2 listed no Virtual Staging AI reviews (copy of 7 December); Collov's G2 page did not load. Small samples, not a verdict.
 
@@ -255,7 +255,7 @@ No, on either. Collov's FAQ says "Unused uploads do not carry over to the next m
 
 ## The verdict
 
-- **Solo agent, up to 20 photos:** Virtual Staging AI **Basic** (6) or **Standard** (20) billed yearly; Collov **Standard** if you pay month to month.
+- **Solo agent, up to 20 photos:** Virtual Staging AI **Basic** (6) or **Standard** (20) billed yearly; Collov **Standard** for 7 to 20 if you pay month to month.
 - **Team or brokerage, 21 to 150 photos:** Collov **Standard** (60) or **Advanced** (150).
 - **Kitchen/bath dealer, cabinet shop, design-build firm:** Collov **Advanced**, month to month first: we have not tested material overlay.
 - **Matched angles of one room:** Collov **Advanced** (AI) or **Premium** (human-assisted); Virtual Staging AI may include it on every plan, so ask before buying.

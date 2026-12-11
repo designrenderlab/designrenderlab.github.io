@@ -37,7 +37,7 @@ Collov AI sells virtual staging from $19 a month, billed yearly. This page answe
 :::answer
 - **The $19 plan is enough for listing staging.** Standard is **$19 a month billed yearly ($228), or $27 month to month**, for 60 photo credits, every room type and style, no watermark, a commercial licence, a furniture removal tool and the one-click staging disclaimer.
 - **One credit is one uploaded photo**, returning four renders. A second style on the same photo cost nothing in our test, but Collov's page says both "Unlimited regeneration" and "10 regenerations" ([details](#what-one-credit-buys)).
-- **It stops at item-level edits, material changes, twilight and multi-angle.** Those need Advanced ($49 billed yearly, $59 month to month); Standard gets five watermarked trials of multi-angle and five of AI photo editing, the tool that covers item edits, material overlay and twilight. Video, 360° and 3D tours need Premium; the API is Enterprise only.
+- **It stops at item-level edits, material changes, twilight and multi-angle.** Those need Advanced ($49 billed yearly, $59 month to month) on the pricing page, though the terms list multi-angle under Premium ([details](#where-19-stops)); Standard gets watermarked trials of multi-angle and of AI photo editing, the tool that covers item edits, material overlay and twilight. Video, 360° and 3D tours need Premium; the API is Enterprise only.
 - **Check every render.** With the furniture detector on (the default), our kitchen came back with a new dishwasher, faucet and tile band, and a picture where the fridge's dispenser was.
 - **Switching the detector off is not enough.** In our 11 December batch, one render of four kept the kitchen as built.
 - **The refund policy will not cover that:** it excludes outputs "not identical to reference images" and ends after ten generated images.
@@ -77,20 +77,20 @@ Per credit, billed yearly: Standard **$0.32**, Advanced $0.33, Premium $0.30, En
 
 :::figure /assets/images/b3-collov-pricing-monthly-2026-12-11-r4.png
 alt: Collov AI pricing with the Monthly tab selected: Standard $27 a month for 60 photo credits, "Just $19/mo with yearly billing"; Advanced $59 for 150, "Just $49/mo"; Premium $99 for 263, "Just $79/mo"; Enterprise $170 for 526, "Just $127/mo".
-mobile: /assets/images/collov-ai-review-pricing-monthly-2026-12-11-r5-mobile.jpg
-**Monthly view, 11 December 2026.** The tops of the four cards, cut from one capture and set two by two (one per row on a phone). Under each monthly price, a line gives the yearly-billing price.
+mobile: /assets/images/collov-ai-review-pricing-monthly-phone2x-r7.jpg
+**Monthly view, 11 December 2026.** The tops of the four cards, feature lists left out: on desktop cut from one capture and set two by two; on a phone, captured at phone width and stacked one per row. Under each monthly price, a line gives the yearly-billing price.
 :::
 
 The toggle says "25% OFF". Worked out from the cards, the yearly saving is about 30% on Standard and 17% on Advanced. **To test on real work, buy one month at $27, not a year.** On 11 December a site banner also read "25% off! Unlock Black Friday! Use: BFCM26", with no end date or list of plans; we did not try the code.
 
-**Standard also gets trials of the bigger plans' tools.** The comparison grid on the pricing page gives it five watermarked tries each of multi-angle, 3D staging, AI Chat Edit and AI photo editing; two tries of AI Listing Agent; one watermarked virtual tour of six images; and one watermarked try each of 360° and 3D tour. We did not use them. **AI Listing Agent** is a Premium tool at 1 credit per generation; the pricing page names it without saying what it produces.
+**Standard also gets trials of the bigger plans' tools.** The comparison grid on the pricing page gives it five watermarked tries each of multi-angle, 3D staging, AI Chat Edit and AI photo editing; two tries of AI Listing Agent; one watermarked virtual tour of six images; and one watermarked try each of 360° and 3D tour. The terms (§8.3) are stricter: Standard gets "a limited trial of up to five (5) images total across Photo Editing, Design Agent, and Chat Editing features", so count on five tries in all for those three, not five each. We did not use them. **AI Listing Agent** is a Premium tool at 1 credit per generation; the pricing page names it without saying what it produces.
 
 **Furniture removal is on Standard.** Its card lists a "Furniture removal tool" for emptying a furnished room before staging. Advanced's photo editing goes further: "Add, edit, or remove furnitures" item by item, then further down the list "Material overlay" and "Twilight (day to dusk)". Our test rooms were already empty, so we tried neither.
 
 :::figure /assets/images/b3-collov-pricing-yearly-2026-12-11-r4.png
-alt: Collov AI pricing with the Yearly tab (25% off) selected. Standard, $19 a month for 60 photo credits, lists unlimited regeneration, no watermark, all room types and styles, a commercial photo licence, a one-click virtual staging disclaimer, a furniture removal tool, a 10-second turnaround and high-resolution downloads. Advanced, $49 for 150, adds multi-angle staging, 3D staging, AI Chat Edit and AI photo editing, whose list starts with "Add, edit, or remove furnitures" and "Enhance photo quality".
-mobile: /assets/images/collov-ai-review-pricing-yearly-2026-12-11-r5-mobile.jpg
-**Yearly view, 11 December 2026: the Standard and Advanced cards.** Standard's full list, and the first two items of Advanced's photo-editing list. The capture ends there; "Material overlay" and "Twilight (day to dusk)" are quoted from the page's text. [Open the live pricing page ↗](https://collov.ai/pricing?via=min-soo)
+alt: Collov AI pricing with the Yearly tab (25% off) selected. Standard, $19 a month for 60 photo credits, lists unlimited regeneration, no watermark, all room types and styles, a commercial photo licence, a one-click virtual staging disclaimer, a furniture removal tool, a 10-second turnaround and high-resolution downloads. Advanced, $49 for 150, adds multi-angle staging, 3D staging, AI Chat Edit and AI photo editing, whose list starts with "Add, edit, or remove furnitures" and "Enhance photo quality". On phones, the four card tops are stacked instead: $19, $49, $79 and $127 a month, billed as $228, $588, $948 and $1,524 yearly.
+mobile: /assets/images/collov-ai-review-pricing-yearly-phone2x-r7.jpg
+**Yearly view, 11 December 2026.** On desktop, the Standard and Advanced cards: Standard's full list, and the first two items of Advanced's photo-editing list; the capture ends there, and "Material overlay" and "Twilight (day to dusk)" are quoted from the page's text. On a phone, the four card tops stacked, each with its "Billed as" line below a dashed cut; feature lists left out. [Open the live pricing page ↗](https://collov.ai/pricing?via=min-soo)
 :::
 
 ## What one credit buys
@@ -224,7 +224,7 @@ To price your own month on Collov and Virtual Staging AI side by side, use [our 
 | What you need | Cheapest plan (yearly / monthly) | Credits per use |
 |---|---|---|
 | Single-item edits, material overlay, twilight, seasons, rain, pool, lawn | Advanced · $49 / $59 | 1 per generation |
-| AI multi-angle | Advanced · $49 / $59 | 3 per image on the pricing page; 20 in the terms |
+| AI multi-angle | Advanced · $49 / $59 (terms: Premium) | 3 per image on the pricing page; 20 in the terms |
 | AI Listing Agent | Premium · $79 / $99 | 1 per generation |
 | Listing video (virtual tour) | Premium · $79 / $99 | 5 per image, max 20 images (up to 100) on the page; 40 per video in the terms |
 | 360° panorama, 3D tour | Premium · $79 / $99 | 20 per generation |
@@ -232,7 +232,7 @@ To price your own month on Collov and Virtual Staging AI side by side, use [our 
 | API access | Enterprise · $127 / $170 | none listed |
 | Photos beyond the plan | Enterprise · $127 / $170 | add-on, $0.24 per photo yearly, $0.32 monthly |
 
-**Multi-angle is two products, and its price is listed two ways.** The pricing grid puts AI multi-angle at 3 credits an image, so 9 for three angles. Terms §8.2 say "Multi-Angle Staging: 20 credits per image, with a minimum requirement of three (3) images per request", without saying whether that means the AI tool or the human service; at that rate three AI angles would cost 60 credits. The interface should control, as [above](#what-one-credit-buys), but ask support before relying on it. The human-assisted service is listed as "Starting from" "20 photo credits / image", needs at least three images and arrives by email "within 3 business days". A three-angle set therefore costs at least 60 credits.
+**Multi-angle is two products, and its price is listed two ways.** The pricing grid puts AI multi-angle at 3 credits an image, so 9 for three angles. Terms §8.2 say "Multi-Angle Staging: 20 credits per image, with a minimum requirement of three (3) images per request", without saying whether that means the AI tool or the human service; at that rate three AI angles would cost 60 credits. The interface should control credit counts, as [above](#what-one-credit-buys), but that clause does not cover which plan gets a feature, and §8.3 lists "Multi-Angle Staging" under "Premium Plan (and above)", not Advanced. **Ask Collov support before upgrading to Advanced for multi-angle.** The human-assisted service is listed as "Starting from" "20 photo credits / image", needs at least three images and arrives by email "within 3 business days". A three-angle set therefore costs at least 60 credits.
 
 **Video is counted two ways.** The pricing grid says "5 Credits / Image (20 images max)", so a 20-image video could cost 100 credits, more than Standard's whole month; the terms say "40 credits per generated video". Ask support which applies before upgrading for video. **There is no extra-photo pack below Enterprise:** the FAQ says "You can temporarily upgrade your plan for that month and downgrade it afterward."
 
@@ -324,7 +324,7 @@ Vendor pages read on 11 December 2026 unless a date is given. Four Collov pages 
 |---|---|
 | Yearly prices, credits, features, credit costs, trials, add-on, FAQ | [collov.ai/pricing](https://collov.ai/pricing?via=min-soo) |
 | Monthly prices, monthly add-on price, BFCM26 banner | Our capture of the pricing page, 11 Dec 2026 |
-| Credit rules, no rollover, auto-renewal, §4, §5, §10 | [collov.ai/terms](https://collov.ai/terms) ("Last Updated: Apr 13") |
+| Credit rules, feature access (§8.3), no rollover, auto-renewal, §4, §5, §10 | [collov.ai/terms](https://collov.ai/terms) ("Last Updated: Apr 13") |
 | Refund limits and exclusions | [collov.ai/refund](https://collov.ai/refund), effective 4 March 2026; copy dated 9 Dec 2026 |
 | FAQ refund answer | Our capture, 7 Dec 2026 |
 | Cancelling | [collov.ai/cancellation-policy](https://collov.ai/cancellation-policy), copy dated 11 Nov 2026 |
