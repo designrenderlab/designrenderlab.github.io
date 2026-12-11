@@ -183,7 +183,7 @@ The full kitchen test, with close-ups of the fixtures, is in [REimagineHome vs C
 
 ## The six tools, one by one
 
-### REimagineHome: best at keeping the room
+### REimagineHome: kept the room in every design we captured
 
 **$19, $36, $59 or $119 a month** for 30, 200, 400 or 900 credits, billed monthly only; one design is one credit, two with shoppable products. Pro adds the chat editor, reference photos and "Listing Batch Processing". The page title still says "$14–$99/mo"; we use the cards. Refunds: within 7 days, fewer than 10 credits used, subscription cancelled. More in the [REimagineHome review](/posts/reimaginehome-review/).
 
@@ -234,7 +234,7 @@ The [interiorai.com](https://interiorai.com) page contradicts itself: only the P
 [Apply Coins](https://www.applydesign.io/pricing) cost **$10 each for up to 9, $8 for 10–19, $7 for 20+**. One-click staging is 1.5 coins a 2D image (2.5 for 360°), with "On-the-spot revisions"; the do-it-yourself editor is 1 coin. Both say "First image is free"; we have not used it.
 
 - **Pros:** no subscription to cancel; a free first image.
-- **Cons:** the most expensive per image here; output unverified here.
+- **Cons:** the most expensive per image of the six (BoxBrownie and Styldod, below, cost more); output unverified here.
 
 ### Three more, priced but not rated
 
@@ -246,9 +246,9 @@ These appear on other ranking pages. Prices read on 11 December; not tested.
 
 ## The verdict: which one to buy
 
-**REimagineHome comes first because it kept the room in every design we captured**: two of the living room and four of the kitchen. The living-room test favored it a little, since Collov's removal switch was on; but on the kitchen, with the switch off, three of Collov's four renders still changed something built in. A render that changes the view or the fixtures is a liability on a listing, whatever it costs. Start with the five free designs; buy **Pro at $36 a month** only if your hardest room comes back intact.
+**REimagineHome comes first because it kept the room in all six designs we captured**: two of the living room and four of the kitchen. The living-room test favored it a little, since Collov's removal switch was on; but on the kitchen, with the switch off, three of Collov's four renders still changed something built in. A render that changes the view or the fixtures is a liability on a listing, whatever it costs. Start with the five free designs; buy **Pro at $36 a month** only if your hardest room comes back intact.
 
-**Collov AI is second, for volume.** At $0.45 an upload of four renders, about 11 cents a render, with free re-runs by its FAQ, and the only pricing page here that lists a disclosure label. Buy Standard billed monthly **if someone checks every render** against the original, and switch to yearly billing only after a month proves you will use it.
+**Collov AI is second, for volume.** It costs $0.45 an upload of four renders, about 11 cents a render; its FAQ makes re-runs free, and its pricing page is the only one here that lists a disclosure label. Buy Standard billed monthly **if someone checks every render** against the original, and switch to yearly billing only after a month proves you will use it.
 
 **The other four** are a matter of fit, not test results: **Virtual Staging AI** for unlimited re-renders of a few photos (pay one month first: $25 for six); **HomeDesignsAI** for design-build firms that want video and 3D on one login; **Interior AI** for redesign more than staging; **Apply Design** for a few photos a month with no subscription.
 

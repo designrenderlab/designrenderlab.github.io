@@ -28,7 +28,7 @@ price_high: 127
 
 *All prices in USD, excluding tax, checked on 11 December 2026. [Sources and dates](#sources) are at the end.*
 
-**Affiliate disclosure:** Collov links on this page are affiliate links. If you buy through them we may earn a commission at no extra cost to you: 20% of the "original price" for up to 12 months, at least about $46 on a $228 Standard year (the page does not define "original price"). The rate is the same on every plan, and the plan this review recommends is the cheapest one.
+**Affiliate disclosure:** Collov links on this page are affiliate links. If you buy through them we may earn a commission at no extra cost to you: 20% of the "original price" for up to 12 months, at least about $46 on a $228 Standard year (the page does not define "original price"). The page gives one rate for every customer, not a rate per plan, and the plan this review recommends is the cheapest one.
 
 Collov AI sells virtual staging from $19 a month, billed yearly. This page answers two questions: **which jobs finish on that plan, and what does the tool change in a room you did not ask it to change?** We read Collov's prices, credit rules and refund clauses, then ran a real built-in kitchen through the free tier.
 
@@ -101,7 +101,7 @@ Collov's terms state the rule two ways:
 
 > "Virtual Staging: 1 credit per successfully generated 4 images." — Terms of Service, §8.2
 
-Section 8 says the product interface controls if the two conflict. §8.1 adds that "Regeneration of the same image does not deduct additional credits unless otherwise specified in the product interface".
+Where the terms and the product interface conflict over credit deduction, §8.2 says the interface controls. §8.1 adds that "Regeneration of the same image does not deduct additional credits unless otherwise specified in the product interface".
 
 Re-runs are where the pricing page contradicts itself. The Standard card says "Unlimited regeneration", and the FAQ answer promising "unlimited versions (4 renders per version)" per photo sits under the question "What does 10 regenerations mean?". Until Collov settles it, assume re-runs may stop at ten per photo.
 
@@ -112,7 +112,7 @@ Our credit counter matched §8.1: the second style cost nothing. The trial showe
 - after a second style on the same photo: still 3
 - after a second upload: 2
 
-So 60 credits is up to 240 renders, **about $0.08 a render**. Credits "do not roll over between billing cycles" (§8.1).
+So 60 credits is at least 240 renders, since re-runs are free: **about $0.08 a render** or less. Credits "do not roll over between billing cycles" (§8.1).
 
 ## Our test: one real kitchen
 
@@ -224,7 +224,7 @@ To price your own month on Collov and Virtual Staging AI side by side, use [our 
 | What you need | Cheapest plan (yearly / monthly) | Credits per use |
 |---|---|---|
 | Single-item edits, material overlay, twilight, seasons, rain, pool, lawn | Advanced · $49 / $59 | 1 per generation |
-| AI multi-angle | Advanced · $49 / $59 | 3 per image |
+| AI multi-angle | Advanced · $49 / $59 | 3 per image on the pricing page; 20 in the terms |
 | AI Listing Agent | Premium · $79 / $99 | 1 per generation |
 | Listing video (virtual tour) | Premium · $79 / $99 | 5 per image, max 20 images (up to 100) on the page; 40 per video in the terms |
 | 360° panorama, 3D tour | Premium · $79 / $99 | 20 per generation |
@@ -232,7 +232,7 @@ To price your own month on Collov and Virtual Staging AI side by side, use [our 
 | API access | Enterprise · $127 / $170 | none listed |
 | Photos beyond the plan | Enterprise · $127 / $170 | add-on, $0.24 per photo yearly, $0.32 monthly |
 
-**Multi-angle is two products.** AI multi-angle is automatic: 3 credits an image, so 9 for three angles. The human-assisted service is listed as "Starting from" "20 photo credits / image", needs at least three images and arrives by email "within 3 business days". A three-angle set therefore costs at least 60 credits.
+**Multi-angle is two products, and its price is listed two ways.** The pricing grid puts AI multi-angle at 3 credits an image, so 9 for three angles. Terms §8.2 say "Multi-Angle Staging: 20 credits per image, with a minimum requirement of three (3) images per request", without saying whether that means the AI tool or the human service; at that rate three AI angles would cost 60 credits. The interface should control, as [above](#what-one-credit-buys), but ask support before relying on it. The human-assisted service is listed as "Starting from" "20 photo credits / image", needs at least three images and arrives by email "within 3 business days". A three-angle set therefore costs at least 60 credits.
 
 **Video is counted two ways.** The pricing grid says "5 Credits / Image (20 images max)", so a 20-image video could cost 100 credits, more than Standard's whole month; the terms say "40 credits per generated video". Ask support which applies before upgrading for video. **There is no extra-photo pack below Enterprise:** the FAQ says "You can temporarily upgrade your plan for that month and downgrade it afterward."
 

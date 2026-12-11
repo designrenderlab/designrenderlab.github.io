@@ -12,7 +12,7 @@ tags: [coohom vs foyr neo, coohom pricing, foyr neo pricing, interior design sof
 thumb: b7-thumb.jpg
 thumb_alt: "A design studio desk with two monitors: one showing an empty 3D room, the other a line-drawn floor plan, with a rolled plan on the desk."
 thumb_caption: "Illustration, not a screenshot from either tool: the two things a design-build firm buys at once, a picture for the client and a drawing for the crew."
-excerpt: "Coohom sells drawing downloads per seat; Foyr Neo sells five users on one plan. For five people billed yearly: $3,495 against $1,236. We ran Foyr's trial; Coohom is compared from its own pages."
+excerpt: "For five people billed yearly, Coohom Elite costs $3,495 and Foyr Neo Premium $1,236. We ran Foyr's trial; Coohom is compared from its own pages."
 jump_pricing: five-seats-priced-four-ways
 end_kicker: Before you buy seats
 end_title: "Price the seat, then the drawing"
@@ -190,9 +190,10 @@ So **the trial is the purchase decision**.
 
 - Coohom's user agreement (updated 2025-04-07) grants a "personal, royalty-free, non-assignable and non-exclusive license to use Coohom Platform" (§12.1).
 - Its §12.2 places intellectual property in platform content, including "projects, images, files", with Coohom Group "or other right holders", and bars commercial use without written agreement. Separate IP Terms, which we have not read, form part of the agreement (§12.3).
+- Coohom's End User License Agreement (updated 2026-06-16, read 11 Dec 2026) goes further: "You can only use Coohom tool service for non-commercial purposes" (§4.2). The clause does not mention paid plans or renders, so ask Coohom how it applies to a Pro or Elite seat used for client work.
 - Foyr's terms keep the IP "related to the Services and Website" with Foyr (§7).
 
-Ask both in writing before the first client deliverable. Coohom's §6.1 also rules out a shared login: an account "can only be used by you" and "is prohibited from being transferred, traded, donated, rented or borrowed".
+Ask both in writing before you buy seats or send the first client deliverable. Coohom's §6.1 also rules out a shared login: an account "can only be used by you" and "is prohibited from being transferred, traded, donated, rented or borrowed".
 
 ## Support, training and what users say
 
@@ -219,7 +220,7 @@ On Capterra, both list email, chat and a "24/7 (Live rep)" channel, plus live on
 - Pro: downloadable construction drawings and CAD export (Elite and up).
 - Pro: a free plan with no card, and higher Capterra ratings.
 - Con: per-seat pricing; five Elite seats cost nearly three times Foyr Premium.
-- Con: terms that do not address client use of renders.
+- Con: its end-user licence limits the tool to non-commercial use, and does not say how that applies to paid seats.
 
 **Foyr Neo**
 - Pro: five users on Premium for $103 a month billed yearly.
@@ -278,7 +279,7 @@ Only in narrow cases: Coohom for a proven "major failure", Foyr where the law re
 
 ### Can I use the renders for paying clients?
 
-Neither vendor's terms grant a render licence in so many words, so ask both in writing (see "Trials, refunds and licences"). Altered listing photos also need a label; see [our guide to California AB 723](/posts/virtual-staging-disclosure-ab-723/).
+Neither vendor's terms grant a render licence in so many words, and Coohom's end-user licence speaks of non-commercial use only. Get written permission from both before buying seats (see "Trials, refunds and licences"). Altered listing photos also need a label; see [our guide to California AB 723](/posts/virtual-staging-disclosure-ab-723/).
 :::
 
 ## The verdict
@@ -291,12 +292,13 @@ Neither sells what the firm needs most: **a checked drawing**. That stays with t
 
 ## Sources
 
-:::details Show the 11 sources and the dates we read them
+:::details Show the 12 sources and the dates we read them
 | Claim | Source |
 |---|---|
 | Coohom plans, prices, AI credits, feature table, drawing and BOM download, support, FAQ, app and tutorial links | [coohom.com/pricing](https://www.coohom.com/pricing?hl=en), read 11 Dec 2026 (US connection), and our capture from Korea the same day |
 | Coohom no-refund policy | [helpcenter/no-refund-policy](https://www.coohom.com/helpcenter/no-refund-policy), updated 2025-04-23 |
 | Coohom account use, licence and IP | [helpcenter/user-agreement](https://www.coohom.com/helpcenter/user-agreement) §6.1, §12.1–12.3, updated 2025-04-07 |
+| Coohom non-commercial use clause | [Coohom End User License Agreement](https://www.coohom.com/helpcenter/3FO4K4WK2FRQ.md) §4.2, updated 2026-06-16, read 11 Dec 2026 |
 | Foyr cards, credits, users, features, onboarding, trial FAQ | [foyr.com/pricing](https://foyr.com/pricing/) and [marketing.foyr.com/pricing](https://marketing.foyr.com/pricing), read 11 Dec 2026 |
 | Foyr Neo catalogue size | [foyr.com/neo-interior-design-software](https://foyr.com/neo-interior-design-software/), read 11 Dec 2026 |
 | Foyr refunds, cancellation, IP | [foyr.com/terms-conditions](https://foyr.com/terms-conditions/) §7, §10 |

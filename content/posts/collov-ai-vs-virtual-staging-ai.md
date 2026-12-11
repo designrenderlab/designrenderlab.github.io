@@ -14,7 +14,7 @@ thumb_caption: "One empty room, the same 1,200-pixel file, both free plans, 4 De
 excerpt: "Both stage an empty room in seconds for under $20 a month billed yearly. We sent one photo through both free plans: three outputs against four, no download against a watermarked JPG, and a window wall that one left alone and the other dressed with props."
 end_kicker: Before you buy
 end_title: Run the one-room test first
-end_body: "Put one room with a window in frame through both free plans, if you can: Virtual Staging AI's guest library had no upload control when we went back on 9 December 2026. Compare the window, sill and doors with the original at full size. Read the refund rules under Paperwork before you pay for a year."
+end_body: "Put one room with a window in frame through both free plans, if you can: Virtual Staging AI's guest library had no upload control when we went back on 9 December 2026; on 11 December Collov asked us to sign in, and the new free account allowed one upload. Compare the window, sill and doors with the original at full size. Read the refund rules under Paperwork before you pay for a year."
 end_cta1_label: Collov AI pricing →
 end_cta1_url: https://collov.ai/pricing?via=min-soo
 end_cta2_label: Virtual Staging AI pricing →
@@ -54,7 +54,7 @@ alt: An empty living room with a parquet floor and a wide three-pane window, wit
 :::figure /assets/images/collov-ai-vs-virtual-staging-ai-same-room-2026-12-04-r5.jpg
 alt: The same room staged twice: left, a white sofa, ottoman and wall TV under a large watermark; right, a grey sofa, two cream armchairs, a wood console and lamps.
 mobile: /assets/images/collov-ai-vs-virtual-staging-ai-same-room-2026-12-04-r5-mobile.jpg
-**Same photo, room type and style.** Left: Virtual Staging AI, a screen capture (its demo had no download). Right: Collov's downloaded JPG.
+**Same photo, room type and style.** Virtual Staging AI (left; top on phones) is a screen capture, as its demo had no download. Collov (right; bottom on phones) is its downloaded JPG.
 :::
 
 We show one output from each; the other two Virtual Staging AI outputs and three Collov renders were not captured, so we do not rate them. Measured on 4 December 2026:
@@ -75,7 +75,7 @@ mobile: /assets/images/b1-fixed-elements-2026-12-04-mobile.jpg
 **The window bay at 3× zoom:** original; Virtual Staging AI, which looks like the original; Collov AI, same geometry, a softer view and shelves filled with frames, vases and a plant.
 :::
 
-**Both vary from run to run.** A second Virtual Staging AI run that day returned three new layouts, one with armchairs hard against the sill ([all three in our pricing guide](/posts/virtual-staging-ai-pricing/)); we saw no fixed element change at that size. Collov's four renders of one upload can differ more. On a different photo, an empty open-plan kitchen run on 11 December, only one of four kept the kitchen as built ([all four in our six-tool comparison](/posts/best-ai-virtual-staging-software/)). That photo was not run on Virtual Staging AI, so this is not a like-for-like result. Check every output on both tools.
+**Both vary from run to run.** A second Virtual Staging AI run that day returned three new layouts, one with armchairs hard against the sill ([all three in our pricing guide](/posts/virtual-staging-ai-pricing/)); we saw no fixed element change at that size. Collov's four renders of one upload can differ more. On a different photo, an empty open-plan kitchen run on 11 December as "Living Room" (the free trial locks Kitchen in its room picker), only one of four kept the kitchen as built ([all four in our six-tool comparison](/posts/best-ai-virtual-staging-software/)); the setting explains part of that. That photo was not run on Virtual Staging AI, so this is not a like-for-like result. Check every output on both tools.
 
 **Collov's default would have removed the radiator cover.** Its upload step shaded the cover and shelves, asked "Furnitures detected! Do you want to empty your room?", and had **Remove all items** switched on.
 
@@ -93,8 +93,8 @@ size: medium
 | | **Virtual Staging AI** | **Collov AI** |
 |---|---|---|
 | Operated by | Zillow, Inc., named in its terms | Collov, Inc.; terms under California law |
-| Re-renders of one photo | "Unlimited renders and downloads" | pricing page: unlimited; terms: 1 credit per 4 images |
-| Free trial | 3 watermarked outputs, no download (4 Dec) | watermarked JPGs, no card (4 Dec) |
+| Re-renders of one photo | "Unlimited renders and downloads" | pricing page: unlimited; terms: regeneration "does not deduct additional credits"; 1 credit per 4-image generation |
+| Free trial | 3 watermarked outputs, no download (4 Dec) | watermarked JPGs, no card (4 Dec); on 11 Dec it asked us to sign in, and the new free account allowed one upload |
 | Finish editing | "Free image editing trial"; scope not stated | material overlay from Advanced |
 | Multi-angle | not on its plan pages; see [Multi-angle](#multi-angle) | AI from Advanced; human-assisted from Premium |
 | Furniture removal | every plan | from Standard |
@@ -213,9 +213,9 @@ Virtual Staging AI's terms allow a refund within seven days of the start date, a
 **Collov AI**
 - Pro: $0.32 a photo on Standard, billed yearly.
 - Pro: four renders per generation; material overlay from Advanced.
-- Pro: a downloadable free trial and one-click disclaimer.
+- Pro: a downloadable free trial (a free account was needed on 11 December) and a one-click disclaimer.
 - Con: dressed the window wall with props and lamps in our test.
-- Con: its pricing page and terms disagree on what a credit buys.
+- Con: its terms and pricing page count credits differently.
 
 **Virtual Staging AI**
 - Pro: the more faithful window in our test.
@@ -267,7 +267,7 @@ The render sells; the tape measure decides.
 ## Sources
 
 :::details Every source and the date we read it
-- Collov: [pricing](https://collov.ai/pricing?via=min-soo) and [multi-angle](https://collov.ai/multi-angle-staging/) pages, read 11 Dec 2026; Monthly tab, add-on prices and FAQ answers from our capture that day; [terms](https://collov.ai/terms), copy of 6 Dec; [refund policy](https://collov.ai/refund), effective 4 Mar 2026, read 11 Dec.
+- Collov: [pricing](https://collov.ai/pricing?via=min-soo) and [multi-angle](https://collov.ai/multi-angle-staging/) pages, read 11 Dec 2026; Monthly tab, add-on prices and FAQ answers from our capture that day; [terms](https://collov.ai/terms), read 11 Dec 2026 (page marked "Last Updated: Apr 13", no year); free-account sign-in and one-upload allowance from our run of 11 Dec, described in our [Collov AI review](/posts/collov-ai-review/); [refund policy](https://collov.ai/refund), effective 4 Mar 2026, read 11 Dec.
 - Virtual Staging AI: [prices](https://www.virtualstagingai.app/prices?via=min-soo), [terms of service](https://www.virtualstagingai.app/terms-of-service/), read 11 Dec 2026, Monthly tab from our capture that day; [API docs](https://docs.virtualstagingai.app/v2-api/endpoints), copy of 20 Nov 2026; [day-to-dusk page](https://www.virtualstagingai.app/day-to-dusk), our capture of 11 Dec; [home page](https://www.virtualstagingai.app/?via=min-soo), read 11 Dec 2026; [FAQ](https://www.virtualstagingai.app/faq), our captures of 4 Dec, shown in our [pricing guide](/posts/virtual-staging-ai-pricing/); guest library on 9 Dec, captured in our [six-tool comparison](/posts/best-ai-virtual-staging-software/).
 - Reviews: Trustpilot for [Virtual Staging AI](https://www.trustpilot.com/review/virtualstagingai.app) and [Collov AI](https://www.trustpilot.com/review/collov.ai), copies of 1 Nov and 31 Oct 2026; [G2](https://www.g2.com/products/virtual-staging-ai-virtualstagingai/reviews), copy of 7 Dec.
 - Practitioner comparison: [We Get Around Network forum](https://www.wegetaroundnetwork.com/topic/21311/virtual-staging-comparo-virtual-staging-ai-vs-collovai/), posted 6 Nov 2025, read 11 Dec 2026 from an undated copy.
