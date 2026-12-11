@@ -5,7 +5,7 @@ slug: reimaginehome-vs-collov-ai
 meta_description: "One kitchen photo, both free tiers. Collov turned the fridge dispenser into a picture; REimagineHome kept it in four designs out of four. Prices 11 Dec."
 publish_date: 2026-12-14
 publish_at: "2026-12-14T07:30:00+09:00"
-last_checked: 2026-12-11
+last_checked: 2026-12-14
 prices_checked: 2026-12-11
 prices_checked_label: "11 December 2026"
 category: Comparisons
@@ -38,7 +38,7 @@ So we gave both tools the same empty condo kitchen and asked each for the same t
 - **For volume on simple rooms, Collov.** Standard is **$27 a month for 60 uploads**, or **$19 a month billed yearly ($228 up front)**, and every upload returns **four renders** with free re-styling. REimagineHome Pro is **$36 a month for 200 credits**, and **one credit buys one design**.
 - **Skip REimagineHome Essential ($19).** Its own pricing card calls it "legacy tools" and lists no conversational editing, no reference photos and no high-resolution output, so the free test does not show you what $19 buys.
 - **REimagineHome edits one thing at a time.** "Replace the sofa with a smaller dark green loveseat" changed the sofa and left the rest of the room alone, for one credit. On Collov's pricing page, AI Chat Edit starts on Advanced at **$59 a month** ($49 yearly).
-- **Free tiers:** five designs on REimagineHome with no account, but a free account is needed to download. Five uploads on Collov with no account, downloadable, watermarked, with **Kitchen locked** as a room type.
+- **Free tiers:** five designs on REimagineHome with no account, but a free account is needed to download. Five uploads on Collov, which ran with no account on 7 December, downloadable and watermarked, with **Kitchen locked** as a room type.
 - **Refunds are near-identical:** seven days, and fewer than ten photos uploaded (Collov) or ten credits used (REimagineHome).
 :::
 
@@ -179,7 +179,7 @@ What the cheap plans leave out is different too. Collov Standard has no chat edi
 | | Collov AI | REimagineHome |
 |---|---|---|
 | Free allowance | 5 uploads (up to 20 renders) | 5 designs |
-| Account or card to try | neither | neither |
+| Account or card to try | neither on 7 December; see below | neither |
 | Download a free result | yes, watermarked JPG | needs a free account; watermarked |
 | Room types in the free tier | Living Room, Bedroom, Dining Room, Home Office; **Kitchen and Bathroom locked** | anything you can describe |
 | Styles in the free tier | Modern, Scandinavian | anything you can describe |
@@ -193,7 +193,7 @@ Ten REimagineHome credits is ten designs, which is an afternoon's work. So use t
 - **REimagineHome's downloaded file.** Downloading needs an account and we did not create one, so the REimagineHome images on this page are captures from its viewer, not the delivered file. On 9 December the downloaded design was a 1,537 × 1,023 PNG from a 1,023 × 681 input; we did not re-check that on 11 December.
 - **Collov's kitchen room type.** It is locked in the trial, so we do not know whether choosing Kitchen on a paid plan keeps the appliances better than Living Room did.
 - **Paid-plan behaviour.** REimagineHome says its free designs use the "same AI, same quality as paid plans", and the pricing card says Essential uses legacy tools. We tested neither paid plan.
-- **Same day, same input.** The Collov kitchen test was on 7 December with the 1,024-pixel original; REimagineHome's on 11 December with a 790-pixel copy. Both vendors update their models without notice.
+- **Same day, same input.** The Collov kitchen test was on 7 December with the 1,024-pixel original; REimagineHome's on 11 December with a 790-pixel copy. On 11 December we uploaded that same 790-pixel copy to Collov's trial to close the gap, but at the Generate step it sent us to a sign-in page. We had already spent most of that browser's five free uploads on 7 and 9 December, which is the likely reason, but we did not open an account to find out. Both vendors update their models without notice.
 - **One kitchen.** Four REimagineHome designs and two Collov runs of one photo are a test, not a study. Run your own hardest room before you pay.
 
 ## Which one to buy
@@ -218,7 +218,7 @@ Per photo they are close, about $2 to $3 for a six-photo listing on either tool'
 
 ### Do I need a credit card to try either one?
 
-No. Both free tiers worked with no card and no account on the days we tested: five uploads on Collov and five designs on REimagineHome. REimagineHome asks for a free account before you can download a design.
+No card for either. REimagineHome gives five designs with no account, but asks for a free account before you download one. Collov's five uploads ran with no account on 7 December; a later attempt from the same browser, after most of those uploads were spent, asked us to sign in first.
 
 ### Can I edit one piece of furniture without redoing the whole room?
 
