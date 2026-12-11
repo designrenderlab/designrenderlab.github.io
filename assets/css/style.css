@@ -1288,6 +1288,12 @@ h4 {
   font-size: 15.5px;
 }
 
+/* An italic note straight after the opening note (the affiliate line) matches it. */
+.article-body > p:first-child + p:has(> em:only-child) {
+  color: var(--muted);
+  font-size: 15.5px;
+}
+
 .article-body h2 {
   font-size: clamp(26px, 2.7vw, 33px);
   line-height: 1.15;
