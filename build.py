@@ -92,7 +92,8 @@ NAV = [
 UPCOMING = [
     ("REimagineHome vs Collov AI: one kitchen, two free tiers", "The same kitchen photo through both free plans, and what each one redrew.", "14 December", "reimaginehome-vs-collov-ai"),
     ("HomeDesignsAI pricing: which plan includes virtual staging", "The plan cards, the FAQ and the support team's written answer, side by side.", "18 December", "homedesignsai-pricing"),
-    ("Virtual staging for new construction and spec homes", "What a builder should check before an AI-staged photo of a new home goes out.", "after 18 December", ""),
+    ("Foyr Neo review: the free trial, three 4K renders and a measured drawing", "What the 14-day trial renders and exports, and how many 4K renders each plan really buys.", "21 December", "foyr-neo-review"),
+    ("Virtual staging for new construction and spec homes", "What a builder should check before an AI-staged photo of a new home goes out.", "after 21 December", ""),
 ]
 
 # Posts go live at 07:30 in Seoul on their publish_date unless the front matter
