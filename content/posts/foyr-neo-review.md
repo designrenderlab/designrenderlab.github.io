@@ -72,7 +72,7 @@ We ran four things on it:
 :::figure /assets/images/b7-foyr-ai-options-2026-12-11-r2.jpg
 alt: Foyr Neo's AI chat with our prompt and two furnished options of the same living room. Both keep the orange wall, the window into the hallway and the brick fireplace, and add an oatmeal sofa, a light rug and a floor lamp. Both carry Foyr Neo watermarks.
 mobile: /assets/images/b7-foyr-ai-options-2026-12-11-mobile.jpg
-**Two AI options from one photo**, 11 December 2026, uncropped in Foyr's chat window. Both carry Foyr's watermark.
+**Two AI options from one photo** in Foyr's chat, 11 December 2026. Both carry Foyr's watermark.
 :::
 
 Foyr's own reply named the limit: "These are visual scale studies, so the proposed dimensions should be checked in the 3D editor before presenting them as exact." Treat the AI tool as a mood board, not a plan.
