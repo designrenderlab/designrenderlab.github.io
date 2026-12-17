@@ -3,8 +3,8 @@ title: "HomeDesignsAI Pricing (December 2026): Which Plan Actually Includes Virt
 seo_title: "HomeDesignsAI Pricing: Which Plan Includes Virtual Staging?"
 slug: homedesignsai-pricing
 meta_description: "HomeDesignsAI pricing read 13 Dec 2026: $22, $29 or $37 a month, $9 to $14 billed yearly in year one, and why staging points to Expert, not Pro."
-publish_date: 2026-12-16
-publish_at: "2026-12-16T07:30:00+09:00"
+publish_date: 2026-12-18
+publish_at: "2026-12-18T07:30:00+09:00"
 last_checked: 2026-12-13
 prices_checked: 2026-12-13
 prices_checked_label: "13 December 2026"
