@@ -91,8 +91,8 @@ NAV = [
 # it goes live. The home page shows the first two entries still to come.
 UPCOMING = [
     ("REimagineHome vs Collov AI: one kitchen, two free tiers", "The same kitchen photo through both free plans, and what each one redrew.", "14 December", "reimaginehome-vs-collov-ai"),
-    ("HomeDesignsAI pricing: which plan includes virtual staging", "The plan cards, the FAQ and the support team's written answer, side by side.", "16 December", ""),
-    ("Virtual staging for new construction and spec homes", "What a builder should check before an AI-staged photo of a new home goes out.", "18 December", ""),
+    ("HomeDesignsAI pricing: which plan includes virtual staging", "The plan cards, the FAQ and the support team's written answer, side by side.", "18 December", "homedesignsai-pricing"),
+    ("Virtual staging for new construction and spec homes", "What a builder should check before an AI-staged photo of a new home goes out.", "after 18 December", ""),
 ]
 
 # Posts go live at 07:30 in Seoul on their publish_date unless the front matter
