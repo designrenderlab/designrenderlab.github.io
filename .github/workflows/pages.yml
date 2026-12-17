@@ -17,9 +17,13 @@ on:
   # Posts go live at 07:30 in Seoul on Monday, Wednesday and Friday. That is
   # 22:30 UTC on Sunday, Tuesday and Thursday. build.py leaves a post out until
   # its publish time, so this run is what adds it to the site. GitHub can start
-  # a scheduled run some minutes late, never early.
+  # a scheduled run some minutes late, never early, and sometimes skips one
+  # (14 Dec 2026 never started). The 22:45 and 23:15 runs (07:45 and 08:15 in
+  # Seoul) are backups; rebuilding an already-live post changes nothing.
   schedule:
     - cron: "30 22 * * 0,2,4"
+    - cron: "45 22 * * 0,2,4"
+    - cron: "15 23 * * 0,2,4"
 
 permissions:
   contents: read

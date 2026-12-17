@@ -221,7 +221,7 @@ The full kitchen test, with close-ups of the fixtures, is in [REimagineHome vs C
 
 ### HomeDesignsAI (not tested)
 
-**$22, $29 or $37 a month** billed monthly, or $9, $11 or $14 a month billed yearly for the first year, for 100, 1,000 or 2,000 credits. All three cards list "Stage empty rooms in one click", but the FAQ says Expert adds "video, virtual staging and 3D", and support wrote to us on 10 December 2026: *"virtual staging is an Expert feature."*
+**$22, $29 or $37 a month** billed monthly, or $9, $11 or $14 a month billed yearly for the first year, for 100, 1,000 or 2,000 credits. The Pro and Expert cards tick "Stage empty rooms in one click" (Standard strikes it through), but the FAQ says Expert adds "video, virtual staging and 3D", and support wrote to us on 10 December 2026: *"virtual staging is an Expert feature."*
 
 - **Pros:** redesign, staging, video and 3D on one login.
 - **Cons:** staging needs the top plan; renewal price not printed; output unverified here.
