@@ -2,7 +2,7 @@
 title: "Foyr Neo review (2026–27): the free trial, four 4K renders and a drawing we measured"
 seo_title: "Foyr Neo review 2026–27: trial tested, $39 to $159 a month"
 slug: foyr-neo-review
-meta_description: "We used Foyr Neo's 14-day trial: an AI design, four 4K renders, and a floor plan and elevation measured to scale. Plans $39 to $159 a month, read 17 Dec."
+meta_description: "We used Foyr Neo's 14-day trial: an AI design, four 4K renders, and an exported elevation measured to scale. Plans $39 to $159 a month, read 17 Dec."
 publish_date: 2026-12-21
 publish_at: "2026-12-21T07:30:00+09:00"
 last_checked: 2026-12-18
@@ -15,8 +15,8 @@ thumb_alt: "Foyr Neo's 4K render of our test room: a beige three-seat sofa under
 thumb_caption: "The 4K file we downloaded from Foyr Neo's trial on 18 December 2026, cropped to the window, sofa and lamp. The watermark is in the file. The whole picture is in the test section."
 excerpt: "We spent Foyr Neo's free trial on a listing photo and a room drawn in its planner: an AI design, four 4K renders and an exported elevation, which we measured. The elevation prints true to scale but carries no dimensions, the trial watermarks its 4K downloads, and Foyr's own pages give four different sets of render credits."
 end_kicker: Before you pay
-end_title: "Use the trial on one real job, then ask two questions in writing"
-end_body: "Model one room you are actually designing, render it in 4K, and export the floor plan and an elevation. Count the credits yourself before and after each render. Then ask Foyr in writing how many render credits your plan includes, in your currency, and whether elevation export is in it, because all payments are final once you subscribe."
+end_title: "Use the trial on one real job, then ask three questions in writing"
+end_body: "Model one room you are actually designing, render it in 4K, and export the floor plan and an elevation. Count the credits yourself before and after each render. Then ask Foyr in writing how many render credits your plan includes, in your currency, whether elevation export is in it, and whether paid renders download without the watermark, because all payments are final once you subscribe."
 end_cta1_label: "Try Foyr Neo free (14 days) →"
 end_cta1_url: https://foyr.com/partners?id=MinSooHwang3S2SOOLY
 end_cta2_label: "Coohom vs Foyr Neo for a five-person firm →"
@@ -25,7 +25,7 @@ software_name: Foyr Neo
 software_url: https://foyr.com/
 price_low: 39
 price_high: 159
-jump: Short answer=the-short-answer; Test=our-test-one-photo-one-drawn-room-five-runs; Pricing=pricing-two-pages-four-sets-of-credits; FAQ=faq; Verdict=the-verdict
+jump: Short answer=the-short-answer; Test=our-test-one-photo-one-drawn-room-five-runs; Drawings=drawings-the-floor-plan-and-elevation-measured; Pricing=pricing-two-pages-four-sets-of-credits; FAQ=faq; Verdict=the-verdict
 ---
 
 *How we checked: we used Foyr Neo's free 14-day trial on **11, 12 and 18 December 2026**, with no card on file and nothing paid. Prices, credits and the terms were read on Foyr's own pages on **17 December 2026**. The browser we used for foyr.com was shown prices in Indian rupees, so the dollar prices come from Foyr's marketing pricing page, which is in USD. Prices before tax.*
@@ -40,8 +40,8 @@ Foyr Neo is a browser app for interior designers: you draw a room, furnish it fr
 
 :::answer
 - **Good for:** a designer who presents rooms to clients in 3D and wants it in a browser. Our furnished 4K renders took about 3 to 5 minutes each, and the AI tool turned a listing photo into two furnished options in about 45 seconds.
-- **The exported elevation is true to scale but has no dimensions.** It measured within 0.3% of the plan, as a PDF at 1:24 and a DXF in feet, but neither file carries a single dimension or label.
-- **The trial watermarks its 4K files, not just the preview.** The 4K file we downloaded on 18 December carries a repeated "foyr neo" mark and grey diagonal strokes across the whole picture.
+- **The exported elevation is true to scale but has no dimensions.** It measured within 0.4% of Foyr's model, as a PDF at 1:24 and a DXF in feet, but neither file carries a single dimension or label.
+- **The trial watermarks its 4K files, not just the preview.** The 4K file we downloaded on 18 December carries a repeated "foyr neo" mark and grey diagonal strokes across the whole picture. Only one early render, an empty box seen from above, downloaded clean.
 - **The price depends on which Foyr page you read:** $39, $89 or $159 a month on the marketing page, and three other sets of credits on foyr.com. At 3 credits per 4K render, Basic buys **8 to 10 4K renders a month**.
 - **There are no refunds.** Foyr's terms say all payments are final, so the free trial is your only test.
 :::
@@ -88,21 +88,15 @@ mobile: /assets/images/b10-foyr-render-dialog-2026-12-12-mobile.jpg
 **The render dialog before the first furnished render**, 12 December 2026. The spelling mistakes are Foyr's.
 :::
 
-Our first 4K render, on 11 December, came back as a view of an empty box from above. The dialog had warned that the camera could not see the ceiling or floor, and we rendered anyway; that one is shown in [our Coohom comparison](/posts/coohom-vs-foyr-neo/). On 12 December we furnished the room with a sofa, a rug, a coffee table and a floor lamp, set the camera inside it, and rendered twice.
+Our first 4K render, on 11 December, came back as a view of an empty box from above; the dialog had warned that the camera could not see the ceiling or floor, and that one is shown in [our Coohom comparison](/posts/coohom-vs-foyr-neo/). On 12 December we furnished the room, set the camera inside it and rendered twice, with the same result both times.
 
 :::figure /assets/images/b10-foyr-furnished-4k-2026-12-12.jpg
-size: medium
+size: narrow
 alt: The first furnished 4K render in Foyr Neo's viewer, uncropped. A blue band runs across the top where a ceiling would be. Below it, cream walls, a beige three-seat sofa with two cushions against the back wall, and a large patterned rug on a light wood floor. The rug's front edge shows a dark line and a block-shaped shadow under it. Faint ".foyr neo" text repeats three times across the wall, with grey diagonal strokes over the whole picture. Under the render: AI Restyle, AI Enhance and Edit with AI buttons.
-**The whole render as the trial viewer shows it**, 12 December 2026, with the viewer's buttons below it. We did not crop or edit it.
+**The 12 December render in the trial viewer**, uncropped, with the viewer's buttons below it.
 :::
 
-The sofa's fabric and the floor's wood grain come through clearly at 4K. In a box with no window, the lighting is hard to judge. Three things would stop us sending this picture to a client, and two of them are our own modelling:
-
-- **The watermark.** The viewer covered the render in repeated "foyr neo" marks and diagonal strokes. We did not download these two, but the furnished 4K file we downloaded on 18 December carries the same marks, so expect them on trial downloads. Only our 11 December render, an empty box seen from above, downloaded without one.
-- **The blue band at the top, our camera.** Where a ceiling should be, the render shows open sky. On 18 December we found the cause: with the camera's field of view at 70°, the top of the frame looked past the ceiling; at 51°, the ceiling filled it.
-- **The rug, also ours.** Its front edge sits on a dark line with a box-shaped shadow under it, about where the coffee table stood in our floor plan, so we likely set the rug at table height. Foyr did not warn us. On 18 December, with a new coffee table placed on top of it, the rug lay flat.
-
-The second run looked the same. Fix the model and the camera, not the render settings.
+Fabric and wood grain read clearly, but two faults were ours, not Foyr's. The blue band is open sky: with the camera's field of view at 70°, the top of the frame looked past the ceiling, and at 51° the ceiling filled it. The rug sits on a dark line with a box-shaped shadow, about where our first coffee table stood, so we likely set the rug at table height; Foyr did not warn us. Fix the model and the camera, not the render settings.
 
 **The re-render, 18 December.** We fixed what was ours: two sliding windows, a light oak coffee table on the rug, the lamp beside the sofa and a narrower camera. Then we rendered once more in 4K and downloaded the file. It took about 4 to 5 minutes and came down as a 3,970 × 4,000 px JPEG of 7.4 MB.
 
@@ -112,9 +106,9 @@ alt: The 4K file downloaded from Foyr Neo's trial on 18 December 2026, scaled do
 **The downloaded 4K file**, 18 December 2026, scaled down from 3,970 px wide. The watermark is part of the file; we did not add or remove anything.
 :::
 
-This is the first of our renders we would show a client, apart from the watermark. The ceiling is there, the rug and table sit on the floor, and the lamp shade glows with warm light that falls evenly across the wall. Two things are still ours to fix: our framing cuts through the coffee table at the bottom edge, and the second window, which we meant for a side wall, landed on the wall behind the camera. The field in the window is Foyr's backdrop; we did not choose it.
+This is the first of our renders we would show a client, apart from the watermark. The ceiling is there, the rug and table sit on the floor, and the lamp shade glows, warming the wall on its side of the room. Two things are still ours to fix: our framing cuts through the coffee table at the bottom edge, and the second window, which we meant for a side wall, landed on the wall behind the camera. The field in the window is Foyr's backdrop; we did not choose it.
 
-**The credit counter did not add up at first.** It read 12 before the 11 December render and 12 again before the first 12 December render, after we had spent 3 credits in between. On 18 December it read 6 before our render, which fits the two 12 December renders at 3 credits each. We cannot explain the first gap, so count your own credits before and after each render.
+**The credit counter.** The trial started with 15 render credits. The dialog read 12 before our first render on 11 December, 12 before the first 12 December render, and 6 before the 18 December render. From the second reading on, it fits 3 credits per 4K render; only the first was 3 short, before we had rendered anything. Count your own credits before and after each render.
 
 ## Drawings: the floor plan and elevation, measured
 
@@ -144,13 +138,13 @@ mobile: /assets/images/b10-foyr-elevation-pdf-2026-12-12-mobile.jpg
 
 What we measured:
 
-| Check | Foyr's plan | Exported file | Difference |
+| Check | Foyr's model | Exported file | Difference |
 |---|---|---|---|
 | Wall length, PDF at 1:24 | 6.043 m (19′ 9.9″) | 6.022 m | 2 cm, 0.3% |
 | Wall height, PDF at 1:24 | 3.048 m (10 ft) | 3.037 m | 1 cm, 0.4% |
 | Wall length, DXF | 19′ 9.9″ | 19.8247 ft | None |
 
-The DXF is drawn in feet at full size, so it opens in CAD at the right size. But it holds **9,749 plain lines on one layer**, with no dimensions, no text and no blocks: the cabinets are loose lines, not objects you can select. Having installed kitchens, custom furniture and closets in Canada for two and a half years, we would not build from this sheet. It shows the wall to scale, but a cabinet maker would have to measure every line themselves.
+The DXF is drawn in feet at full size, so it opens in CAD at the right size. But it holds **9,749 plain lines on one layer**, with no dimensions, no text and no blocks: the cabinets are loose lines, not objects you can select. Our writer, who spent two and a half years installing kitchens, custom furniture and closets in Canada, would not build from this sheet. It shows the wall to scale, but a cabinet maker would have to measure every line themselves.
 
 **Which plan includes it?** Foyr's marketing page lists floor plan export from Standard and "true-to-scale elevation export" on Premium. While we opened the elevation tool, a pop-up offered 50% off Premium yearly plans with an "elevations add on worth $199" thrown in, using the code "ELEVATION50". So elevations may be Premium only, or a paid add-on, though the trial let us export them.
 
@@ -212,7 +206,7 @@ All four of our renders finished. Our elevation matched the elevation complaint:
 
 - No dimensions or labels on exported elevations, and the DXF is loose lines on one layer.
 - The trial watermarks its 4K files, downloads included, and the AI options are watermarked.
-- Three sets of credit numbers across Foyr's own pages, and a counter we could not reconcile.
+- Four sets of credit numbers across Foyr's own pages, and a trial counter whose first reading was 3 credits short.
 - No refunds once you pay.
 
 ## Who should buy it, and who should look elsewhere
@@ -233,7 +227,7 @@ We did not pay for a plan, render in 12K, download the two 12 December renders, 
 
 :::faq
 ### Is Foyr Neo free?
-No, but there is a free trial with no card, advertised as 14 days. Ours came with 15 render credits and 20 AI credits, enough for about five 4K renders. When it ends, you choose a paid plan or stop.
+No, but there is a free trial with no card, advertised as 14 days. Ours came with 15 render credits and 20 AI credits, enough for five 4K renders at 3 credits each. When it ends, you choose a paid plan or stop.
 
 ### How much does Foyr Neo cost?
 Foyr's marketing page, read 17 December 2026, lists $39, $89 and $159 a month for Basic, Standard and Premium. foyr.com showed us rupee prices with different credits.
@@ -242,7 +236,7 @@ Foyr's marketing page, read 17 December 2026, lists $39, $89 and $159 a month fo
 Yes. In our trial an elevation exported as DXF and PDF, and the floor plan view has its own DXF button. The DXF we measured is at full size in feet, but it has no dimensions, no text and only one layer.
 
 ### Does Foyr Neo watermark renders?
-In the trial, yes, and not only on screen. The furnished 4K file we downloaded on 18 December carries a repeated "foyr neo" mark and grey diagonal strokes, and the AI design options are marked too. Only our 11 December render, an empty box seen from above, downloaded without one. Foyr's pricing pages do not say whether paid renders are clean.
+In the trial, yes, and not only on screen: our furnished 4K download carried the mark, and so did the AI design options. Foyr's pricing pages do not say whether paid renders are clean, so ask before you pay.
 
 ### Can I get a refund from Foyr?
 Usually not. Foyr's terms say all payments are final and non-refundable, except where the law requires a refund. Cancelling keeps your plan until the end of the billing cycle.
