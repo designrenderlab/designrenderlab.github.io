@@ -4,9 +4,9 @@ seo_title: "Best AI virtual staging software 2026–27: 6 priced, 2 tested"
 slug: best-ai-virtual-staging-software
 meta_description: "Six AI virtual staging tools priced from their own pages, and the two with a free render tested on one empty room: which kept the room and what each costs."
 publish_date: 2026-12-09
-last_checked: 2026-12-11
+last_checked: 2026-12-19
 prices_checked: 2026-12-11
-prices_checked_label: "10–11 December 2026"
+prices_checked_label: "11–19 December 2026"
 category: Comparisons
 tags: [best virtual staging software, virtual staging for stagers, ai virtual staging, collov ai, virtual staging ai, reimaginehome, homedesignsai]
 thumb: b4-thumb.jpg
@@ -22,7 +22,7 @@ end_cta2_label: "Price a month of staging →"
 end_cta2_url: /tools/staging-cost-calculator/
 ---
 
-*Prices in USD, before tax, from each vendor's own pages on **11 December 2026**; Interior AI's and BoxBrownie's were served as copies stored on 10 and 11 December. Virtual Staging AI's and Collov's monthly prices and REimagineHome's plan prices are from our captures of their pricing pages that day.*
+*Prices in USD, before tax, from each vendor's own pages on **11 December 2026**; Interior AI's were re-read on 19 December, from a copy stored that day, and BoxBrownie's from a copy stored on 11 December. Virtual Staging AI's and Collov's monthly prices and REimagineHome's plan prices are from our captures of their pricing pages that day.*
 
 **Affiliate disclosure:** Links to Collov AI, Virtual Staging AI and HomeDesignsAI are affiliate links: if you buy through them, we may earn a commission at no extra cost to you. Links to REimagineHome and the other tools earn nothing.
 
@@ -33,7 +33,7 @@ We priced six AI virtual staging tools. Only two, **REimagineHome** and **Collov
 :::answer
 - **To keep the room as photographed, REimagineHome.** It kept the window, fireplace and wall in both living-room runs, and the kitchen in all four kitchen designs. Five free designs, no account; Pro is **$36 a month**, billed monthly only.
 - **For filling empty rooms in volume, Collov AI.** Four renders per upload for **$27 a month billed monthly**, or **$19 a month billed yearly** ($228 up front). Check every render: one changed the view through a window, and three of four kitchen renders changed something built in.
-- **Not tested:** Virtual Staging AI (**$25 a month** for 6 photos; no free upload), HomeDesignsAI (staging on Expert, **$37 a month**), Interior AI (staging on Premium, **$99 a month**; no refunds) and Apply Design (**$10.50 to $15** an image, first image free).
+- **Not tested:** Virtual Staging AI (**$25 a month** for 6 photos; no free upload when we checked on 9 and 18 December), HomeDesignsAI (staging on Expert, **$37 a month**), Interior AI (staging on Premium, **$99 a month**; no refunds) and Apply Design (**$10.50 to $15** an image, first image free).
 :::
 
 :::cta
@@ -96,7 +96,7 @@ What each vendor lists, plus our steps on the two free tiers we used:
 - **Collov AI:** pick a room type and a style; one upload returns four renders. Standard lists "Access to all room types & styles", no count; the free trial locks Kitchen. It claims a "10 second turn-around"; ours took about 30 seconds. Extras: twilight from Advanced, tours and 360° from Premium.
 - **Virtual Staging AI:** "All room types and styles for standard staging", no count; "10 seconds turnaround".
 - **HomeDesignsAI:** Expert lists "200+ styles & spaces"; the tool menu includes Virtual Staging, Declutter and Material Swap; "a real redesign in 30 seconds". Extras: video walkthroughs, 3D floor plans, a twilight sky.
-- **Interior AI:** "30+ room types and 50+ interior styles", a "Virtual staging (fill empty rooms)" mode and a brush to "brush away artefacts yourself"; "about 25 seconds" a design.
+- **Interior AI:** "30+ room types and 50+ interior styles", a "Virtual staging (fill empty rooms)" mode and a brush to "brush away artefacts yourself"; "about 25 seconds" a design. Extras: batch staging of "up to 30 room photos" at once.
 - **Apply Design:** one-click staging with a "15-minute turnaround", or a "drag-and-drop editor" with "Unlimited DIY revisions" for 1 coin. Extras: 360° images.
 
 :::note What to check before you pay
@@ -226,11 +226,13 @@ The full kitchen test, with close-ups of the fixtures, is in [REimagineHome vs C
 - **Pros:** redesign, staging, video and 3D on one login.
 - **Cons:** staging needs the top plan; renewal price not printed; output unverified here.
 
+Plan by plan, with the card and FAQ captures, in our [HomeDesignsAI pricing breakdown](/posts/homedesignsai-pricing/).
+
 ### Interior AI (not tested)
 
 **$49, $99 or $199 a month** billed monthly, or $29, $49 or $99 a month billed yearly ($349, $599 or $1,199 up front), for 1,000, 5,000 or 25,000 designs.
 
-The [interiorai.com](https://interiorai.com) page contradicts itself: only the Premium card lists "Virtual staging", yet a line further down says Pro lets you "stage 1,000 times per month" for "$390/year", a price no card shows. Ask before you buy Pro for staging. The Pro card also says "Low quality renders", and the FAQ says "we cannot offer refunds".
+On [interiorai.com](https://interiorai.com) (19 December), only the Premium card lists "Virtual staging", so budget $99 a month, or $599 a year, for staging. The page also offers batch staging: "Upload up to 30 room photos, choose a style for the listing and stage them in one batch." The Pro card says "Low quality renders", and the FAQ says "we cannot offer refunds".
 
 - **Pros:** the biggest allowance.
 - **Cons:** $99 a month for the plan whose card lists staging; no refunds.
@@ -292,12 +294,12 @@ By far. The National Association of Realtors' 2025 Profile of Home Staging puts 
 | Collov plans, credits, features; regeneration; refunds | [collov.ai/pricing](https://collov.ai/pricing?via=min-soo) (cards and FAQ) and [/terms](https://collov.ai/terms) §8.1, 11 Dec 2026; monthly prices and refund FAQ from our capture, 11 Dec; [/refund](https://collov.ai/refund), copy stored 9 Dec 2026 |
 | REimagineHome credits, plan limits, free designs; refund; extras | [reimaginehome.ai/pricing](https://www.reimaginehome.ai/pricing) and [/refund-policy](https://www.reimaginehome.ai/refund-policy), 11 Dec 2026; prices from our capture, 11 Dec; "Day to Dusk" and "Empty Your Space" from its [home page](https://www.reimaginehome.ai/) solutions list, copy stored 11 Dec 2026 |
 | Virtual Staging AI plans, prices, terms | [virtualstagingai.app/prices](https://www.virtualstagingai.app/prices?via=min-soo), 11 Dec 2026; monthly prices from our capture, 11 Dec; terms last modified 13 Nov 2024 |
-| HomeDesignsAI plans and FAQ; staging on Expert | [homedesigns.ai](https://homedesigns.ai?fpr=minsu-0566a6), 11 Dec 2026; support reply, 10 Dec 2026 |
-| Interior AI plans, staging lines, refunds | [interiorai.com](https://interiorai.com), copy stored 10 Dec 2026 |
+| HomeDesignsAI plans and FAQ; staging on Expert | [homedesigns.ai](https://homedesigns.ai?fpr=minsu-0566a6), 11 Dec 2026; card ticks from our capture, 13 Dec 2026; support reply, 10 Dec 2026 |
+| Interior AI plans, staging lines, refunds | [interiorai.com](https://interiorai.com), copy stored 19 Dec 2026 |
 | Apply Design coins | [applydesign.io/pricing](https://www.applydesign.io/pricing), 11 Dec 2026 |
 | BoxBrownie, Styldod, AI HomeDesign prices | [boxbrownie.com](https://www.boxbrownie.com/virtual-staging) (copy stored 11 Dec), [styldod.com](https://www.styldod.com/virtual-staging), [aihomedesign.com](https://aihomedesign.com/pricing), 11 Dec 2026 |
 | Physical staging costs and NAR survey | [NAR, 6 May 2025](https://www.nar.realtor/press-releases/nar-report-reveals-home-staging-boosts-sale-prices-and-reduces-time-on-market) · [HomeLight, 12 Aug 2026](https://www.homelight.com/blog/home-staging-cost/) |
-| Styles, room types, editing tools | The same vendor pages, 11 Dec 2026 (Interior AI: copy stored 10 Dec) |
+| Styles, room types, editing tools | The same vendor pages, 11 Dec 2026 (Interior AI: copy stored 19 Dec) |
 | Renders, timings, screens | Our tests, 9 and 11 Dec 2026 (kitchen: Collov 7 and 11 Dec, REimagineHome 11 Dec; Virtual Staging AI: 4 Dec, another photo) |
 :::
 

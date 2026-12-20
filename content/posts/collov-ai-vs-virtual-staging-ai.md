@@ -4,7 +4,7 @@ seo_title: "Collov AI vs Virtual Staging AI (2026–27): Honest Comparison"
 slug: collov-ai-vs-virtual-staging-ai
 meta_description: "Collov AI vs Virtual Staging AI: prices, credits, refunds and rights, plus our one-room test on both free plans. Prices checked 11 Dec 2026."
 publish_date: 2026-12-03
-last_checked: 2026-12-11
+last_checked: 2026-12-18
 prices_checked: 2026-12-11
 category: Comparisons
 tags: [collov ai, virtual staging ai, virtual staging software, ai interior design, real estate marketing]
@@ -14,7 +14,7 @@ thumb_caption: "One empty room, the same 1,200-pixel file, both free plans, 4 De
 excerpt: "Both stage an empty room in seconds for under $20 a month billed yearly. We sent one photo through both free plans: three outputs against four, no download against a watermarked JPG, and a window wall that one left alone and the other dressed with props."
 end_kicker: Before you buy
 end_title: Run the one-room test first
-end_body: "Put one room with a window in frame through both free plans, if you can: Virtual Staging AI's guest library had no upload control when we went back on 9 December 2026; on 11 December Collov asked us to sign in, and the new free account allowed one upload. Compare the window, sill and doors with the original at full size. Read the refund rules under Paperwork before you pay for a year."
+end_body: "Put one room with a window in frame through both free plans, if you can: Virtual Staging AI showed us no free upload on 9 December 2026 (guest library) or 18 December (a new free account); on 11 December Collov asked us to sign in, and the new free account allowed one upload. Compare the window, sill and doors with the original at full size. Read the refund rules under Paperwork before you pay for a year."
 end_cta1_label: Collov AI pricing →
 end_cta1_url: https://collov.ai/pricing?via=min-soo
 end_cta2_label: Virtual Staging AI pricing →
@@ -133,7 +133,7 @@ Only Enterprise sells extra photos: an "Optional Add-On" at **$0.24 per photo** 
 :::figure /assets/images/b1-collov-plans-monthly-2026-12-11-r4.jpg
 alt: Collov's pricing page with the Monthly tab selected: Standard $27, Advanced $59, Premium $99 and Enterprise $170 a month for 60, 150, 263 and 526 photo credits, each card adding "Just $19/mo", "$49", "$79" or "$127" "with yearly billing".
 mobile: /assets/images/collov-ai-vs-virtual-staging-ai-plans-monthly-phone2x-r8.jpg
-**Collov's plan cards, Monthly tab, 11 December 2026,** with the yearly price on each card. (On phones: the four card tops stacked, feature lists left out.)
+**Collov's plan cards, Monthly tab, 11 December 2026,** with the yearly price on each card. On phones, the four card tops are shown stacked, without their feature lists.
 :::
 
 ### What 6, 20, 60 and 150 photos a month cost
@@ -222,7 +222,7 @@ Virtual Staging AI's terms allow a refund within seven days of the "Subscription
 - Pro: cheapest entry plan, with unlimited renders per photo.
 - Pro: owned by Zillow, with plain terms and public API docs.
 - Con: about twice Collov's per-photo rate at 60 a month; its cards offer only an image-editing trial, scope not stated.
-- Con: no free download, and no upload control in the guest library when we returned on 9 December, though its home page still says "Upload image for free".
+- Con: no free download, and no upload control in the guest library when we returned on 9 December. On 18 December a new free account's "My photos" page had no upload button either, only "Choose plan", though the home page still says "Upload image for free".
 
 ## Alternatives worth a look
 
